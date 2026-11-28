@@ -1,14 +1,14 @@
 {
  "weekKey": "2026-regular-13",
- "factsHash": "4c489595e4b3d3a3",
+ "factsHash": "4f60e57105a88d5a",
  "source": "claude",
  "lastError": null,
- "generatedAt": "2026-11-26T23:25:07.024011+00:00",
- "headline": "One Bet, One Win, And A Perfect Week Worth Nine Dollars",
+ "generatedAt": "2026-11-28T19:51:12.409631+00:00",
+ "headline": "Nine Tickets, Thirteen Dollars Gone, And A Double Loss In Tallahassee",
  "paragraphs": [
-  "Two games got graded. One was passed on. That left a single ticket, ten dollars, Under 46 in Kent State at Eastern Michigan, and the model gave itself 56.3 percent on a five point edge. Final was 17 to 12, which clears the number by a distance you could measure with a tape. Profit of $9.09, ROI of 90.9 percent, and a flawless 1-0 record for the week.",
-  "That is the entire story, and it is worth being honest about the size of it. A perfect week in the totals market, one play deep, is the betting equivalent of going undefeated in a one game season. The lone line that moved did not move toward the model, which is zero percent of the drift going our way, so the market and the model shook hands and quietly disagreed on the way out the door.",
-  "The season ledger does not care about tidy weeks. Ten weeks graded for real, 559 plays, a record of 240-304-15, and a loss of $711.01 at negative 12.7 percent ROI. The model thought it would hit 60.5 percent and hit 44.1. There is also a hindsight graded week sitting off to the side at 40-25-1 and plus $110.47, which is what happens when you fill out a card after the scores are in. It counts for nothing and I am not pretending otherwise."
+  "Sixteen games went through the grinder, nine got a shrug, and seven of them produced nine tickets at ten dollars apiece. The damage was 4-5 and negative $13.64 on ninety dollars staked, an ROI of negative 15.2 percent. The model walked in expecting to hit 55.1 percent and landed on 44.4 percent, which is the kind of gap that gets described as variance by people who are hoping you stop asking.",
+  "Credit where it exists. Under 46 in Kent State at Eastern Michigan was the week's cleanest work, a five point edge that came home when the scoreboard stopped at 17-12, and it paid $9.09. The Florida State game was the other direction entirely. The model took Florida State plus 6.5 and the Over 53.5 in the same game, called both at 56 percent, and watched Florida win 26-10. Two tickets, twenty dollars, one scoreline. Spreads finished 2-3 for negative $11.82 while totals limped to 2-2 and negative $1.82, so the total market merely annoyed everyone instead of robbing them.",
+  "Eight of the nine plays saw their line move, and five of those moved toward the model, 62.5 percent, which is a lovely consolation prize that does not spend. The season sits at 243-309-15 across 567 plays, down $733.74, an ROI of negative 12.9 percent, with a win rate of 44.0 percent against a stated expectation of 60.4 percent. Ten weeks graded honestly. There is a hindsight week floating around at 40-25-1 and plus $110.47 that nobody should count, including the thing that produced it."
  ],
  "recent": [
   {
@@ -26,8 +26,8 @@
   {
    "weekKey": "2026-regular-13",
    "label": "Week 13",
-   "headline": "One Bet, One Win, And A Perfect Week Worth Nine Dollars",
-   "opening": "Two games got graded. One was passed on. That left a single ticket, ten dollars, Under 46 in Kent State at Eastern Michigan, and the model gave itself 56.3 perc"
+   "headline": "Nine Tickets, Thirteen Dollars Gone, And A Double Loss In Tallahassee",
+   "opening": "Sixteen games went through the grinder, nine got a shrug, and seven of them produced nine tickets at ten dollars apiece. The damage was 4-5 and negative $13.64 "
   }
  ]
 }

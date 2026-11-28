@@ -316,13 +316,13 @@
    "weekKey": "2026-regular-13",
    "matchup": "Baylor @ Houston",
    "severity": "caution",
-   "summary": "Houston QB Weigman (shoulder) questionable with freshman Henderson ready; Baylor's Lagway nursing hamstring plus several starters iffy; weather calm.",
+   "summary": "Houston QB Weigman upgraded to probable but still a game-time call; Baylor out: Redding, Tezino, Tone, Richardson, Jones, QB Murphy; wind 12-15 mph.",
    "flags": [
-    "Houston starting QB Conner Weigm",
-    "Backup Keisean Henderson played ",
-    "Baylor QB DJ Lagway tweaked hams"
+    "Houston QB Conner Weigman (shoul",
+    "Backup Keisean Henderson would s",
+    "Baylor out: S Jacob Redding, DL "
    ],
-   "checkedAt": "2026-11-26T23:25:07.024011+00:00",
+   "checkedAt": "2026-11-28T19:51:12.409631+00:00",
    "source": "claude"
   },
   "2026-regular-13:401871082": {
@@ -354,14 +354,14 @@
   "2026-regular-13:401858317": {
    "weekKey": "2026-regular-13",
    "matchup": "Virginia @ Virginia Tech",
-   "severity": "clear",
-   "summary": "Both QBs set (Pribula for UVA, Grunkemeyer for VT); only minor questionable tags, and Saturday looks dry, mild, winds near 10 mph.",
+   "severity": "caution",
+   "summary": "No QB issues reported, but Virginia has 13 players out including three OL and three DT; wind 7 to 14 mph with gusts.",
    "flags": [
-    "UVA S Corey Costner questionable",
-    "Virginia Tech offensive line dep",
-    "No QB injury, opt-out, or coachi"
+    "Virginia: 13 players out (3 OL, ",
+    "Virginia S Corey Costner questio",
+    "Virginia Tech: 5 out (3 OL, CB, "
    ],
-   "checkedAt": "2026-11-26T23:25:07.024011+00:00",
+   "checkedAt": "2026-11-28T19:51:12.409631+00:00",
    "source": "claude"
   },
   "2026-regular-13:401856875": {
@@ -394,26 +394,26 @@
    "weekKey": "2026-regular-13",
    "matchup": "Pittsburgh @ California",
    "severity": "caution",
-   "summary": "Pitt QB job unsettled between Geriner and Dailey with Heintschel out for year, and top RB Ferguson doubtful; mild Berkeley weather.",
+   "summary": "Pitt QB still a Geriner/Dailey timeshare and top RB Ferguson is out; Cal QB Sagapolutele expected to start; weather calm, winds under 10 mph.",
    "flags": [
-    "Pitt QB1 uncertain: Geriner vs f",
-    "Mason Heintschel out for season ",
-    "Pitt RB Damon Ferguson Jr. doubt"
+    "Pitt starting QB Mason Heintsche",
+    "Pitt RB Damon Ferguson Jr. ruled",
+    "Cal QB Sagapolutele expected bac"
    ],
-   "checkedAt": "2026-11-26T23:25:07.024011+00:00",
+   "checkedAt": "2026-11-28T19:51:12.409631+00:00",
    "source": "claude"
   },
   "2026-regular-13:401871062": {
    "weekKey": "2026-regular-13",
    "matchup": "Jacksonville State @ Delaware",
    "severity": "caution",
-   "summary": "No QB or starter issues found; Jax State's Caden Creel expected to start, but Saturday forecast shows dry skies with roughly 15 mph west wind.",
+   "summary": "No listed injuries or QB issues for either side, but breezy Newark conditions near 15 mph sustained with gusts; spread play largely unaffected.",
    "flags": [
-    "moderate wind ~15 mph W at kicko",
-    "no reported injuries or opt-outs",
-    "Jax State already CUSA title gam"
+    "no injury report entries for eit",
+    "moderate wind around 15 mph with",
+    "weather sources conflicting, ver"
    ],
-   "checkedAt": "2026-11-26T23:25:07.024011+00:00",
+   "checkedAt": "2026-11-28T19:51:12.409631+00:00",
    "source": "claude"
   },
   "2026-regular-13:401871102": {
@@ -428,8 +428,86 @@
    ],
    "checkedAt": "2026-11-26T23:25:07.024011+00:00",
    "source": "claude"
+  },
+  "2026-regular-13:401860926": {
+   "weekKey": "2026-regular-13",
+   "matchup": "Boise State @ Colorado State",
+   "severity": "avoid",
+   "summary": "Severe wind at Canvas Stadium with sustained 24-29 mph north winds, gusts near 47 mph, plus rain/snow showers, undercutting the Over 77 play.",
+   "flags": [
+    "sustained wind 24-29 mph with gu",
+    "rain changing to snow showers, t",
+    "high-total Over play directly un"
+   ],
+   "checkedAt": "2026-11-28T19:51:12.409631+00:00",
+   "source": "claude"
+  },
+  "2026-regular-13:401866475": {
+   "weekKey": "2026-regular-13",
+   "matchup": "Massachusetts @ Bowling Green",
+   "severity": "avoid",
+   "summary": "UMass starter Pop Watson III ruled out (ankle); backup Logan Inagawa starts, undercutting the UMass ML play; BGSU QB Kastantin also uncertain.",
+   "flags": [
+    "UMass QB Pop Watson III OUT with",
+    "Backup Logan Inagawa expected to",
+    "Bowling Green QB Jay Kastantin s"
+   ],
+   "checkedAt": "2026-11-28T19:51:12.409631+00:00",
+   "source": "claude"
+  },
+  "2026-regular-13:401864547": {
+   "weekKey": "2026-regular-13",
+   "matchup": "Sacramento State @ Hawai'i",
+   "severity": "avoid",
+   "summary": "Hawaii QB Micah Alejado out with knee injury, redshirt freshman Jurgensen makes first start; Sac State also down to third-string QB; trades 12-19 mph.",
+   "flags": [
+    "hawaii_starting_qb_out",
+    "first_career_start_backup_qb",
+    "sac_state_qb_sharman_and_conklin"
+   ],
+   "checkedAt": "2026-11-28T19:51:12.409631+00:00",
+   "source": "claude"
+  },
+  "2026-regular-13:401856765": {
+   "weekKey": "2026-regular-13",
+   "matchup": "Tennessee @ Vanderbilt",
+   "severity": "caution",
+   "summary": "Both starting QBs available (MacIntyre starts, Curtis off report), but UT's Carter and Bishop questionable; weather dry with light wind.",
+   "flags": [
+    "Tennessee RB DeSean Bishop quest",
+    "Tennessee LB Arion Carter questi",
+    "George MacIntyre starting after "
+   ],
+   "checkedAt": "2026-11-28T19:51:12.409631+00:00",
+   "source": "claude"
+  },
+  "2026-regular-13:401856763": {
+   "weekKey": "2026-regular-13",
+   "matchup": "Oklahoma @ Missouri",
+   "severity": "clear",
+   "summary": "Both QBs (Simmons, Mateer) available; only depth/role starters out (OU safety Powers), and mild 53F with light winds, no rain at kickoff.",
+   "flags": [
+    "OU S Reggie Powers III out, OL E",
+    "Mizzou out: RB Fonoti, TE Hoffma",
+    "Weather: ~53F, SW wind ~5 mph, r"
+   ],
+   "checkedAt": "2026-11-28T19:51:12.409631+00:00",
+   "source": "claude"
+  },
+  "2026-regular-13:401856873": {
+   "weekKey": "2026-regular-13",
+   "matchup": "Arizona State @ Arizona",
+   "severity": "caution",
+   "summary": "Weather clear and calm in Tucson; ASU down WR Omarion Miller with star WR Reed Harris questionable and freshman QB Jake Fette starting.",
+   "flags": [
+    "ASU WR Omarion Miller ruled out",
+    "ASU leading WR Reed Harris quest",
+    "ASU starting freshman QB Jake Fe"
+   ],
+   "checkedAt": "2026-11-28T19:51:12.409631+00:00",
+   "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-11-26T23:25:07.024011+00:00"
+ "updatedAt": "2026-11-28T19:51:12.409631+00:00"
 }

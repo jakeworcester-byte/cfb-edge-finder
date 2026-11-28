@@ -1667,34 +1667,6 @@
    "season": 2026,
    "seasonType": "regular",
    "week": 13,
-   "gameId": 401856874,
-   "matchup": "Baylor @ Houston",
-   "homeTeam": "Houston",
-   "awayTeam": "Baylor",
-   "startDate": "2026-11-29T02:30:00.000Z",
-   "type": "moneyline",
-   "pick": "Baylor ML +195",
-   "side": "away",
-   "line": null,
-   "price": 195,
-   "prob": 0.386,
-   "ev": 0.1377,
-   "detail": "Model win prob 39% (raw 42%) vs implied 34%",
-   "pickedAt": "2026-11-26T23:26:22.151667+00:00",
-   "openLine": null,
-   "openPrice": 195,
-   "openAt": "2026-11-24T23:42:49.636687+00:00",
-   "result": null,
-   "clv": {
-    "probPts": 0.0,
-    "closePrice": 195,
-    "at": "2026-11-26T23:25:07.024011+00:00"
-   }
-  },
-  {
-   "season": 2026,
-   "seasonType": "regular",
-   "week": 13,
    "gameId": 401871082,
    "matchup": "Sam Houston @ Florida International",
    "homeTeam": "Florida International",
@@ -1716,34 +1688,6 @@
    "clv": {
     "pts": 0.0,
     "closeLine": 41.0,
-    "at": "2026-11-26T23:25:07.024011+00:00"
-   }
-  },
-  {
-   "season": 2026,
-   "seasonType": "regular",
-   "week": 13,
-   "gameId": 401858317,
-   "matchup": "Virginia @ Virginia Tech",
-   "homeTeam": "Virginia Tech",
-   "awayTeam": "Virginia",
-   "startDate": "2026-11-28T20:00:00.000Z",
-   "type": "moneyline",
-   "pick": "Virginia ML +135",
-   "side": "away",
-   "line": null,
-   "price": 135,
-   "prob": 0.472,
-   "ev": 0.1093,
-   "detail": "Model win prob 47% (raw 51%) vs implied 43%",
-   "pickedAt": "2026-11-26T23:26:22.151680+00:00",
-   "openLine": null,
-   "openPrice": 135,
-   "openAt": "2026-11-24T23:42:49.636697+00:00",
-   "result": null,
-   "clv": {
-    "probPts": 0.0,
-    "closePrice": 135,
     "at": "2026-11-26T23:25:07.024011+00:00"
    }
   },
@@ -1773,6 +1717,62 @@
     "probPts": 0.0,
     "closePrice": 110,
     "at": "2026-11-26T23:25:07.024011+00:00"
+   }
+  },
+  {
+   "season": 2026,
+   "seasonType": "regular",
+   "week": 13,
+   "gameId": 401856874,
+   "matchup": "Baylor @ Houston",
+   "homeTeam": "Houston",
+   "awayTeam": "Baylor",
+   "startDate": "2026-11-29T02:30:00.000Z",
+   "type": "moneyline",
+   "pick": "Baylor ML +195",
+   "side": "away",
+   "line": null,
+   "price": 195,
+   "prob": 0.386,
+   "ev": 0.1377,
+   "detail": "Model win prob 39% (raw 42%) vs implied 34%",
+   "pickedAt": "2026-11-28T19:52:28.662642+00:00",
+   "openLine": null,
+   "openPrice": 195,
+   "openAt": "2026-11-24T23:42:49.636687+00:00",
+   "result": null,
+   "clv": {
+    "probPts": 0.0,
+    "closePrice": 195,
+    "at": "2026-11-28T19:51:12.409631+00:00"
+   }
+  },
+  {
+   "season": 2026,
+   "seasonType": "regular",
+   "week": 13,
+   "gameId": 401858317,
+   "matchup": "Virginia @ Virginia Tech",
+   "homeTeam": "Virginia Tech",
+   "awayTeam": "Virginia",
+   "startDate": "2026-11-28T20:00:00.000Z",
+   "type": "moneyline",
+   "pick": "Virginia ML +135",
+   "side": "away",
+   "line": null,
+   "price": 135,
+   "prob": 0.472,
+   "ev": 0.1093,
+   "detail": "Model win prob 47% (raw 51%) vs implied 43%",
+   "pickedAt": "2026-11-28T19:52:28.662661+00:00",
+   "openLine": null,
+   "openPrice": 135,
+   "openAt": "2026-11-24T23:42:49.636697+00:00",
+   "result": null,
+   "clv": {
+    "probPts": 0.0,
+    "closePrice": 135,
+    "at": "2026-11-28T19:51:12.409631+00:00"
    }
   }
  ]
