@@ -506,8 +506,47 @@
    ],
    "checkedAt": "2026-11-28T19:51:12.409631+00:00",
    "source": "claude"
+  },
+  "2026-regular-14:401869542": {
+   "weekKey": "2026-regular-14",
+   "matchup": "San Diego State @ Boise State",
+   "severity": "caution",
+   "summary": "Reports conflict on Boise QB Madsen's health, several WRs questionable, and Boise forecast shows rain with 12-14 mph wind, pressuring the Over.",
+   "flags": [
+    "Conflicting reports on Boise Sta",
+    "Boise WRs Jones and Bates listed",
+    "San Diego State carrying a long "
+   ],
+   "checkedAt": "2026-12-02T12:48:01.402124+00:00",
+   "source": "claude"
+  },
+  "2026-regular-14:401874049": {
+   "weekKey": "2026-regular-14",
+   "matchup": "North Dakota State @ New Mexico",
+   "severity": "clear",
+   "summary": "Mountain West title game: no reported QB or key starter issues; Friday night Albuquerque forecast is cool, mostly cloudy, dry, light winds under 10 mph.",
+   "flags": [
+    "No confirmed injury or opt-out n",
+    "Weather: mid-30s to low-50s, win",
+    "Both teams on short prep after D"
+   ],
+   "checkedAt": "2026-12-02T12:48:01.402124+00:00",
+   "source": "claude"
+  },
+  "2026-regular-14:401869546": {
+   "weekKey": "2026-regular-14",
+   "matchup": "Louisiana Tech @ Georgia Southern",
+   "severity": "caution",
+   "summary": "Sun Belt title game: winds light (under 10 mph) but 60% storm chance Friday night; no confirmed QB or starter news found.",
+   "flags": [
+    "scattered thunderstorms / shower",
+    "no injury or QB report confirmed",
+    "conference championship game, no"
+   ],
+   "checkedAt": "2026-12-02T12:48:01.402124+00:00",
+   "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-11-29T16:51:14.494865+00:00"
+ "updatedAt": "2026-12-02T12:48:01.402124+00:00"
 }

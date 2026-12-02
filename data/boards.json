@@ -106877,8 +106877,8 @@
      "tv": null,
      "venue": "Allen E. Paulson Stadium",
      "model": {
-      "homeRating": 3.8,
-      "awayRating": 2.3,
+      "homeRating": 5.6,
+      "awayRating": 2.0,
       "sources": {
        "home": [
         "sp",
@@ -106893,23 +106893,117 @@
         "srs"
        ]
       },
-      "margin": 3.9,
-      "spread": -3.9,
-      "total": 53.3,
-      "homeScore": 28.6,
-      "awayScore": 24.7,
-      "pHomeWin": 0.597,
+      "margin": 5.9,
+      "spread": -5.9,
+      "total": 53.5,
+      "homeScore": 29.7,
+      "awayScore": 23.8,
+      "pHomeWin": 0.645,
       "lowConfidence": false
      },
-     "lines": null,
-     "bets": [],
+     "lines": {
+      "books": [
+       {
+        "provider": "DraftKings",
+        "spread": -2.5,
+        "overUnder": 52.5,
+        "homeMoneyline": -142,
+        "awayMoneyline": 120,
+        "formattedSpread": "Georgia Southern -2.5"
+       },
+       {
+        "provider": "Bovada",
+        "spread": -2.5,
+        "overUnder": 52,
+        "homeMoneyline": -170,
+        "awayMoneyline": 145,
+        "formattedSpread": "Georgia Southern -2.5"
+       }
+      ],
+      "spread": -2.5,
+      "total": 52.0,
+      "mlHome": -142,
+      "mlAway": 145
+     },
+     "bets": [
+      {
+       "type": "spread",
+       "pick": "Georgia Southern -2.5",
+       "team": "Georgia Southern",
+       "side": "home",
+       "line": -2.5,
+       "edgePts": 3.4,
+       "prob": 0.548,
+       "price": -110,
+       "ev": 0.0464,
+       "eligible": true,
+       "detail": "Model line: Georgia Southern -5.9 vs market -2.5"
+      },
+      {
+       "type": "total",
+       "pick": "Over 52",
+       "team": null,
+       "side": "over",
+       "line": 52.0,
+       "edgePts": 1.5,
+       "prob": 0.519,
+       "price": -110,
+       "ev": -0.0091,
+       "eligible": false,
+       "detail": "Model total 53.5 vs market 52"
+      },
+      {
+       "type": "moneyline",
+       "pick": "Georgia Southern ML -142",
+       "team": "Georgia Southern",
+       "side": "home",
+       "line": null,
+       "edgePts": 5.8,
+       "prob": 0.619,
+       "price": -142,
+       "ev": 0.0543,
+       "eligible": true,
+       "detail": "Model win prob 62% (raw 64%) vs implied 59%"
+      },
+      {
+       "type": "moneyline",
+       "pick": "Louisiana Tech ML +145",
+       "team": "Louisiana Tech",
+       "side": "away",
+       "line": null,
+       "edgePts": -5.3,
+       "prob": 0.379,
+       "price": 145,
+       "ev": -0.0712,
+       "eligible": false,
+       "detail": "Model win prob 38% (raw 36%) vs implied 41%"
+      }
+     ],
+     "newsCheck": {
+      "severity": "caution",
+      "summary": "Sun Belt title game: winds light (under 10 mph) but 60% storm chance Friday night; no confirmed QB or starter news found.",
+      "flags": [
+       "scattered thunderstorms / shower",
+       "no injury or QB report confirmed",
+       "conference championship game, no"
+      ],
+      "checkedAt": "2026-12-02T12:48:01.402124+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-11-29T16:51:14.494865+00:00",
-     "lineHistory": []
+     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lineHistory": [
+      {
+       "at": "2026-12-02T12:48:01.402124+00:00",
+       "spread": -2.5,
+       "total": 52.0,
+       "mlHome": -142,
+       "mlAway": 145
+      }
+     ]
     },
     "401869535": {
      "id": 401869535,
-     "startDate": "2026-12-05T00:00:00.000Z",
+     "startDate": "2026-12-04T23:00:00.000Z",
      "homeTeam": "Liberty",
      "awayTeam": "Jacksonville State",
      "homeConference": "Conference USA",
@@ -106920,8 +107014,8 @@
      "tv": null,
      "venue": "Williams Stadium (VA)",
      "model": {
-      "homeRating": 9.9,
-      "awayRating": -1.1,
+      "homeRating": 11.3,
+      "awayRating": -0.3,
       "sources": {
        "home": [
         "sp",
@@ -106936,12 +107030,12 @@
         "srs"
        ]
       },
-      "margin": 13.3,
-      "spread": -13.3,
-      "total": 50.8,
-      "homeScore": 32.0,
-      "awayScore": 18.7,
-      "pHomeWin": 0.8,
+      "margin": 13.9,
+      "spread": -13.9,
+      "total": 52.4,
+      "homeScore": 33.2,
+      "awayScore": 19.2,
+      "pHomeWin": 0.811,
       "lowConfidence": false
      },
      "lines": {
@@ -106949,73 +107043,81 @@
        {
         "provider": "DraftKings",
         "spread": -13.5,
-        "overUnder": 52.5,
-        "homeMoneyline": -600,
-        "awayMoneyline": 440,
+        "overUnder": 50.5,
+        "homeMoneyline": -550,
+        "awayMoneyline": 410,
         "formattedSpread": "Liberty -13.5"
+       },
+       {
+        "provider": "Bovada",
+        "spread": -13,
+        "overUnder": 51,
+        "homeMoneyline": -550,
+        "awayMoneyline": 410,
+        "formattedSpread": "Liberty -13.0"
        }
       ],
-      "spread": -13.5,
-      "total": 52.5,
-      "mlHome": -600,
-      "mlAway": 440
+      "spread": -13.0,
+      "total": 51.0,
+      "mlHome": -550,
+      "mlAway": 410
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Jacksonville State +13.5",
-       "team": "Jacksonville State",
-       "side": "away",
-       "line": 13.5,
-       "edgePts": 0.2,
-       "prob": 0.503,
+       "pick": "Liberty -13",
+       "team": "Liberty",
+       "side": "home",
+       "line": -13.0,
+       "edgePts": 0.9,
+       "prob": 0.513,
        "price": -110,
-       "ev": -0.04,
+       "ev": -0.0202,
        "eligible": false,
-       "detail": "Model line: Liberty -13.3 vs market -13.5"
+       "detail": "Model line: Liberty -13.9 vs market -13.0"
       },
       {
        "type": "total",
-       "pick": "Under 52.5",
+       "pick": "Over 51",
        "team": null,
-       "side": "under",
-       "line": 52.5,
-       "edgePts": 1.7,
-       "prob": 0.522,
+       "side": "over",
+       "line": 51.0,
+       "edgePts": 1.4,
+       "prob": 0.518,
        "price": -110,
-       "ev": -0.0038,
+       "ev": -0.0115,
        "eligible": false,
-       "detail": "Model total 50.8 vs market 52.5"
+       "detail": "Model total 52.4 vs market 51 (filtered: total moved -1.5 pts against)"
       },
       {
        "type": "moneyline",
-       "pick": "Liberty ML -600",
+       "pick": "Liberty ML -550",
        "team": "Liberty",
        "side": "home",
        "line": null,
-       "edgePts": -5.7,
-       "prob": 0.826,
-       "price": -600,
-       "ev": -0.0366,
+       "edgePts": -3.5,
+       "prob": 0.827,
+       "price": -550,
+       "ev": -0.0229,
        "eligible": false,
-       "detail": "Model win prob 83% (raw 80%) vs implied 86%"
+       "detail": "Model win prob 83% (raw 81%) vs implied 85%"
       },
       {
        "type": "moneyline",
-       "pick": "Jacksonville State ML +440",
+       "pick": "Jacksonville State ML +410",
        "team": "Jacksonville State",
        "side": "away",
        "line": null,
-       "edgePts": 1.5,
-       "prob": 0.193,
-       "price": 440,
-       "ev": 0.0437,
+       "edgePts": -0.7,
+       "prob": 0.192,
+       "price": 410,
+       "ev": -0.0195,
        "eligible": false,
-       "detail": "Model win prob 19% (raw 20%) vs implied 19%"
+       "detail": "Model win prob 19% (raw 19%) vs implied 20%"
       }
      ],
      "result": null,
-     "lockedAt": "2026-11-29T16:51:14.494865+00:00",
+     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -107023,6 +107125,13 @@
        "total": 52.5,
        "mlHome": -600,
        "mlAway": 440
+      },
+      {
+       "at": "2026-12-02T12:48:01.402124+00:00",
+       "spread": -13.0,
+       "total": 51.0,
+       "mlHome": -550,
+       "mlAway": 410
       }
      ]
     },
@@ -107039,8 +107148,8 @@
      "tv": null,
      "venue": "Albertsons Stadium",
      "model": {
-      "homeRating": 10.8,
-      "awayRating": -5.5,
+      "homeRating": 10.9,
+      "awayRating": -5.4,
       "sources": {
        "home": [
         "sp",
@@ -107057,9 +107166,9 @@
       },
       "margin": 18.6,
       "spread": -18.6,
-      "total": 67.9,
-      "homeScore": 43.2,
-      "awayScore": 24.6,
+      "total": 64.5,
+      "homeScore": 41.5,
+      "awayScore": 23.0,
       "pHomeWin": 0.88,
       "lowConfidence": false
      },
@@ -107069,15 +107178,23 @@
         "provider": "DraftKings",
         "spread": -16.5,
         "overUnder": 57.5,
-        "homeMoneyline": -750,
-        "awayMoneyline": 525,
+        "homeMoneyline": -800,
+        "awayMoneyline": 550,
+        "formattedSpread": "Boise State -16.5"
+       },
+       {
+        "provider": "Bovada",
+        "spread": -16.5,
+        "overUnder": 58.5,
+        "homeMoneyline": -725,
+        "awayMoneyline": 500,
         "formattedSpread": "Boise State -16.5"
        }
       ],
       "spread": -16.5,
-      "total": 57.5,
-      "mlHome": -750,
-      "mlAway": 525
+      "total": 58.0,
+      "mlHome": -725,
+      "mlAway": 550
      },
      "bets": [
       {
@@ -107087,54 +107204,64 @@
        "side": "home",
        "line": -16.5,
        "edgePts": 2.1,
-       "prob": 0.53,
+       "prob": 0.529,
        "price": -110,
-       "ev": 0.0115,
+       "ev": 0.0108,
        "eligible": true,
        "detail": "Model line: Boise State -18.6 vs market -16.5"
       },
       {
        "type": "total",
-       "pick": "Over 57.5",
+       "pick": "Over 58",
        "team": null,
        "side": "over",
-       "line": 57.5,
-       "edgePts": 10.4,
-       "prob": 0.628,
+       "line": 58.0,
+       "edgePts": 6.5,
+       "prob": 0.581,
        "price": -110,
-       "ev": 0.1982,
-       "eligible": false,
-       "detail": "Model total 67.9 vs market 57.5 (capped: >7.5 pt gap)"
+       "ev": 0.1096,
+       "eligible": true,
+       "detail": "Model total 64.5 vs market 58"
       },
       {
        "type": "moneyline",
-       "pick": "Boise State ML -750",
+       "pick": "Boise State ML -725",
        "team": "Boise State",
        "side": "home",
        "line": null,
-       "edgePts": -0.2,
-       "prob": 0.881,
-       "price": -750,
-       "ev": -0.0013,
+       "edgePts": 0.1,
+       "prob": 0.879,
+       "price": -725,
+       "ev": 0.0007,
        "eligible": false,
        "detail": "Model win prob 88% (raw 88%) vs implied 88%"
       },
       {
        "type": "moneyline",
-       "pick": "San Diego State ML +525",
+       "pick": "San Diego State ML +550",
        "team": "San Diego State",
        "side": "away",
        "line": null,
-       "edgePts": -4.0,
-       "prob": 0.138,
-       "price": 525,
-       "ev": -0.1383,
+       "edgePts": -3.4,
+       "prob": 0.135,
+       "price": 550,
+       "ev": -0.1206,
        "eligible": false,
-       "detail": "Model win prob 14% (raw 12%) vs implied 16%"
+       "detail": "Model win prob 14% (raw 12%) vs implied 15%"
       }
      ],
+     "newsCheck": {
+      "severity": "caution",
+      "summary": "Reports conflict on Boise QB Madsen's health, several WRs questionable, and Boise forecast shows rain with 12-14 mph wind, pressuring the Over.",
+      "flags": [
+       "Conflicting reports on Boise Sta",
+       "Boise WRs Jones and Bates listed",
+       "San Diego State carrying a long "
+      ],
+      "checkedAt": "2026-12-02T12:48:01.402124+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-11-29T16:51:14.494865+00:00",
+     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -107142,6 +107269,13 @@
        "total": 57.5,
        "mlHome": -750,
        "mlAway": 525
+      },
+      {
+       "at": "2026-12-02T12:48:01.402124+00:00",
+       "spread": -16.5,
+       "total": 58.0,
+       "mlHome": -725,
+       "mlAway": 550
       }
      ]
     },
@@ -107158,8 +107292,8 @@
      "tv": null,
      "venue": "AT&T Stadium",
      "model": {
-      "homeRating": 20.4,
-      "awayRating": 17.5,
+      "homeRating": 21.1,
+      "awayRating": 18.4,
       "sources": {
        "home": [
         "sp",
@@ -107174,12 +107308,12 @@
         "srs"
        ]
       },
-      "margin": 2.9,
-      "spread": -2.9,
-      "total": 66.5,
-      "homeScore": 34.7,
-      "awayScore": 31.8,
-      "pHomeWin": 0.572,
+      "margin": 2.7,
+      "spread": -2.7,
+      "total": 64.5,
+      "homeScore": 33.6,
+      "awayScore": 30.9,
+      "pHomeWin": 0.569,
       "lowConfidence": false
      },
      "lines": {
@@ -107187,16 +107321,24 @@
        {
         "provider": "DraftKings",
         "spread": -2.5,
-        "overUnder": 60.5,
-        "homeMoneyline": -142,
+        "overUnder": 61.5,
+        "homeMoneyline": -148,
+        "awayMoneyline": 124,
+        "formattedSpread": "Utah -2.5"
+       },
+       {
+        "provider": "Bovada",
+        "spread": -2.5,
+        "overUnder": 61.5,
+        "homeMoneyline": -140,
         "awayMoneyline": 120,
         "formattedSpread": "Utah -2.5"
        }
       ],
       "spread": -2.5,
-      "total": 60.5,
-      "mlHome": -142,
-      "mlAway": 120
+      "total": 61.5,
+      "mlHome": -140,
+      "mlAway": 124
      },
      "bets": [
       {
@@ -107205,55 +107347,55 @@
        "team": "Utah",
        "side": "home",
        "line": -2.5,
-       "edgePts": 0.4,
-       "prob": 0.505,
+       "edgePts": 0.2,
+       "prob": 0.503,
        "price": -110,
-       "ev": -0.0358,
+       "ev": -0.0388,
        "eligible": false,
-       "detail": "Model line: Utah -2.9 vs market -2.5"
+       "detail": "Model line: Utah -2.7 vs market -2.5"
       },
       {
        "type": "total",
-       "pick": "Over 60.5",
+       "pick": "Over 61.5",
        "team": null,
        "side": "over",
-       "line": 60.5,
-       "edgePts": 6.0,
-       "prob": 0.574,
+       "line": 61.5,
+       "edgePts": 3.0,
+       "prob": 0.538,
        "price": -110,
-       "ev": 0.0964,
-       "eligible": true,
-       "detail": "Model total 66.5 vs market 60.5"
+       "ev": 0.0267,
+       "eligible": false,
+       "detail": "Model total 64.5 vs market 61.5"
       },
       {
        "type": "moneyline",
-       "pick": "Utah ML -142",
+       "pick": "Utah ML -140",
        "team": "Utah",
        "side": "home",
        "line": null,
-       "edgePts": -1.5,
-       "prob": 0.578,
-       "price": -142,
-       "ev": -0.0142,
+       "edgePts": -1.4,
+       "prob": 0.575,
+       "price": -140,
+       "ev": -0.0136,
        "eligible": false,
-       "detail": "Model win prob 58% (raw 57%) vs implied 59%"
+       "detail": "Model win prob 58% (raw 57%) vs implied 58%"
       },
       {
        "type": "moneyline",
-       "pick": "Texas Tech ML +120",
+       "pick": "Texas Tech ML +124",
        "team": "Texas Tech",
        "side": "away",
        "line": null,
-       "edgePts": -2.6,
-       "prob": 0.44,
-       "price": 120,
-       "ev": -0.0316,
+       "edgePts": -1.5,
+       "prob": 0.438,
+       "price": 124,
+       "ev": -0.0189,
        "eligible": false,
        "detail": "Model win prob 44% (raw 43%) vs implied 45%"
       }
      ],
      "result": null,
-     "lockedAt": "2026-11-29T16:51:14.494865+00:00",
+     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -107261,6 +107403,13 @@
        "total": 60.5,
        "mlHome": -142,
        "mlAway": 120
+      },
+      {
+       "at": "2026-12-02T12:48:01.402124+00:00",
+       "spread": -2.5,
+       "total": 61.5,
+       "mlHome": -140,
+       "mlAway": 124
       }
      ]
     },
@@ -107277,8 +107426,8 @@
      "tv": null,
      "venue": "Ford Field",
      "model": {
-      "homeRating": -8.3,
-      "awayRating": 0.7,
+      "homeRating": -7.4,
+      "awayRating": 1.3,
       "sources": {
        "home": [
         "sp",
@@ -107293,19 +107442,103 @@
         "srs"
        ]
       },
-      "margin": -9.0,
-      "spread": 9.0,
-      "total": 43.4,
-      "homeScore": 17.2,
-      "awayScore": 26.2,
-      "pHomeWin": 0.284,
+      "margin": -8.8,
+      "spread": 8.8,
+      "total": 42.6,
+      "homeScore": 16.9,
+      "awayScore": 25.7,
+      "pHomeWin": 0.289,
       "lowConfidence": false
      },
-     "lines": null,
-     "bets": [],
+     "lines": {
+      "books": [
+       {
+        "provider": "DraftKings",
+        "spread": 7.5,
+        "overUnder": 49.5,
+        "homeMoneyline": 235,
+        "awayMoneyline": -290,
+        "formattedSpread": "Toledo -7.5"
+       },
+       {
+        "provider": "Bovada",
+        "spread": 7.5,
+        "overUnder": 49.5,
+        "homeMoneyline": 255,
+        "awayMoneyline": -310,
+        "formattedSpread": "Toledo -7.5"
+       }
+      ],
+      "spread": 7.5,
+      "total": 49.5,
+      "mlHome": 255,
+      "mlAway": -290
+     },
+     "bets": [
+      {
+       "type": "spread",
+       "pick": "Toledo -7.5",
+       "team": "Toledo",
+       "side": "away",
+       "line": -7.5,
+       "edgePts": 1.3,
+       "prob": 0.518,
+       "price": -110,
+       "ev": -0.0106,
+       "eligible": false,
+       "detail": "Model line: Buffalo +8.8 vs market +7.5"
+      },
+      {
+       "type": "total",
+       "pick": "Under 49.5",
+       "team": null,
+       "side": "under",
+       "line": 49.5,
+       "edgePts": 6.9,
+       "prob": 0.586,
+       "price": -110,
+       "ev": 0.1179,
+       "eligible": true,
+       "detail": "Model total 42.6 vs market 49.5"
+      },
+      {
+       "type": "moneyline",
+       "pick": "Buffalo ML +255",
+       "team": "Buffalo",
+       "side": "home",
+       "line": null,
+       "edgePts": 0.8,
+       "prob": 0.286,
+       "price": 255,
+       "ev": 0.015,
+       "eligible": false,
+       "detail": "Model win prob 29% (raw 29%) vs implied 28%"
+      },
+      {
+       "type": "moneyline",
+       "pick": "Toledo ML -290",
+       "team": "Toledo",
+       "side": "away",
+       "line": null,
+       "edgePts": -3.3,
+       "prob": 0.725,
+       "price": -290,
+       "ev": -0.0244,
+       "eligible": false,
+       "detail": "Model win prob 73% (raw 71%) vs implied 74%"
+      }
+     ],
      "result": null,
-     "lockedAt": "2026-11-29T16:51:14.494865+00:00",
-     "lineHistory": []
+     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lineHistory": [
+      {
+       "at": "2026-12-02T12:48:01.402124+00:00",
+       "spread": 7.5,
+       "total": 49.5,
+       "mlHome": 255,
+       "mlAway": -290
+      }
+     ]
     },
     "401858318": {
      "id": 401858318,
@@ -107320,8 +107553,8 @@
      "tv": null,
      "venue": "Bank of America Stadium",
      "model": {
-      "homeRating": 22.3,
-      "awayRating": 20.7,
+      "homeRating": 22.8,
+      "awayRating": 21.7,
       "sources": {
        "home": [
         "sp",
@@ -107336,86 +107569,94 @@
         "srs"
        ]
       },
-      "margin": 1.6,
-      "spread": -1.6,
-      "total": 64.2,
-      "homeScore": 32.9,
+      "margin": 1.1,
+      "spread": -1.1,
+      "total": 63.6,
+      "homeScore": 32.4,
       "awayScore": 31.3,
-      "pHomeWin": 0.541,
+      "pHomeWin": 0.528,
       "lowConfidence": false
      },
      "lines": {
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -3,
-        "overUnder": 58.5,
-        "homeMoneyline": -162,
-        "awayMoneyline": 136,
-        "formattedSpread": "Miami -3"
+        "spread": -3.5,
+        "overUnder": 56.5,
+        "homeMoneyline": -166,
+        "awayMoneyline": 140,
+        "formattedSpread": "Miami -3.5"
+       },
+       {
+        "provider": "Bovada",
+        "spread": -3.5,
+        "overUnder": 57,
+        "homeMoneyline": -163,
+        "awayMoneyline": 138,
+        "formattedSpread": "Miami -3.5"
        }
       ],
-      "spread": -3.0,
-      "total": 58.5,
-      "mlHome": -162,
-      "mlAway": 136
+      "spread": -3.5,
+      "total": 57.0,
+      "mlHome": -163,
+      "mlAway": 140
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Wake Forest +3",
+       "pick": "Wake Forest +3.5",
        "team": "Wake Forest",
        "side": "away",
-       "line": 3.0,
-       "edgePts": 1.4,
-       "prob": 0.52,
+       "line": 3.5,
+       "edgePts": 2.4,
+       "prob": 0.534,
        "price": -110,
-       "ev": -0.0081,
-       "eligible": false,
-       "detail": "Model line: Miami -1.6 vs market -3.0"
+       "ev": 0.0199,
+       "eligible": true,
+       "detail": "Model line: Miami -1.1 vs market -3.5"
       },
       {
        "type": "total",
-       "pick": "Over 58.5",
+       "pick": "Over 57",
        "team": null,
        "side": "over",
-       "line": 58.5,
-       "edgePts": 5.7,
-       "prob": 0.571,
+       "line": 57.0,
+       "edgePts": 6.6,
+       "prob": 0.582,
        "price": -110,
-       "ev": 0.0893,
-       "eligible": true,
-       "detail": "Model total 64.2 vs market 58.5"
+       "ev": 0.1119,
+       "eligible": false,
+       "detail": "Model total 63.6 vs market 57 (filtered: total moved -1.5 pts against)"
       },
       {
        "type": "moneyline",
-       "pick": "Miami ML -162",
+       "pick": "Miami ML -163",
        "team": "Miami",
        "side": "home",
        "line": null,
-       "edgePts": -7.7,
-       "prob": 0.576,
-       "price": -162,
-       "ev": -0.0686,
+       "edgePts": -9.2,
+       "prob": 0.569,
+       "price": -163,
+       "ev": -0.0815,
        "eligible": false,
-       "detail": "Model win prob 58% (raw 54%) vs implied 62%"
+       "detail": "Model win prob 57% (raw 53%) vs implied 62%"
       },
       {
        "type": "moneyline",
-       "pick": "Wake Forest ML +136",
+       "pick": "Wake Forest ML +140",
        "team": "Wake Forest",
        "side": "away",
        "line": null,
-       "edgePts": 3.5,
-       "prob": 0.443,
-       "price": 136,
-       "ev": 0.0455,
-       "eligible": false,
-       "detail": "Model win prob 44% (raw 46%) vs implied 42%"
+       "edgePts": 5.5,
+       "prob": 0.447,
+       "price": 140,
+       "ev": 0.0731,
+       "eligible": true,
+       "detail": "Model win prob 45% (raw 47%) vs implied 42%"
       }
      ],
      "result": null,
-     "lockedAt": "2026-11-29T16:51:14.494865+00:00",
+     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -107423,6 +107664,13 @@
        "total": 58.5,
        "mlHome": -162,
        "mlAway": 136
+      },
+      {
+       "at": "2026-12-02T12:48:01.402124+00:00",
+       "spread": -3.5,
+       "total": 57.0,
+       "mlHome": -163,
+       "mlAway": 140
       }
      ]
     },
@@ -107439,8 +107687,8 @@
      "tv": null,
      "venue": "Mercedes-Benz Stadium",
      "model": {
-      "homeRating": 29.7,
-      "awayRating": 22.6,
+      "homeRating": 31.0,
+      "awayRating": 23.4,
       "sources": {
        "home": [
         "sp",
@@ -107455,12 +107703,12 @@
         "srs"
        ]
       },
-      "margin": 7.2,
-      "spread": -7.2,
-      "total": 44.2,
-      "homeScore": 25.7,
-      "awayScore": 18.5,
-      "pHomeWin": 0.675,
+      "margin": 7.6,
+      "spread": -7.6,
+      "total": 42.0,
+      "homeScore": 24.8,
+      "awayScore": 17.2,
+      "pHomeWin": 0.684,
       "lowConfidence": false
      },
      "lines": {
@@ -107469,72 +107717,80 @@
         "provider": "DraftKings",
         "spread": -9.5,
         "overUnder": 44.5,
-        "homeMoneyline": -340,
-        "awayMoneyline": 270,
+        "homeMoneyline": -345,
+        "awayMoneyline": 275,
         "formattedSpread": "Georgia -9.5"
+       },
+       {
+        "provider": "Bovada",
+        "spread": -8.5,
+        "overUnder": 44,
+        "homeMoneyline": -355,
+        "awayMoneyline": 280,
+        "formattedSpread": "Georgia -8.5"
        }
       ],
-      "spread": -9.5,
-      "total": 44.5,
-      "mlHome": -340,
-      "mlAway": 270
+      "spread": -9.0,
+      "total": 44.0,
+      "mlHome": -345,
+      "mlAway": 280
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Texas +9.5",
+       "pick": "Texas +9",
        "team": "Texas",
        "side": "away",
-       "line": 9.5,
-       "edgePts": 2.3,
-       "prob": 0.533,
+       "line": 9.0,
+       "edgePts": 1.4,
+       "prob": 0.52,
        "price": -110,
-       "ev": 0.0178,
-       "eligible": true,
-       "detail": "Model line: Georgia -7.2 vs market -9.5"
+       "ev": -0.0065,
+       "eligible": false,
+       "detail": "Model line: Georgia -7.6 vs market -9.0"
       },
       {
        "type": "total",
-       "pick": "Under 44.5",
+       "pick": "Under 44",
        "team": null,
        "side": "under",
-       "line": 44.5,
-       "edgePts": 0.3,
-       "prob": 0.504,
+       "line": 44.0,
+       "edgePts": 2.0,
+       "prob": 0.525,
        "price": -110,
-       "ev": -0.0373,
+       "ev": 0.0019,
        "eligible": false,
-       "detail": "Model total 44.2 vs market 44.5"
+       "detail": "Model total 42.0 vs market 44"
       },
       {
        "type": "moneyline",
-       "pick": "Georgia ML -340",
+       "pick": "Georgia ML -345",
        "team": "Georgia",
        "side": "home",
        "line": null,
-       "edgePts": -9.7,
-       "prob": 0.719,
-       "price": -340,
-       "ev": -0.0693,
+       "edgePts": -9.1,
+       "prob": 0.725,
+       "price": -345,
+       "ev": -0.0646,
        "eligible": false,
-       "detail": "Model win prob 72% (raw 68%) vs implied 77%"
+       "detail": "Model win prob 73% (raw 68%) vs implied 78%"
       },
       {
        "type": "moneyline",
-       "pick": "Texas ML +270",
+       "pick": "Texas ML +280",
        "team": "Texas",
        "side": "away",
        "line": null,
-       "edgePts": 5.4,
-       "prob": 0.3,
-       "price": 270,
-       "ev": 0.1106,
+       "edgePts": 5.3,
+       "prob": 0.292,
+       "price": 280,
+       "ev": 0.11,
        "eligible": false,
-       "detail": "Model win prob 30% (raw 32%) vs implied 27%"
+       "detail": "Model win prob 29% (raw 32%) vs implied 26%"
       }
      ],
      "result": null,
-     "lockedAt": "2026-11-29T16:51:14.494865+00:00",
+     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -107542,14 +107798,21 @@
        "total": 44.5,
        "mlHome": -340,
        "mlAway": 270
+      },
+      {
+       "at": "2026-12-02T12:48:01.402124+00:00",
+       "spread": -9.0,
+       "total": 44.0,
+       "mlHome": -345,
+       "mlAway": 280
       }
      ]
     },
     "401869534": {
      "id": 401869534,
      "startDate": "2026-12-06T01:00:00.000Z",
-     "homeTeam": "UCLA",
-     "awayTeam": "Indiana",
+     "homeTeam": "Indiana",
+     "awayTeam": "UCLA",
      "homeConference": "Big Ten",
      "awayConference": "Big Ten",
      "homeRecord": "10-2",
@@ -107558,8 +107821,8 @@
      "tv": null,
      "venue": "Lucas Oil Stadium",
      "model": {
-      "homeRating": 13.3,
-      "awayRating": 20.9,
+      "homeRating": 20.4,
+      "awayRating": 12.0,
       "sources": {
        "home": [
         "sp",
@@ -107574,19 +107837,103 @@
         "srs"
        ]
       },
-      "margin": -7.6,
-      "spread": 7.6,
-      "total": 36.0,
-      "homeScore": 14.2,
-      "awayScore": 21.8,
-      "pHomeWin": 0.314,
+      "margin": 8.4,
+      "spread": -8.4,
+      "total": 34.9,
+      "homeScore": 21.7,
+      "awayScore": 13.3,
+      "pHomeWin": 0.702,
       "lowConfidence": false
      },
-     "lines": null,
-     "bets": [],
+     "lines": {
+      "books": [
+       {
+        "provider": "DraftKings",
+        "spread": 14,
+        "overUnder": 38.5,
+        "homeMoneyline": 500,
+        "awayMoneyline": -700,
+        "formattedSpread": "UCLA -14"
+       },
+       {
+        "provider": "Bovada",
+        "spread": 14,
+        "overUnder": 38,
+        "homeMoneyline": 460,
+        "awayMoneyline": -625,
+        "formattedSpread": "UCLA -14"
+       }
+      ],
+      "spread": 14.0,
+      "total": 38.0,
+      "mlHome": 500,
+      "mlAway": -625
+     },
+     "bets": [
+      {
+       "type": "spread",
+       "pick": "Indiana +14",
+       "team": "Indiana",
+       "side": "home",
+       "line": 14.0,
+       "edgePts": 22.4,
+       "prob": 0.79,
+       "price": -110,
+       "ev": 0.5072,
+       "eligible": false,
+       "detail": "Model line: Indiana -8.4 vs market +14.0 (capped: >6.5 pt gap)"
+      },
+      {
+       "type": "total",
+       "pick": "Under 38",
+       "team": null,
+       "side": "under",
+       "line": 38.0,
+       "edgePts": 3.1,
+       "prob": 0.539,
+       "price": -110,
+       "ev": 0.0281,
+       "eligible": false,
+       "detail": "Model total 34.9 vs market 38"
+      },
+      {
+       "type": "moneyline",
+       "pick": "Indiana ML +500",
+       "team": "Indiana",
+       "side": "home",
+       "line": null,
+       "edgePts": 53.6,
+       "prob": 0.461,
+       "price": 500,
+       "ev": 1.7672,
+       "eligible": false,
+       "detail": "Model win prob 46% (raw 70%) vs implied 17% (capped: >10% raw gap)"
+      },
+      {
+       "type": "moneyline",
+       "pick": "UCLA ML -625",
+       "team": "UCLA",
+       "side": "away",
+       "line": null,
+       "edgePts": -56.4,
+       "prob": 0.552,
+       "price": -625,
+       "ev": -0.36,
+       "eligible": false,
+       "detail": "Model win prob 55% (raw 30%) vs implied 86%"
+      }
+     ],
      "result": null,
-     "lockedAt": "2026-11-29T16:51:14.494865+00:00",
-     "lineHistory": []
+     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lineHistory": [
+      {
+       "at": "2026-12-02T12:48:01.402124+00:00",
+       "spread": 14.0,
+       "total": 38.0,
+       "mlHome": 500,
+       "mlAway": -625
+      }
+     ]
     },
     "401869532": {
      "id": 401869532,
@@ -107601,8 +107948,8 @@
      "tv": null,
      "venue": "Alamodome",
      "model": {
-      "homeRating": 1.0,
-      "awayRating": 2.5,
+      "homeRating": 1.3,
+      "awayRating": 2.4,
       "sources": {
        "home": [
         "sp",
@@ -107617,91 +107964,243 @@
         "srs"
        ]
       },
-      "margin": 0.8,
-      "spread": -0.8,
-      "total": 78.7,
-      "homeScore": 39.7,
-      "awayScore": 38.9,
-      "pHomeWin": 0.52,
+      "margin": 1.2,
+      "spread": -1.2,
+      "total": 71.6,
+      "homeScore": 36.4,
+      "awayScore": 35.2,
+      "pHomeWin": 0.53,
       "lowConfidence": false
      },
      "lines": {
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -7.5,
-        "overUnder": 53.5,
-        "homeMoneyline": -285,
-        "awayMoneyline": 230,
-        "formattedSpread": "UTSA -7.5"
+        "spread": -7,
+        "overUnder": 54.5,
+        "homeMoneyline": -278,
+        "awayMoneyline": 225,
+        "formattedSpread": "UTSA -7"
+       },
+       {
+        "provider": "Bovada",
+        "spread": -7,
+        "overUnder": 55,
+        "homeMoneyline": -300,
+        "awayMoneyline": 250,
+        "formattedSpread": "UTSA -7.0"
        }
       ],
+      "spread": -7.0,
+      "total": 55.0,
+      "mlHome": -278,
+      "mlAway": 250
+     },
+     "bets": [
+      {
+       "type": "spread",
+       "pick": "North Texas +7",
+       "team": "North Texas",
+       "side": "away",
+       "line": 7.0,
+       "edgePts": 5.8,
+       "prob": 0.583,
+       "price": -110,
+       "ev": 0.1129,
+       "eligible": true,
+       "detail": "Model line: UTSA -1.2 vs market -7.0"
+      },
+      {
+       "type": "total",
+       "pick": "Over 55",
+       "team": null,
+       "side": "over",
+       "line": 55.0,
+       "edgePts": 16.6,
+       "prob": 0.699,
+       "price": -110,
+       "ev": 0.335,
+       "eligible": false,
+       "detail": "Model total 71.6 vs market 55 (capped: >7.5 pt gap)"
+      },
+      {
+       "type": "moneyline",
+       "pick": "UTSA ML -278",
+       "team": "UTSA",
+       "side": "home",
+       "line": null,
+       "edgePts": -20.6,
+       "prob": 0.622,
+       "price": -278,
+       "ev": -0.154,
+       "eligible": false,
+       "detail": "Model win prob 62% (raw 53%) vs implied 74%"
+      },
+      {
+       "type": "moneyline",
+       "pick": "North Texas ML +250",
+       "team": "North Texas",
+       "side": "away",
+       "line": null,
+       "edgePts": 18.5,
+       "prob": 0.387,
+       "price": 250,
+       "ev": 0.3555,
+       "eligible": false,
+       "detail": "Model win prob 39% (raw 47%) vs implied 29% (capped: >10% raw gap)"
+      }
+     ],
+     "result": null,
+     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lineHistory": [
+      {
+       "at": "2026-11-29T16:51:14.494865+00:00",
+       "spread": -7.5,
+       "total": 53.5,
+       "mlHome": -285,
+       "mlAway": 230
+      },
+      {
+       "at": "2026-12-02T12:48:01.402124+00:00",
+       "spread": -7.0,
+       "total": 55.0,
+       "mlHome": -278,
+       "mlAway": 250
+      }
+     ]
+    },
+    "401874049": {
+     "id": 401874049,
+     "startDate": "2026-12-05T02:00:00.000Z",
+     "homeTeam": "New Mexico",
+     "awayTeam": "North Dakota State",
+     "homeConference": "Mountain West",
+     "awayConference": "Mountain West",
+     "homeRecord": "10-2",
+     "awayRecord": "10-2",
+     "neutralSite": false,
+     "tv": null,
+     "venue": "University Stadium (NM)",
+     "model": {
+      "homeRating": 9.8,
+      "awayRating": 4.6,
+      "sources": {
+       "home": [
+        "sp",
+        "fpi",
+        "elo",
+        "srs"
+       ],
+       "away": [
+        "sp",
+        "fpi",
+        "elo",
+        "srs"
+       ]
+      },
+      "margin": 7.5,
       "spread": -7.5,
-      "total": 53.5,
+      "total": 33.2,
+      "homeScore": 20.3,
+      "awayScore": 12.9,
+      "pHomeWin": 0.682,
+      "lowConfidence": false
+     },
+     "lines": {
+      "books": [
+       {
+        "provider": "DraftKings",
+        "spread": -7,
+        "overUnder": 39.5,
+        "homeMoneyline": -285,
+        "awayMoneyline": 230,
+        "formattedSpread": "New Mexico -7"
+       },
+       {
+        "provider": "Bovada",
+        "spread": -7,
+        "overUnder": 39.5,
+        "homeMoneyline": null,
+        "awayMoneyline": null,
+        "formattedSpread": "New Mexico -7.0"
+       }
+      ],
+      "spread": -7.0,
+      "total": 39.5,
       "mlHome": -285,
       "mlAway": 230
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "North Texas +7.5",
-       "team": "North Texas",
-       "side": "away",
-       "line": 7.5,
-       "edgePts": 6.7,
-       "prob": 0.595,
+       "pick": "New Mexico -7",
+       "team": "New Mexico",
+       "side": "home",
+       "line": -7.0,
+       "edgePts": 0.5,
+       "prob": 0.507,
        "price": -110,
-       "ev": 0.1366,
+       "ev": -0.033,
        "eligible": false,
-       "detail": "Model line: UTSA -0.8 vs market -7.5 (capped: >6.5 pt gap)"
+       "detail": "Model line: New Mexico -7.5 vs market -7.0"
       },
       {
        "type": "total",
-       "pick": "Over 53.5",
+       "pick": "Under 39.5",
        "team": null,
-       "side": "over",
-       "line": 53.5,
-       "edgePts": 25.2,
-       "prob": 0.785,
+       "side": "under",
+       "line": 39.5,
+       "edgePts": 6.3,
+       "prob": 0.578,
        "price": -110,
-       "ev": 0.4995,
-       "eligible": false,
-       "detail": "Model total 78.7 vs market 53.5 (capped: >7.5 pt gap)"
+       "ev": 0.1039,
+       "eligible": true,
+       "detail": "Model total 33.2 vs market 39.5"
       },
       {
        "type": "moneyline",
-       "pick": "UTSA ML -285",
-       "team": "UTSA",
+       "pick": "New Mexico ML -285",
+       "team": "New Mexico",
        "side": "home",
        "line": null,
-       "edgePts": -22.0,
-       "prob": 0.619,
+       "edgePts": -5.9,
+       "prob": 0.708,
        "price": -285,
-       "ev": -0.1637,
+       "ev": -0.0436,
        "eligible": false,
-       "detail": "Model win prob 62% (raw 52%) vs implied 74%"
+       "detail": "Model win prob 71% (raw 68%) vs implied 74%"
       },
       {
        "type": "moneyline",
-       "pick": "North Texas ML +230",
-       "team": "North Texas",
+       "pick": "North Dakota State ML +230",
+       "team": "North Dakota State",
        "side": "away",
        "line": null,
-       "edgePts": 17.7,
-       "prob": 0.4,
+       "edgePts": 1.5,
+       "prob": 0.312,
        "price": 230,
-       "ev": 0.3214,
+       "ev": 0.0281,
        "eligible": false,
-       "detail": "Model win prob 40% (raw 48%) vs implied 30% (capped: >10% raw gap)"
+       "detail": "Model win prob 31% (raw 32%) vs implied 30%"
       }
      ],
+     "newsCheck": {
+      "severity": "clear",
+      "summary": "Mountain West title game: no reported QB or key starter issues; Friday night Albuquerque forecast is cool, mostly cloudy, dry, light winds under 10 mph.",
+      "flags": [
+       "No confirmed injury or opt-out n",
+       "Weather: mid-30s to low-50s, win",
+       "Both teams on short prep after D"
+      ],
+      "checkedAt": "2026-12-02T12:48:01.402124+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-11-29T16:51:14.494865+00:00",
+     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
      "lineHistory": [
       {
-       "at": "2026-11-29T16:51:14.494865+00:00",
-       "spread": -7.5,
-       "total": 53.5,
+       "at": "2026-12-02T12:48:01.402124+00:00",
+       "spread": -7.0,
+       "total": 39.5,
        "mlHome": -285,
        "mlAway": 230
       }
