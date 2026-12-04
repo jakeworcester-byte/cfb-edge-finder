@@ -511,42 +511,94 @@
    "weekKey": "2026-regular-14",
    "matchup": "San Diego State @ Boise State",
    "severity": "caution",
-   "summary": "Reports conflict on Boise QB Madsen's health, several WRs questionable, and Boise forecast shows rain with 12-14 mph wind, pressuring the Over.",
+   "summary": "Rain showers and roughly 15-20 mph NW wind at kickoff, plus SDSU RB Javion Kinnard questionable; no QB ruled out.",
    "flags": [
-    "Conflicting reports on Boise Sta",
-    "Boise WRs Jones and Bates listed",
-    "San Diego State carrying a long "
+    "Pac-12 title game at Boise, wet ",
+    "NW wind around 15-20 mph with gu",
+    "SDSU RB Javion Kinnard (813 rush"
    ],
-   "checkedAt": "2026-12-02T12:48:01.402124+00:00",
+   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
    "source": "claude"
   },
   "2026-regular-14:401874049": {
    "weekKey": "2026-regular-14",
    "matchup": "North Dakota State @ New Mexico",
-   "severity": "clear",
-   "summary": "Mountain West title game: no reported QB or key starter issues; Friday night Albuquerque forecast is cool, mostly cloudy, dry, light winds under 10 mph.",
+   "severity": "caution",
+   "summary": "NDSU QB Nathan Hayes (oblique) is questionable with backup Preston Brown ready; UNM RB Humphrey (ankle) iffy; weather calm, light winds near 5-10 mph.",
    "flags": [
-    "No confirmed injury or opt-out n",
-    "Weather: mid-30s to low-50s, win",
-    "Both teams on short prep after D"
+    "NDSU starting QB Nathan Hayes qu",
+    "Backup QB Preston Brown possible",
+    "New Mexico RB Scottre Humphrey ("
    ],
-   "checkedAt": "2026-12-02T12:48:01.402124+00:00",
+   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
    "source": "claude"
   },
   "2026-regular-14:401869546": {
    "weekKey": "2026-regular-14",
    "matchup": "Louisiana Tech @ Georgia Southern",
-   "severity": "caution",
-   "summary": "Sun Belt title game: winds light (under 10 mph) but 60% storm chance Friday night; no confirmed QB or starter news found.",
+   "severity": "clear",
+   "summary": "Baker starting for LA Tech, only a WR and DL out; Statesboro winds 5-8 mph with shower chance, minimal impact on a spread play.",
    "flags": [
-    "scattered thunderstorms / shower",
-    "no injury or QB report confirmed",
-    "conference championship game, no"
+    "LA Tech WR and DL listed out on ",
+    "Scattered showers/storms possibl",
+    "Teams met 6 days earlier, Georgi"
    ],
-   "checkedAt": "2026-12-02T12:48:01.402124+00:00",
+   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
+   "source": "claude"
+  },
+  "2026-regular-14:401869536": {
+   "weekKey": "2026-regular-14",
+   "matchup": "Toledo @ Buffalo",
+   "severity": "clear",
+   "summary": "Both starting QBs (Richter, Wright) expected to play, no notable injuries or opt-outs reported, and Ford Field is a dome so weather is a non-factor.",
+   "flags": [
+    "dome venue: no weather risk for ",
+    "no reported QB or key starter in",
+    "conference title game, no bowl o"
+   ],
+   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
+   "source": "claude"
+  },
+  "2026-regular-14:401858318": {
+   "weekKey": "2026-regular-14",
+   "matchup": "Wake Forest @ Miami",
+   "severity": "caution",
+   "summary": "Wake QB Gio Lopez probable but on report; several Wake starters out, Miami gets Toney back; weather fine, near 72F, light wind.",
+   "flags": [
+    "Wake QB Gio Lopez listed probabl",
+    "Wake out: RB Ty Clark, DL Sydir ",
+    "Wake DB Rushaun Tongue doubtful"
+   ],
+   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
+   "source": "claude"
+  },
+  "2026-regular-14:401869532": {
+   "weekKey": "2026-regular-14",
+   "matchup": "North Texas @ UTSA",
+   "severity": "avoid",
+   "summary": "North Texas QB room is decimated: starter Jackson (broken collarbone) is a game-time call, QBs Jimerson and Ditta are out, WR Tyre may start.",
+   "flags": [
+    "Starting QB Tayven Jackson quest",
+    "Backup QB Chris Jimerson Jr. out",
+    "No. 2 QB Chaston Ditta sidelined"
+   ],
+   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
+   "source": "claude"
+  },
+  "2026-regular-14:401869533": {
+   "weekKey": "2026-regular-14",
+   "matchup": "Texas Tech @ Utah",
+   "severity": "clear",
+   "summary": "Both starting QBs (Dampier, Castellanos) healthy; indoor AT&T Stadium means no weather risk; only depth defenders out or questionable.",
+   "flags": [
+    "Utah DT Karson Kaufusi doubtful/",
+    "Texas Tech WR Jalen Jones and S ",
+    "Retractable roof dome venue: no "
+   ],
+   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
    "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-12-02T12:48:01.402124+00:00"
+ "updatedAt": "2026-12-04T08:42:03.677397+00:00"
 }

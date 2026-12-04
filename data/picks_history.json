@@ -1804,6 +1804,34 @@
    "season": 2026,
    "seasonType": "regular",
    "week": 14,
+   "gameId": 401869542,
+   "matchup": "San Diego State @ Boise State",
+   "homeTeam": "Boise State",
+   "awayTeam": "San Diego State",
+   "startDate": "2026-12-05T01:00:00.000Z",
+   "type": "total",
+   "pick": "Over 57.5",
+   "side": "over",
+   "line": 57.5,
+   "price": -110,
+   "prob": 0.587,
+   "ev": 0.1213,
+   "detail": "Model total 64.5 vs market 57.5",
+   "pickedAt": "2026-12-04T08:43:07.158944+00:00",
+   "openLine": 58.0,
+   "openPrice": -110,
+   "openAt": "2026-12-02T12:48:28.988193+00:00",
+   "result": null,
+   "clv": {
+    "pts": -0.5,
+    "closeLine": 57.5,
+    "at": "2026-12-04T08:42:03.677397+00:00"
+   }
+  },
+  {
+   "season": 2026,
+   "seasonType": "regular",
+   "week": 14,
    "gameId": 401869536,
    "matchup": "Toledo @ Buffalo",
    "homeTeam": "Buffalo",
@@ -1817,7 +1845,7 @@
    "prob": 0.586,
    "ev": 0.1179,
    "detail": "Model total 42.6 vs market 49.5",
-   "pickedAt": "2026-12-02T12:48:28.988170+00:00",
+   "pickedAt": "2026-12-04T08:43:07.158959+00:00",
    "openLine": 49.5,
    "openPrice": -110,
    "openAt": "2026-12-02T12:48:28.988177+00:00",
@@ -1825,62 +1853,6 @@
    "clv": {
     "pts": 0.0,
     "closeLine": 49.5,
-    "at": "2026-12-02T12:48:01.402124+00:00"
-   }
-  },
-  {
-   "season": 2026,
-   "seasonType": "regular",
-   "week": 14,
-   "gameId": 401869532,
-   "matchup": "North Texas @ UTSA",
-   "homeTeam": "UTSA",
-   "awayTeam": "North Texas",
-   "startDate": "2026-12-06T01:00:00.000Z",
-   "type": "spread",
-   "pick": "North Texas +7",
-   "side": "away",
-   "line": 7.0,
-   "price": -110,
-   "prob": 0.583,
-   "ev": 0.1129,
-   "detail": "Model line: UTSA -1.2 vs market -7.0",
-   "pickedAt": "2026-12-02T12:48:28.988184+00:00",
-   "openLine": 7.0,
-   "openPrice": -110,
-   "openAt": "2026-12-02T12:48:28.988186+00:00",
-   "result": null,
-   "clv": {
-    "pts": 0.0,
-    "closeLine": 7.0,
-    "at": "2026-12-02T12:48:01.402124+00:00"
-   }
-  },
-  {
-   "season": 2026,
-   "seasonType": "regular",
-   "week": 14,
-   "gameId": 401869542,
-   "matchup": "San Diego State @ Boise State",
-   "homeTeam": "Boise State",
-   "awayTeam": "San Diego State",
-   "startDate": "2026-12-05T01:00:00.000Z",
-   "type": "total",
-   "pick": "Over 58",
-   "side": "over",
-   "line": 58.0,
-   "price": -110,
-   "prob": 0.581,
-   "ev": 0.1096,
-   "detail": "Model total 64.5 vs market 58",
-   "pickedAt": "2026-12-02T12:48:28.988191+00:00",
-   "openLine": 58.0,
-   "openPrice": -110,
-   "openAt": "2026-12-02T12:48:28.988193+00:00",
-   "result": null,
-   "clv": {
-    "pts": 0.0,
-    "closeLine": 58.0,
     "at": "2026-12-02T12:48:01.402124+00:00"
    }
   },
@@ -1901,7 +1873,7 @@
    "prob": 0.578,
    "ev": 0.1039,
    "detail": "Model total 33.2 vs market 39.5",
-   "pickedAt": "2026-12-02T12:48:28.988196+00:00",
+   "pickedAt": "2026-12-04T08:43:07.158965+00:00",
    "openLine": 39.5,
    "openPrice": -110,
    "openAt": "2026-12-02T12:48:28.988197+00:00",
@@ -1909,7 +1881,7 @@
    "clv": {
     "pts": 0.0,
     "closeLine": 39.5,
-    "at": "2026-12-02T12:48:01.402124+00:00"
+    "at": "2026-12-04T08:42:03.677397+00:00"
    }
   },
   {
@@ -1922,22 +1894,50 @@
    "awayTeam": "Wake Forest",
    "startDate": "2026-12-05T17:00:00.000Z",
    "type": "moneyline",
-   "pick": "Wake Forest ML +140",
+   "pick": "Wake Forest ML +138",
    "side": "away",
    "line": null,
-   "price": 140,
-   "prob": 0.447,
-   "ev": 0.0731,
+   "price": 138,
+   "prob": 0.449,
+   "ev": 0.0679,
    "detail": "Model win prob 45% (raw 47%) vs implied 42%",
-   "pickedAt": "2026-12-02T12:48:28.988200+00:00",
+   "pickedAt": "2026-12-04T08:43:07.158968+00:00",
    "openLine": null,
    "openPrice": 140,
    "openAt": "2026-12-02T12:48:28.988202+00:00",
    "result": null,
    "clv": {
-    "probPts": 0.0,
-    "closePrice": 140,
-    "at": "2026-12-02T12:48:01.402124+00:00"
+    "probPts": 0.4,
+    "closePrice": 138,
+    "at": "2026-12-04T08:42:03.677397+00:00"
+   }
+  },
+  {
+   "season": 2026,
+   "seasonType": "regular",
+   "week": 14,
+   "gameId": 401869533,
+   "matchup": "Texas Tech @ Utah",
+   "homeTeam": "Utah",
+   "awayTeam": "Texas Tech",
+   "startDate": "2026-12-05T01:00:00.000Z",
+   "type": "total",
+   "pick": "Over 61",
+   "side": "over",
+   "line": 61.0,
+   "price": -110,
+   "prob": 0.544,
+   "ev": 0.0387,
+   "detail": "Model total 64.5 vs market 61",
+   "pickedAt": "2026-12-04T08:43:07.158972+00:00",
+   "openLine": 61.0,
+   "openPrice": -110,
+   "openAt": "2026-12-04T08:43:07.158974+00:00",
+   "result": null,
+   "clv": {
+    "pts": 0.0,
+    "closeLine": 61.0,
+    "at": "2026-12-04T08:42:03.677397+00:00"
    }
   }
  ]

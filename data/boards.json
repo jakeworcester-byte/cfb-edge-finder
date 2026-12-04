@@ -106905,65 +106905,65 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -2.5,
-        "overUnder": 52.5,
-        "homeMoneyline": -142,
-        "awayMoneyline": 120,
-        "formattedSpread": "Georgia Southern -2.5"
+        "spread": -3,
+        "overUnder": 51.5,
+        "homeMoneyline": -162,
+        "awayMoneyline": 136,
+        "formattedSpread": "Georgia Southern -3"
        },
        {
         "provider": "Bovada",
-        "spread": -2.5,
-        "overUnder": 52,
+        "spread": -3,
+        "overUnder": 51.5,
         "homeMoneyline": -170,
         "awayMoneyline": 145,
-        "formattedSpread": "Georgia Southern -2.5"
+        "formattedSpread": "Georgia Southern -3.0"
        }
       ],
-      "spread": -2.5,
-      "total": 52.0,
-      "mlHome": -142,
+      "spread": -3.0,
+      "total": 51.5,
+      "mlHome": -162,
       "mlAway": 145
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Georgia Southern -2.5",
+       "pick": "Georgia Southern -3",
        "team": "Georgia Southern",
        "side": "home",
-       "line": -2.5,
-       "edgePts": 3.4,
-       "prob": 0.548,
+       "line": -3.0,
+       "edgePts": 2.9,
+       "prob": 0.541,
        "price": -110,
-       "ev": 0.0464,
+       "ev": 0.0328,
        "eligible": true,
-       "detail": "Model line: Georgia Southern -5.9 vs market -2.5"
+       "detail": "Model line: Georgia Southern -5.9 vs market -3.0"
       },
       {
        "type": "total",
-       "pick": "Over 52",
+       "pick": "Over 51.5",
        "team": null,
        "side": "over",
-       "line": 52.0,
-       "edgePts": 1.5,
-       "prob": 0.519,
+       "line": 51.5,
+       "edgePts": 2.0,
+       "prob": 0.525,
        "price": -110,
-       "ev": -0.0091,
+       "ev": 0.0029,
        "eligible": false,
-       "detail": "Model total 53.5 vs market 52"
+       "detail": "Model total 53.5 vs market 51.5"
       },
       {
        "type": "moneyline",
-       "pick": "Georgia Southern ML -142",
+       "pick": "Georgia Southern ML -162",
        "team": "Georgia Southern",
        "side": "home",
        "line": null,
-       "edgePts": 5.8,
-       "prob": 0.619,
-       "price": -142,
-       "ev": 0.0543,
-       "eligible": true,
-       "detail": "Model win prob 62% (raw 64%) vs implied 59%"
+       "edgePts": 2.6,
+       "prob": 0.633,
+       "price": -162,
+       "ev": 0.0235,
+       "eligible": false,
+       "detail": "Model win prob 63% (raw 64%) vs implied 62%"
       },
       {
        "type": "moneyline",
@@ -106980,23 +106980,30 @@
       }
      ],
      "newsCheck": {
-      "severity": "caution",
-      "summary": "Sun Belt title game: winds light (under 10 mph) but 60% storm chance Friday night; no confirmed QB or starter news found.",
+      "severity": "clear",
+      "summary": "Baker starting for LA Tech, only a WR and DL out; Statesboro winds 5-8 mph with shower chance, minimal impact on a spread play.",
       "flags": [
-       "scattered thunderstorms / shower",
-       "no injury or QB report confirmed",
-       "conference championship game, no"
+       "LA Tech WR and DL listed out on ",
+       "Scattered showers/storms possibl",
+       "Teams met 6 days earlier, Georgi"
       ],
-      "checkedAt": "2026-12-02T12:48:01.402124+00:00"
+      "checkedAt": "2026-12-04T08:42:03.677397+00:00"
      },
      "result": null,
-     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
        "at": "2026-12-02T12:48:01.402124+00:00",
        "spread": -2.5,
        "total": 52.0,
        "mlHome": -142,
+       "mlAway": 145
+      },
+      {
+       "at": "2026-12-04T08:42:03.677397+00:00",
+       "spread": -3.0,
+       "total": 51.5,
+       "mlHome": -162,
        "mlAway": 145
       }
      ]
@@ -107042,39 +107049,39 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -13.5,
+        "spread": -12.5,
         "overUnder": 50.5,
-        "homeMoneyline": -550,
-        "awayMoneyline": 410,
-        "formattedSpread": "Liberty -13.5"
+        "homeMoneyline": -500,
+        "awayMoneyline": 380,
+        "formattedSpread": "Liberty -12.5"
        },
        {
         "provider": "Bovada",
-        "spread": -13,
+        "spread": -11.5,
         "overUnder": 51,
         "homeMoneyline": -550,
         "awayMoneyline": 410,
-        "formattedSpread": "Liberty -13.0"
+        "formattedSpread": "Liberty -11.5"
        }
       ],
-      "spread": -13.0,
+      "spread": -12.0,
       "total": 51.0,
-      "mlHome": -550,
+      "mlHome": -500,
       "mlAway": 410
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Liberty -13",
+       "pick": "Liberty -12",
        "team": "Liberty",
        "side": "home",
-       "line": -13.0,
-       "edgePts": 0.9,
-       "prob": 0.513,
+       "line": -12.0,
+       "edgePts": 1.9,
+       "prob": 0.528,
        "price": -110,
-       "ev": -0.0202,
+       "ev": 0.0071,
        "eligible": false,
-       "detail": "Model line: Liberty -13.9 vs market -13.0"
+       "detail": "Model line: Liberty -13.9 vs market -12.0 (filtered: market moved -1.5 pts against)"
       },
       {
        "type": "total",
@@ -107091,16 +107098,16 @@
       },
       {
        "type": "moneyline",
-       "pick": "Liberty ML -550",
+       "pick": "Liberty ML -500",
        "team": "Liberty",
        "side": "home",
        "line": null,
-       "edgePts": -3.5,
-       "prob": 0.827,
-       "price": -550,
-       "ev": -0.0229,
+       "edgePts": -2.2,
+       "prob": 0.821,
+       "price": -500,
+       "ev": -0.0148,
        "eligible": false,
-       "detail": "Model win prob 83% (raw 81%) vs implied 85%"
+       "detail": "Model win prob 82% (raw 81%) vs implied 83%"
       },
       {
        "type": "moneyline",
@@ -107117,7 +107124,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -107131,6 +107138,13 @@
        "spread": -13.0,
        "total": 51.0,
        "mlHome": -550,
+       "mlAway": 410
+      },
+      {
+       "at": "2026-12-04T08:42:03.677397+00:00",
+       "spread": -12.0,
+       "total": 51.0,
+       "mlHome": -500,
        "mlAway": 410
       }
      ]
@@ -107176,52 +107190,52 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -16.5,
+        "spread": -17.5,
         "overUnder": 57.5,
         "homeMoneyline": -800,
         "awayMoneyline": 550,
-        "formattedSpread": "Boise State -16.5"
+        "formattedSpread": "Boise State -17.5"
        },
        {
         "provider": "Bovada",
-        "spread": -16.5,
-        "overUnder": 58.5,
+        "spread": -17.5,
+        "overUnder": 57.5,
         "homeMoneyline": -725,
         "awayMoneyline": 500,
-        "formattedSpread": "Boise State -16.5"
+        "formattedSpread": "Boise State -17.5"
        }
       ],
-      "spread": -16.5,
-      "total": 58.0,
+      "spread": -17.5,
+      "total": 57.5,
       "mlHome": -725,
       "mlAway": 550
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Boise State -16.5",
+       "pick": "Boise State -17.5",
        "team": "Boise State",
        "side": "home",
-       "line": -16.5,
-       "edgePts": 2.1,
-       "prob": 0.529,
+       "line": -17.5,
+       "edgePts": 1.1,
+       "prob": 0.515,
        "price": -110,
-       "ev": 0.0108,
-       "eligible": true,
-       "detail": "Model line: Boise State -18.6 vs market -16.5"
+       "ev": -0.0165,
+       "eligible": false,
+       "detail": "Model line: Boise State -18.6 vs market -17.5"
       },
       {
        "type": "total",
-       "pick": "Over 58",
+       "pick": "Over 57.5",
        "team": null,
        "side": "over",
-       "line": 58.0,
-       "edgePts": 6.5,
-       "prob": 0.581,
+       "line": 57.5,
+       "edgePts": 7.0,
+       "prob": 0.587,
        "price": -110,
-       "ev": 0.1096,
+       "ev": 0.1213,
        "eligible": true,
-       "detail": "Model total 64.5 vs market 58"
+       "detail": "Model total 64.5 vs market 57.5"
       },
       {
        "type": "moneyline",
@@ -107252,16 +107266,16 @@
      ],
      "newsCheck": {
       "severity": "caution",
-      "summary": "Reports conflict on Boise QB Madsen's health, several WRs questionable, and Boise forecast shows rain with 12-14 mph wind, pressuring the Over.",
+      "summary": "Rain showers and roughly 15-20 mph NW wind at kickoff, plus SDSU RB Javion Kinnard questionable; no QB ruled out.",
       "flags": [
-       "Conflicting reports on Boise Sta",
-       "Boise WRs Jones and Bates listed",
-       "San Diego State carrying a long "
+       "Pac-12 title game at Boise, wet ",
+       "NW wind around 15-20 mph with gu",
+       "SDSU RB Javion Kinnard (813 rush"
       ],
-      "checkedAt": "2026-12-02T12:48:01.402124+00:00"
+      "checkedAt": "2026-12-04T08:42:03.677397+00:00"
      },
      "result": null,
-     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -107274,6 +107288,13 @@
        "at": "2026-12-02T12:48:01.402124+00:00",
        "spread": -16.5,
        "total": 58.0,
+       "mlHome": -725,
+       "mlAway": 550
+      },
+      {
+       "at": "2026-12-04T08:42:03.677397+00:00",
+       "spread": -17.5,
+       "total": 57.5,
        "mlHome": -725,
        "mlAway": 550
       }
@@ -107322,23 +107343,23 @@
         "provider": "DraftKings",
         "spread": -2.5,
         "overUnder": 61.5,
-        "homeMoneyline": -148,
-        "awayMoneyline": 124,
+        "homeMoneyline": -135,
+        "awayMoneyline": 114,
         "formattedSpread": "Utah -2.5"
        },
        {
         "provider": "Bovada",
         "spread": -2.5,
-        "overUnder": 61.5,
+        "overUnder": 61,
         "homeMoneyline": -140,
         "awayMoneyline": 120,
         "formattedSpread": "Utah -2.5"
        }
       ],
       "spread": -2.5,
-      "total": 61.5,
-      "mlHome": -140,
-      "mlAway": 124
+      "total": 61.0,
+      "mlHome": -135,
+      "mlAway": 120
      },
      "bets": [
       {
@@ -107356,46 +107377,56 @@
       },
       {
        "type": "total",
-       "pick": "Over 61.5",
+       "pick": "Over 61",
        "team": null,
        "side": "over",
-       "line": 61.5,
-       "edgePts": 3.0,
-       "prob": 0.538,
+       "line": 61.0,
+       "edgePts": 3.5,
+       "prob": 0.544,
        "price": -110,
-       "ev": 0.0267,
-       "eligible": false,
-       "detail": "Model total 64.5 vs market 61.5"
+       "ev": 0.0387,
+       "eligible": true,
+       "detail": "Model total 64.5 vs market 61"
       },
       {
        "type": "moneyline",
-       "pick": "Utah ML -140",
+       "pick": "Utah ML -135",
        "team": "Utah",
        "side": "home",
        "line": null,
-       "edgePts": -1.4,
-       "prob": 0.575,
-       "price": -140,
-       "ev": -0.0136,
+       "edgePts": -0.6,
+       "prob": 0.571,
+       "price": -135,
+       "ev": -0.0053,
        "eligible": false,
-       "detail": "Model win prob 58% (raw 57%) vs implied 58%"
+       "detail": "Model win prob 57% (raw 57%) vs implied 57%"
       },
       {
        "type": "moneyline",
-       "pick": "Texas Tech ML +124",
+       "pick": "Texas Tech ML +120",
        "team": "Texas Tech",
        "side": "away",
        "line": null,
-       "edgePts": -1.5,
-       "prob": 0.438,
-       "price": 124,
-       "ev": -0.0189,
+       "edgePts": -2.3,
+       "prob": 0.442,
+       "price": 120,
+       "ev": -0.0284,
        "eligible": false,
        "detail": "Model win prob 44% (raw 43%) vs implied 45%"
       }
      ],
+     "newsCheck": {
+      "severity": "clear",
+      "summary": "Both starting QBs (Dampier, Castellanos) healthy; indoor AT&T Stadium means no weather risk; only depth defenders out or questionable.",
+      "flags": [
+       "Utah DT Karson Kaufusi doubtful/",
+       "Texas Tech WR Jalen Jones and S ",
+       "Retractable roof dome venue: no "
+      ],
+      "checkedAt": "2026-12-04T08:42:03.677397+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -107410,6 +107441,13 @@
        "total": 61.5,
        "mlHome": -140,
        "mlAway": 124
+      },
+      {
+       "at": "2026-12-04T08:42:03.677397+00:00",
+       "spread": -2.5,
+       "total": 61.0,
+       "mlHome": -135,
+       "mlAway": 120
       }
      ]
     },
@@ -107528,8 +107566,18 @@
        "detail": "Model win prob 73% (raw 71%) vs implied 74%"
       }
      ],
+     "newsCheck": {
+      "severity": "clear",
+      "summary": "Both starting QBs (Richter, Wright) expected to play, no notable injuries or opt-outs reported, and Ford Field is a dome so weather is a non-factor.",
+      "flags": [
+       "dome venue: no weather risk for ",
+       "no reported QB or key starter in",
+       "conference title game, no bowl o"
+      ],
+      "checkedAt": "2026-12-04T08:42:03.677397+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
        "at": "2026-12-02T12:48:01.402124+00:00",
@@ -107581,39 +107629,39 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -3.5,
-        "overUnder": 56.5,
-        "homeMoneyline": -166,
-        "awayMoneyline": 140,
-        "formattedSpread": "Miami -3.5"
+        "spread": -3,
+        "overUnder": 57.5,
+        "homeMoneyline": -162,
+        "awayMoneyline": 136,
+        "formattedSpread": "Miami -3"
        },
        {
         "provider": "Bovada",
-        "spread": -3.5,
+        "spread": -3,
         "overUnder": 57,
         "homeMoneyline": -163,
         "awayMoneyline": 138,
-        "formattedSpread": "Miami -3.5"
+        "formattedSpread": "Miami -3.0"
        }
       ],
-      "spread": -3.5,
+      "spread": -3.0,
       "total": 57.0,
-      "mlHome": -163,
-      "mlAway": 140
+      "mlHome": -162,
+      "mlAway": 138
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Wake Forest +3.5",
+       "pick": "Wake Forest +3",
        "team": "Wake Forest",
        "side": "away",
-       "line": 3.5,
-       "edgePts": 2.4,
-       "prob": 0.534,
+       "line": 3.0,
+       "edgePts": 1.9,
+       "prob": 0.527,
        "price": -110,
-       "ev": 0.0199,
-       "eligible": true,
-       "detail": "Model line: Miami -1.1 vs market -3.5"
+       "ev": 0.0063,
+       "eligible": false,
+       "detail": "Model line: Miami -1.1 vs market -3.0"
       },
       {
        "type": "total",
@@ -107630,33 +107678,43 @@
       },
       {
        "type": "moneyline",
-       "pick": "Miami ML -163",
+       "pick": "Miami ML -162",
        "team": "Miami",
        "side": "home",
        "line": null,
-       "edgePts": -9.2,
+       "edgePts": -9.0,
        "prob": 0.569,
-       "price": -163,
-       "ev": -0.0815,
+       "price": -162,
+       "ev": -0.0804,
        "eligible": false,
        "detail": "Model win prob 57% (raw 53%) vs implied 62%"
       },
       {
        "type": "moneyline",
-       "pick": "Wake Forest ML +140",
+       "pick": "Wake Forest ML +138",
        "team": "Wake Forest",
        "side": "away",
        "line": null,
-       "edgePts": 5.5,
-       "prob": 0.447,
-       "price": 140,
-       "ev": 0.0731,
+       "edgePts": 5.2,
+       "prob": 0.449,
+       "price": 138,
+       "ev": 0.0679,
        "eligible": true,
        "detail": "Model win prob 45% (raw 47%) vs implied 42%"
       }
      ],
+     "newsCheck": {
+      "severity": "caution",
+      "summary": "Wake QB Gio Lopez probable but on report; several Wake starters out, Miami gets Toney back; weather fine, near 72F, light wind.",
+      "flags": [
+       "Wake QB Gio Lopez listed probabl",
+       "Wake out: RB Ty Clark, DL Sydir ",
+       "Wake DB Rushaun Tongue doubtful"
+      ],
+      "checkedAt": "2026-12-04T08:42:03.677397+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -107671,6 +107729,13 @@
        "total": 57.0,
        "mlHome": -163,
        "mlAway": 140
+      },
+      {
+       "at": "2026-12-04T08:42:03.677397+00:00",
+       "spread": -3.0,
+       "total": 57.0,
+       "mlHome": -162,
+       "mlAway": 138
       }
      ]
     },
@@ -107715,22 +107780,22 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -9.5,
-        "overUnder": 44.5,
+        "spread": -7.5,
+        "overUnder": 43.5,
         "homeMoneyline": -345,
         "awayMoneyline": 275,
-        "formattedSpread": "Georgia -9.5"
+        "formattedSpread": "Georgia -7.5"
        },
        {
         "provider": "Bovada",
-        "spread": -8.5,
+        "spread": -8,
         "overUnder": 44,
         "homeMoneyline": -355,
         "awayMoneyline": 280,
-        "formattedSpread": "Georgia -8.5"
+        "formattedSpread": "Georgia -8.0"
        }
       ],
-      "spread": -9.0,
+      "spread": -8.0,
       "total": 44.0,
       "mlHome": -345,
       "mlAway": 280
@@ -107738,16 +107803,16 @@
      "bets": [
       {
        "type": "spread",
-       "pick": "Texas +9",
+       "pick": "Texas +8",
        "team": "Texas",
        "side": "away",
-       "line": 9.0,
-       "edgePts": 1.4,
-       "prob": 0.52,
+       "line": 8.0,
+       "edgePts": 0.4,
+       "prob": 0.506,
        "price": -110,
-       "ev": -0.0065,
+       "ev": -0.0338,
        "eligible": false,
-       "detail": "Model line: Georgia -7.6 vs market -9.0"
+       "detail": "Model line: Georgia -7.6 vs market -8.0"
       },
       {
        "type": "total",
@@ -107790,7 +107855,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -107802,6 +107867,13 @@
       {
        "at": "2026-12-02T12:48:01.402124+00:00",
        "spread": -9.0,
+       "total": 44.0,
+       "mlHome": -345,
+       "mlAway": 280
+      },
+      {
+       "at": "2026-12-04T08:42:03.677397+00:00",
+       "spread": -8.0,
        "total": 44.0,
        "mlHome": -345,
        "mlAway": 280
@@ -107849,39 +107921,39 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": 14,
+        "spread": -14,
         "overUnder": 38.5,
-        "homeMoneyline": 500,
-        "awayMoneyline": -700,
-        "formattedSpread": "UCLA -14"
+        "homeMoneyline": -650,
+        "awayMoneyline": 470,
+        "formattedSpread": "Indiana -14"
        },
        {
         "provider": "Bovada",
-        "spread": 14,
+        "spread": -14,
         "overUnder": 38,
-        "homeMoneyline": 460,
-        "awayMoneyline": -625,
-        "formattedSpread": "UCLA -14"
+        "homeMoneyline": -625,
+        "awayMoneyline": 460,
+        "formattedSpread": "Indiana -14"
        }
       ],
-      "spread": 14.0,
+      "spread": -14.0,
       "total": 38.0,
-      "mlHome": 500,
-      "mlAway": -625
+      "mlHome": -625,
+      "mlAway": 470
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Indiana +14",
-       "team": "Indiana",
-       "side": "home",
+       "pick": "UCLA +14",
+       "team": "UCLA",
+       "side": "away",
        "line": 14.0,
-       "edgePts": 22.4,
-       "prob": 0.79,
+       "edgePts": 5.6,
+       "prob": 0.58,
        "price": -110,
-       "ev": 0.5072,
+       "ev": 0.1072,
        "eligible": false,
-       "detail": "Model line: Indiana -8.4 vs market +14.0 (capped: >6.5 pt gap)"
+       "detail": "Model line: Indiana -8.4 vs market -14.0 (filtered: market moved -28.0 pts against)"
       },
       {
        "type": "total",
@@ -107898,33 +107970,33 @@
       },
       {
        "type": "moneyline",
-       "pick": "Indiana ML +500",
+       "pick": "Indiana ML -625",
        "team": "Indiana",
        "side": "home",
        "line": null,
-       "edgePts": 53.6,
-       "prob": 0.461,
-       "price": 500,
-       "ev": 1.7672,
+       "edgePts": -16.0,
+       "prob": 0.774,
+       "price": -625,
+       "ev": -0.102,
        "eligible": false,
-       "detail": "Model win prob 46% (raw 70%) vs implied 17% (capped: >10% raw gap)"
+       "detail": "Model win prob 77% (raw 70%) vs implied 86%"
       },
       {
        "type": "moneyline",
-       "pick": "UCLA ML -625",
+       "pick": "UCLA ML +470",
        "team": "UCLA",
        "side": "away",
        "line": null,
-       "edgePts": -56.4,
-       "prob": 0.552,
-       "price": -625,
-       "ev": -0.36,
+       "edgePts": 12.2,
+       "prob": 0.243,
+       "price": 470,
+       "ev": 0.3836,
        "eligible": false,
-       "detail": "Model win prob 55% (raw 30%) vs implied 86%"
+       "detail": "Model win prob 24% (raw 30%) vs implied 18% (capped: >10% raw gap)"
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
        "at": "2026-12-02T12:48:01.402124+00:00",
@@ -107932,6 +108004,13 @@
        "total": 38.0,
        "mlHome": 500,
        "mlAway": -625
+      },
+      {
+       "at": "2026-12-04T08:42:03.677397+00:00",
+       "spread": -14.0,
+       "total": 38.0,
+       "mlHome": -625,
+       "mlAway": 470
       }
      ]
     },
@@ -107976,65 +108055,65 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -7,
-        "overUnder": 54.5,
-        "homeMoneyline": -278,
-        "awayMoneyline": 225,
-        "formattedSpread": "UTSA -7"
+        "spread": -4.5,
+        "overUnder": 56.5,
+        "homeMoneyline": -205,
+        "awayMoneyline": 170,
+        "formattedSpread": "UTSA -4.5"
        },
        {
         "provider": "Bovada",
-        "spread": -7,
-        "overUnder": 55,
+        "spread": -5,
+        "overUnder": 57,
         "homeMoneyline": -300,
         "awayMoneyline": 250,
-        "formattedSpread": "UTSA -7.0"
+        "formattedSpread": "UTSA -5.0"
        }
       ],
-      "spread": -7.0,
-      "total": 55.0,
-      "mlHome": -278,
+      "spread": -5.0,
+      "total": 57.0,
+      "mlHome": -205,
       "mlAway": 250
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "North Texas +7",
+       "pick": "North Texas +5",
        "team": "North Texas",
        "side": "away",
-       "line": 7.0,
-       "edgePts": 5.8,
-       "prob": 0.583,
+       "line": 5.0,
+       "edgePts": 3.8,
+       "prob": 0.555,
        "price": -110,
-       "ev": 0.1129,
-       "eligible": true,
-       "detail": "Model line: UTSA -1.2 vs market -7.0"
+       "ev": 0.059,
+       "eligible": false,
+       "detail": "Model line: UTSA -1.2 vs market -5.0 (filtered: news guardrail - North Texas QB room is decimated: starter Jackson (broken collarbone) is a game-time call, QBs Jimerson and Ditta are out, WR Tyre may start.)"
       },
       {
        "type": "total",
-       "pick": "Over 55",
+       "pick": "Over 57",
        "team": null,
        "side": "over",
-       "line": 55.0,
-       "edgePts": 16.6,
-       "prob": 0.699,
+       "line": 57.0,
+       "edgePts": 14.6,
+       "prob": 0.677,
        "price": -110,
-       "ev": 0.335,
+       "ev": 0.2926,
        "eligible": false,
-       "detail": "Model total 71.6 vs market 55 (capped: >7.5 pt gap)"
+       "detail": "Model total 71.6 vs market 57 (capped: >7.5 pt gap)"
       },
       {
        "type": "moneyline",
-       "pick": "UTSA ML -278",
+       "pick": "UTSA ML -205",
        "team": "UTSA",
        "side": "home",
        "line": null,
-       "edgePts": -20.6,
-       "prob": 0.622,
-       "price": -278,
-       "ev": -0.154,
+       "edgePts": -14.3,
+       "prob": 0.594,
+       "price": -205,
+       "ev": -0.1166,
        "eligible": false,
-       "detail": "Model win prob 62% (raw 53%) vs implied 74%"
+       "detail": "Model win prob 59% (raw 53%) vs implied 67%"
       },
       {
        "type": "moneyline",
@@ -108050,8 +108129,18 @@
        "detail": "Model win prob 39% (raw 47%) vs implied 29% (capped: >10% raw gap)"
       }
      ],
+     "newsCheck": {
+      "severity": "avoid",
+      "summary": "North Texas QB room is decimated: starter Jackson (broken collarbone) is a game-time call, QBs Jimerson and Ditta are out, WR Tyre may start.",
+      "flags": [
+       "Starting QB Tayven Jackson quest",
+       "Backup QB Chris Jimerson Jr. out",
+       "No. 2 QB Chaston Ditta sidelined"
+      ],
+      "checkedAt": "2026-12-04T08:42:03.677397+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -108065,6 +108154,13 @@
        "spread": -7.0,
        "total": 55.0,
        "mlHome": -278,
+       "mlAway": 250
+      },
+      {
+       "at": "2026-12-04T08:42:03.677397+00:00",
+       "spread": -5.0,
+       "total": 57.0,
+       "mlHome": -205,
        "mlAway": 250
       }
      ]
@@ -108110,39 +108206,39 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -7,
+        "spread": -9.5,
         "overUnder": 39.5,
-        "homeMoneyline": -285,
-        "awayMoneyline": 230,
-        "formattedSpread": "New Mexico -7"
+        "homeMoneyline": -355,
+        "awayMoneyline": 280,
+        "formattedSpread": "New Mexico -9.5"
        },
        {
         "provider": "Bovada",
-        "spread": -7,
+        "spread": -10,
         "overUnder": 39.5,
         "homeMoneyline": null,
         "awayMoneyline": null,
-        "formattedSpread": "New Mexico -7.0"
+        "formattedSpread": "New Mexico -10.0"
        }
       ],
-      "spread": -7.0,
+      "spread": -10.0,
       "total": 39.5,
-      "mlHome": -285,
-      "mlAway": 230
+      "mlHome": -355,
+      "mlAway": 280
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "New Mexico -7",
-       "team": "New Mexico",
-       "side": "home",
-       "line": -7.0,
-       "edgePts": 0.5,
-       "prob": 0.507,
+       "pick": "North Dakota State +10",
+       "team": "North Dakota State",
+       "side": "away",
+       "line": 10.0,
+       "edgePts": 2.5,
+       "prob": 0.536,
        "price": -110,
-       "ev": -0.033,
+       "ev": 0.0241,
        "eligible": false,
-       "detail": "Model line: New Mexico -7.5 vs market -7.0"
+       "detail": "Model line: New Mexico -7.5 vs market -10.0 (filtered: market moved -3.0 pts against)"
       },
       {
        "type": "total",
@@ -108159,43 +108255,43 @@
       },
       {
        "type": "moneyline",
-       "pick": "New Mexico ML -285",
+       "pick": "New Mexico ML -355",
        "team": "New Mexico",
        "side": "home",
        "line": null,
-       "edgePts": -5.9,
-       "prob": 0.708,
-       "price": -285,
-       "ev": -0.0436,
+       "edgePts": -9.9,
+       "prob": 0.726,
+       "price": -355,
+       "ev": -0.0696,
        "eligible": false,
-       "detail": "Model win prob 71% (raw 68%) vs implied 74%"
+       "detail": "Model win prob 73% (raw 68%) vs implied 78%"
       },
       {
        "type": "moneyline",
-       "pick": "North Dakota State ML +230",
+       "pick": "North Dakota State ML +280",
        "team": "North Dakota State",
        "side": "away",
        "line": null,
-       "edgePts": 1.5,
-       "prob": 0.312,
-       "price": 230,
-       "ev": 0.0281,
+       "edgePts": 5.5,
+       "prob": 0.294,
+       "price": 280,
+       "ev": 0.1156,
        "eligible": false,
-       "detail": "Model win prob 31% (raw 32%) vs implied 30%"
+       "detail": "Model win prob 29% (raw 32%) vs implied 26%"
       }
      ],
      "newsCheck": {
-      "severity": "clear",
-      "summary": "Mountain West title game: no reported QB or key starter issues; Friday night Albuquerque forecast is cool, mostly cloudy, dry, light winds under 10 mph.",
+      "severity": "caution",
+      "summary": "NDSU QB Nathan Hayes (oblique) is questionable with backup Preston Brown ready; UNM RB Humphrey (ankle) iffy; weather calm, light winds near 5-10 mph.",
       "flags": [
-       "No confirmed injury or opt-out n",
-       "Weather: mid-30s to low-50s, win",
-       "Both teams on short prep after D"
+       "NDSU starting QB Nathan Hayes qu",
+       "Backup QB Preston Brown possible",
+       "New Mexico RB Scottre Humphrey ("
       ],
-      "checkedAt": "2026-12-02T12:48:01.402124+00:00"
+      "checkedAt": "2026-12-04T08:42:03.677397+00:00"
      },
      "result": null,
-     "lockedAt": "2026-12-02T12:48:01.402124+00:00",
+     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
        "at": "2026-12-02T12:48:01.402124+00:00",
@@ -108203,6 +108299,13 @@
        "total": 39.5,
        "mlHome": -285,
        "mlAway": 230
+      },
+      {
+       "at": "2026-12-04T08:42:03.677397+00:00",
+       "spread": -10.0,
+       "total": 39.5,
+       "mlHome": -355,
+       "mlAway": 280
       }
      ]
     }
