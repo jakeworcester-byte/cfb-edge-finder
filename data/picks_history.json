@@ -1821,7 +1821,12 @@
    "openLine": 58.0,
    "openPrice": -110,
    "openAt": "2026-12-02T12:48:28.988193+00:00",
-   "result": null,
+   "result": {
+    "homeScore": 28,
+    "awayScore": 17,
+    "outcome": "loss",
+    "profit": -10.0
+   },
    "clv": {
     "pts": -0.5,
     "closeLine": 57.5,
@@ -1877,7 +1882,12 @@
    "openLine": 39.5,
    "openPrice": -110,
    "openAt": "2026-12-02T12:48:28.988197+00:00",
-   "result": null,
+   "result": {
+    "homeScore": 30,
+    "awayScore": 27,
+    "outcome": "loss",
+    "profit": -10.0
+   },
    "clv": {
     "pts": 0.0,
     "closeLine": 39.5,
@@ -1933,7 +1943,12 @@
    "openLine": 61.0,
    "openPrice": -110,
    "openAt": "2026-12-04T08:43:07.158974+00:00",
-   "result": null,
+   "result": {
+    "homeScore": 34,
+    "awayScore": 33,
+    "outcome": "win",
+    "profit": 9.09
+   },
    "clv": {
     "pts": 0.0,
     "closeLine": 61.0,

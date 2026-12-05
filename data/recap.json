@@ -1,23 +1,16 @@
 {
- "weekKey": "2026-regular-13",
- "factsHash": "6fbc63c5c86196d3",
+ "weekKey": "2026-regular-14",
+ "factsHash": "76ae9963295940f8",
  "source": "claude",
  "lastError": null,
- "generatedAt": "2026-11-29T16:51:14.494865+00:00",
- "headline": "Seventeen Wins, Nineteen Losses, And A Moneyline Habit We Cannot Quit",
+ "generatedAt": "2026-12-05T20:15:20.038967+00:00",
+ "headline": "Four Bets, Two Bucks Gone, And We Call That Progress",
  "paragraphs": [
-  "The moneyline column is where this week went to die. Seven tickets, a 2-5 record, and negative $29.36 of the week's negative $33.01, which means the other twenty nine plays collectively lost about as much as a vending machine takes. Spreads went 9-9 for negative $8.19. Totals went 6-5 and actually made $4.54. Then the model saw a plus number and could not help itself.",
-  "Sixty nine games got graded, thirty eight got passed on, and thirty one produced thirty six tickets at ten dollars apiece. The model expected to hit 54.4 percent and hit 47.2, for an ROI of negative 9.2. The published top five, the plays we put our name on in public, went 1-4 for negative $26.50 and an ROI of negative 53, which is a remarkable way to lose three quarters of the week's damage in five bets. The model's own expectation on those five was 47.8 percent, so it knowingly printed a coin flip and lost the flip four times.",
-  "The one thing worth framing is Virginia moneyline at plus 135, taken at a 47 percent model probability, cashing for $13.50 against Virginia Tech 37-13. The one thing worth burying is Kansas State at plus 170, a 42 percent play the model called a 9.3 point edge, which ended 38-20 the wrong way. Lines moved on twenty eight plays and 15 of them, or 53.6 percent, drifted our direction, which is the market politely agreeing and then not paying.",
-  "That leaves ten real weeks at 256-323-15 across 594 plays, negative $753.11, ROI of negative 12.7, with the model still insisting it should be winning 60.1 percent while winning 44.2. There is one profitable week on the books, 40-25-1 and plus $110.47 at 16.7 percent ROI, and it was graded in hindsight with the scores already sitting there. Scoring your own homework after the bell is not a bet. It is a hobby."
+  "Five games got graded, one got the silent treatment, and four tickets went out at ten dollars apiece. The damage was $1.82. After the autumn this model has had, losing less than the price of a gas station coffee counts as a spiritual victory. The record says 2-2, the ROI says negative 4.5 percent, and the only honest summary is that nothing happened and nothing happening was an improvement.",
+  "The one swing worth replaying was Over 61 in Texas Tech at Utah, a 3.5 point edge the model gave a 54 percent chance, cashed by a 34 to 33 final that could not have been scripted tighter. Then there is Boise State 28, San Diego State 17, where the model wanted Over 57.5 with a seven point edge and 59 percent confidence. Forty five points. The biggest edge of the week was also the most wrong, which is becoming a theme.",
+  "Totals went 1-2 for negative $10.91, the lone spread play went 1-0 for $9.09, and the published top five was just the three totals, so it posted a negative 36.4 percent ROI while the week as a whole barely flinched. Both plays whose lines moved moved toward the model, which is flattering and worth zero dollars. Season to date, eleven real weeks: 258-325-15, negative $754.93, negative 12.6 percent."
  ],
  "recent": [
-  {
-   "weekKey": "2026-regular-11",
-   "label": "Week 11",
-   "headline": "Seventy Eight Plays, Fifty Five Cents Lost, Zero Stories Told",
-   "opening": "Sixty seven games got graded, twenty two were deemed unworthy of an opinion, and forty five produced seventy eight tickets at ten dollars each. Seven hundred ei"
-  },
   {
    "weekKey": "2026-regular-12",
    "label": "Week 12",
@@ -29,6 +22,12 @@
    "label": "Week 13",
    "headline": "Seventeen Wins, Nineteen Losses, And A Moneyline Habit We Cannot Quit",
    "opening": "The moneyline column is where this week went to die. Seven tickets, a 2-5 record, and negative $29.36 of the week's negative $33.01, which means the other twent"
+  },
+  {
+   "weekKey": "2026-regular-14",
+   "label": "Week 14",
+   "headline": "Four Bets, Two Bucks Gone, And We Call That Progress",
+   "opening": "Five games got graded, one got the silent treatment, and four tickets went out at ten dollars apiece. The damage was $1.82. After the autumn this model has had,"
   }
  ]
 }

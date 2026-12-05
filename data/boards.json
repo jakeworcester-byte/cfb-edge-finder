@@ -106989,7 +106989,24 @@
       ],
       "checkedAt": "2026-12-04T08:42:03.677397+00:00"
      },
-     "result": null,
+     "result": {
+      "homeScore": 41,
+      "awayScore": 17,
+      "calls": [
+       {
+        "type": "spread",
+        "pick": "Georgia Southern -3",
+        "side": "home",
+        "line": -3.0,
+        "price": -110,
+        "prob": 0.541,
+        "edgePts": 2.9,
+        "ev": 0.0328,
+        "outcome": "win",
+        "profit": 9.09
+       }
+      ]
+     },
      "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
@@ -107123,7 +107140,11 @@
        "detail": "Model win prob 19% (raw 19%) vs implied 20%"
       }
      ],
-     "result": null,
+     "result": {
+      "homeScore": 17,
+      "awayScore": 20,
+      "calls": []
+     },
      "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
@@ -107274,7 +107295,24 @@
       ],
       "checkedAt": "2026-12-04T08:42:03.677397+00:00"
      },
-     "result": null,
+     "result": {
+      "homeScore": 28,
+      "awayScore": 17,
+      "calls": [
+       {
+        "type": "total",
+        "pick": "Over 57.5",
+        "side": "over",
+        "line": 57.5,
+        "price": -110,
+        "prob": 0.587,
+        "edgePts": 7.0,
+        "ev": 0.1213,
+        "outcome": "loss",
+        "profit": -10.0
+       }
+      ]
+     },
      "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
@@ -107425,7 +107463,24 @@
       ],
       "checkedAt": "2026-12-04T08:42:03.677397+00:00"
      },
-     "result": null,
+     "result": {
+      "homeScore": 34,
+      "awayScore": 33,
+      "calls": [
+       {
+        "type": "total",
+        "pick": "Over 61",
+        "side": "over",
+        "line": 61.0,
+        "price": -110,
+        "prob": 0.544,
+        "edgePts": 3.5,
+        "ev": 0.0387,
+        "outcome": "win",
+        "profit": 9.09
+       }
+      ]
+     },
      "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
@@ -107780,11 +107835,11 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -7.5,
-        "overUnder": 43.5,
+        "spread": -8.5,
+        "overUnder": 44.5,
         "homeMoneyline": -345,
         "awayMoneyline": 275,
-        "formattedSpread": "Georgia -7.5"
+        "formattedSpread": "Georgia -8.5"
        },
        {
         "provider": "Bovada",
@@ -107855,7 +107910,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
+     "lockedAt": "2026-12-05T20:15:20.038967+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -107922,7 +107977,7 @@
        {
         "provider": "DraftKings",
         "spread": -14,
-        "overUnder": 38.5,
+        "overUnder": 39.5,
         "homeMoneyline": -650,
         "awayMoneyline": 470,
         "formattedSpread": "Indiana -14"
@@ -107930,14 +107985,14 @@
        {
         "provider": "Bovada",
         "spread": -14,
-        "overUnder": 38,
+        "overUnder": 40,
         "homeMoneyline": -625,
         "awayMoneyline": 460,
-        "formattedSpread": "Indiana -14"
+        "formattedSpread": "Indiana -14.0"
        }
       ],
       "spread": -14.0,
-      "total": 38.0,
+      "total": 40.0,
       "mlHome": -625,
       "mlAway": 470
      },
@@ -107957,16 +108012,16 @@
       },
       {
        "type": "total",
-       "pick": "Under 38",
+       "pick": "Under 40",
        "team": null,
        "side": "under",
-       "line": 38.0,
-       "edgePts": 3.1,
-       "prob": 0.539,
+       "line": 40.0,
+       "edgePts": 5.1,
+       "prob": 0.563,
        "price": -110,
-       "ev": 0.0281,
+       "ev": 0.0756,
        "eligible": false,
-       "detail": "Model total 34.9 vs market 38"
+       "detail": "Model total 34.9 vs market 40 (filtered: total moved -2.0 pts against)"
       },
       {
        "type": "moneyline",
@@ -107996,7 +108051,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
+     "lockedAt": "2026-12-05T20:15:20.038967+00:00",
      "lineHistory": [
       {
        "at": "2026-12-02T12:48:01.402124+00:00",
@@ -108009,6 +108064,13 @@
        "at": "2026-12-04T08:42:03.677397+00:00",
        "spread": -14.0,
        "total": 38.0,
+       "mlHome": -625,
+       "mlAway": 470
+      },
+      {
+       "at": "2026-12-05T20:15:20.038967+00:00",
+       "spread": -14.0,
+       "total": 40.0,
        "mlHome": -625,
        "mlAway": 470
       }
@@ -108056,64 +108118,64 @@
        {
         "provider": "DraftKings",
         "spread": -4.5,
-        "overUnder": 56.5,
-        "homeMoneyline": -205,
-        "awayMoneyline": 170,
+        "overUnder": 57.5,
+        "homeMoneyline": -198,
+        "awayMoneyline": 164,
         "formattedSpread": "UTSA -4.5"
        },
        {
         "provider": "Bovada",
-        "spread": -5,
-        "overUnder": 57,
+        "spread": -4.5,
+        "overUnder": 58,
         "homeMoneyline": -300,
         "awayMoneyline": 250,
-        "formattedSpread": "UTSA -5.0"
+        "formattedSpread": "UTSA -4.5"
        }
       ],
-      "spread": -5.0,
-      "total": 57.0,
-      "mlHome": -205,
+      "spread": -4.5,
+      "total": 58.0,
+      "mlHome": -198,
       "mlAway": 250
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "North Texas +5",
+       "pick": "North Texas +4.5",
        "team": "North Texas",
        "side": "away",
-       "line": 5.0,
-       "edgePts": 3.8,
-       "prob": 0.555,
+       "line": 4.5,
+       "edgePts": 3.3,
+       "prob": 0.548,
        "price": -110,
-       "ev": 0.059,
+       "ev": 0.0454,
        "eligible": false,
-       "detail": "Model line: UTSA -1.2 vs market -5.0 (filtered: news guardrail - North Texas QB room is decimated: starter Jackson (broken collarbone) is a game-time call, QBs Jimerson and Ditta are out, WR Tyre may start.)"
+       "detail": "Model line: UTSA -1.2 vs market -4.5 (filtered: news guardrail - North Texas QB room decimated: Jackson (broken collarbone) game-time decision, Jimerson out for year, converted WR Tyre likely starter; dome, no weather risk.)"
       },
       {
        "type": "total",
-       "pick": "Over 57",
+       "pick": "Over 58",
        "team": null,
        "side": "over",
-       "line": 57.0,
-       "edgePts": 14.6,
-       "prob": 0.677,
+       "line": 58.0,
+       "edgePts": 13.6,
+       "prob": 0.666,
        "price": -110,
-       "ev": 0.2926,
+       "ev": 0.2709,
        "eligible": false,
-       "detail": "Model total 71.6 vs market 57 (capped: >7.5 pt gap)"
+       "detail": "Model total 71.6 vs market 58 (capped: >7.5 pt gap)"
       },
       {
        "type": "moneyline",
-       "pick": "UTSA ML -205",
+       "pick": "UTSA ML -198",
        "team": "UTSA",
        "side": "home",
        "line": null,
-       "edgePts": -14.3,
-       "prob": 0.594,
-       "price": -205,
-       "ev": -0.1166,
+       "edgePts": -13.5,
+       "prob": 0.59,
+       "price": -198,
+       "ev": -0.1116,
        "eligible": false,
-       "detail": "Model win prob 59% (raw 53%) vs implied 67%"
+       "detail": "Model win prob 59% (raw 53%) vs implied 66%"
       },
       {
        "type": "moneyline",
@@ -108131,16 +108193,16 @@
      ],
      "newsCheck": {
       "severity": "avoid",
-      "summary": "North Texas QB room is decimated: starter Jackson (broken collarbone) is a game-time call, QBs Jimerson and Ditta are out, WR Tyre may start.",
+      "summary": "North Texas QB room decimated: Jackson (broken collarbone) game-time decision, Jimerson out for year, converted WR Tyre likely starter; dome, no weather risk.",
       "flags": [
-       "Starting QB Tayven Jackson quest",
-       "Backup QB Chris Jimerson Jr. out",
-       "No. 2 QB Chaston Ditta sidelined"
+       "QB1 Tayven Jackson broken collar",
+       "QB Chris Jimerson Jr. out for se",
+       "QB Chaston Ditta out with injury"
       ],
-      "checkedAt": "2026-12-04T08:42:03.677397+00:00"
+      "checkedAt": "2026-12-05T20:15:20.038967+00:00"
      },
      "result": null,
-     "lockedAt": "2026-12-04T08:42:03.677397+00:00",
+     "lockedAt": "2026-12-05T20:15:20.038967+00:00",
      "lineHistory": [
       {
        "at": "2026-11-29T16:51:14.494865+00:00",
@@ -108161,6 +108223,13 @@
        "spread": -5.0,
        "total": 57.0,
        "mlHome": -205,
+       "mlAway": 250
+      },
+      {
+       "at": "2026-12-05T20:15:20.038967+00:00",
+       "spread": -4.5,
+       "total": 58.0,
+       "mlHome": -198,
        "mlAway": 250
       }
      ]
@@ -108290,7 +108359,24 @@
       ],
       "checkedAt": "2026-12-04T08:42:03.677397+00:00"
      },
-     "result": null,
+     "result": {
+      "homeScore": 30,
+      "awayScore": 27,
+      "calls": [
+       {
+        "type": "total",
+        "pick": "Under 39.5",
+        "side": "under",
+        "line": 39.5,
+        "price": -110,
+        "prob": 0.578,
+        "edgePts": 6.3,
+        "ev": 0.1039,
+        "outcome": "loss",
+        "profit": -10.0
+       }
+      ]
+     },
      "lockedAt": "2026-12-04T08:42:03.677397+00:00",
      "lineHistory": [
       {
