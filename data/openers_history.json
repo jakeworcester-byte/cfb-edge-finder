@@ -219,7 +219,12 @@
    "openLine": 58.5,
    "openPrice": -110,
    "openAt": "2026-11-29T16:51:14.494865+00:00",
-   "result": null,
+   "result": {
+    "homeScore": 31,
+    "awayScore": 34,
+    "outcome": "win",
+    "profit": 9.09
+   },
    "clv": {
     "pts": -1.5,
     "closeLine": 57.0,
@@ -247,7 +252,12 @@
    "openLine": 9.5,
    "openPrice": -110,
    "openAt": "2026-11-29T16:51:14.494865+00:00",
-   "result": null,
+   "result": {
+    "homeScore": 34,
+    "awayScore": 17,
+    "outcome": "loss",
+    "profit": -10.0
+   },
    "clv": {
     "pts": 1.5,
     "closeLine": 8.0,
