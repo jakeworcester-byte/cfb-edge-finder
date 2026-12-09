@@ -108490,57 +108490,65 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -1.5,
-        "overUnder": 38.5,
+        "spread": 2.5,
+        "overUnder": 37.5,
+        "homeMoneyline": 105,
+        "awayMoneyline": -125,
+        "formattedSpread": "Navy -2.5"
+       },
+       {
+        "provider": "Bovada",
+        "spread": 2,
+        "overUnder": 37.5,
         "homeMoneyline": -115,
         "awayMoneyline": -105,
-        "formattedSpread": "Army -1.5"
+        "formattedSpread": "Navy -2.0"
        }
       ],
-      "spread": -1.5,
-      "total": 38.5,
-      "mlHome": -115,
+      "spread": 2.0,
+      "total": 37.5,
+      "mlHome": 105,
       "mlAway": -105
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Navy +1.5",
-       "team": "Navy",
-       "side": "away",
-       "line": 1.5,
-       "edgePts": 0.2,
-       "prob": 0.502,
+       "pick": "Army +2",
+       "team": "Army",
+       "side": "home",
+       "line": 2.0,
+       "edgePts": 3.3,
+       "prob": 0.548,
        "price": -110,
-       "ev": -0.041,
+       "ev": 0.0457,
        "eligible": false,
-       "detail": "Model line: Army -1.3 vs market -1.5"
+       "detail": "Model line: Army -1.3 vs market +2.0 (filtered: market moved -3.5 pts against)"
       },
       {
        "type": "total",
-       "pick": "Over 38.5",
+       "pick": "Over 37.5",
        "team": null,
        "side": "over",
-       "line": 38.5,
-       "edgePts": 32.6,
-       "prob": 0.847,
+       "line": 37.5,
+       "edgePts": 33.6,
+       "prob": 0.855,
        "price": -110,
-       "ev": 0.6174,
+       "ev": 0.6314,
        "eligible": false,
-       "detail": "Model total 71.1 vs market 38.5 (capped: >7.5 pt gap)"
+       "detail": "Model total 71.1 vs market 37.5 (capped: >7.5 pt gap)"
       },
       {
        "type": "moneyline",
-       "pick": "Army ML -115",
+       "pick": "Army ML +105",
        "team": "Army",
        "side": "home",
        "line": null,
-       "edgePts": -0.1,
-       "prob": 0.534,
-       "price": -115,
-       "ev": -0.0012,
+       "edgePts": 4.6,
+       "prob": 0.513,
+       "price": 105,
+       "ev": 0.0517,
        "eligible": false,
-       "detail": "Model win prob 53% (raw 53%) vs implied 53%"
+       "detail": "Model win prob 51% (raw 53%) vs implied 49%"
       },
       {
        "type": "moneyline",
@@ -108557,13 +108565,20 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-06T16:55:47.742422+00:00",
+     "lockedAt": "2026-12-09T01:05:38.136751+00:00",
      "lineHistory": [
       {
        "at": "2026-12-06T16:55:47.742422+00:00",
        "spread": -1.5,
        "total": 38.5,
        "mlHome": -115,
+       "mlAway": -105
+      },
+      {
+       "at": "2026-12-09T01:05:38.136751+00:00",
+       "spread": 2.0,
+       "total": 37.5,
+       "mlHome": 105,
        "mlAway": -105
       }
      ]
