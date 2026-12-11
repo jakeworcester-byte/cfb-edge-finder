@@ -108490,65 +108490,65 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": 2.5,
-        "overUnder": 37.5,
-        "homeMoneyline": 105,
-        "awayMoneyline": -125,
-        "formattedSpread": "Navy -2.5"
+        "spread": 3,
+        "overUnder": 36.5,
+        "homeMoneyline": 124,
+        "awayMoneyline": -148,
+        "formattedSpread": "Navy -3"
        },
        {
         "provider": "Bovada",
-        "spread": 2,
-        "overUnder": 37.5,
+        "spread": 3,
+        "overUnder": 37,
         "homeMoneyline": -115,
         "awayMoneyline": -105,
-        "formattedSpread": "Navy -2.0"
+        "formattedSpread": "Navy -3.0"
        }
       ],
-      "spread": 2.0,
-      "total": 37.5,
-      "mlHome": 105,
+      "spread": 3.0,
+      "total": 37.0,
+      "mlHome": 124,
       "mlAway": -105
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Army +2",
+       "pick": "Army +3",
        "team": "Army",
        "side": "home",
-       "line": 2.0,
-       "edgePts": 3.3,
-       "prob": 0.548,
+       "line": 3.0,
+       "edgePts": 4.3,
+       "prob": 0.562,
        "price": -110,
-       "ev": 0.0457,
+       "ev": 0.0728,
        "eligible": false,
-       "detail": "Model line: Army -1.3 vs market +2.0 (filtered: market moved -3.5 pts against)"
+       "detail": "Model line: Army -1.3 vs market +3.0 (filtered: market moved -4.5 pts against)"
       },
       {
        "type": "total",
-       "pick": "Over 37.5",
+       "pick": "Over 37",
        "team": null,
        "side": "over",
-       "line": 37.5,
-       "edgePts": 33.6,
-       "prob": 0.855,
+       "line": 37.0,
+       "edgePts": 34.1,
+       "prob": 0.858,
        "price": -110,
-       "ev": 0.6314,
+       "ev": 0.6382,
        "eligible": false,
-       "detail": "Model total 71.1 vs market 37.5 (capped: >7.5 pt gap)"
+       "detail": "Model total 71.1 vs market 37 (capped: >7.5 pt gap)"
       },
       {
        "type": "moneyline",
-       "pick": "Army ML +105",
+       "pick": "Army ML +124",
        "team": "Army",
        "side": "home",
        "line": null,
-       "edgePts": 4.6,
-       "prob": 0.513,
-       "price": 105,
-       "ev": 0.0517,
-       "eligible": false,
-       "detail": "Model win prob 51% (raw 53%) vs implied 49%"
+       "edgePts": 8.7,
+       "prob": 0.494,
+       "price": 124,
+       "ev": 0.1075,
+       "eligible": true,
+       "detail": "Model win prob 49% (raw 53%) vs implied 45%"
       },
       {
        "type": "moneyline",
@@ -108564,8 +108564,18 @@
        "detail": "Model win prob 49% (raw 47%) vs implied 51%"
       }
      ],
+     "newsCheck": {
+      "severity": "caution",
+      "summary": "Both starting QBs healthy and weather is mild (sunny, around 10 mph wind), but Army is missing co-captain DB Nnadozie plus two season-ending defensive losses.",
+      "flags": [
+       "Army DB co-captain Stephen Nnado",
+       "Army DL Sean Donovan and S David",
+       "Navy out: RB Landon Walker, WR J"
+      ],
+      "checkedAt": "2026-12-11T07:24:09.893435+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-12-09T01:05:38.136751+00:00",
+     "lockedAt": "2026-12-11T07:24:09.893435+00:00",
      "lineHistory": [
       {
        "at": "2026-12-06T16:55:47.742422+00:00",
@@ -108579,6 +108589,13 @@
        "spread": 2.0,
        "total": 37.5,
        "mlHome": 105,
+       "mlAway": -105
+      },
+      {
+       "at": "2026-12-11T07:24:09.893435+00:00",
+       "spread": 3.0,
+       "total": 37.0,
+       "mlHome": 124,
        "mlAway": -105
       }
      ]

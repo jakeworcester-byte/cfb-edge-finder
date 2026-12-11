@@ -1964,6 +1964,34 @@
     "closeLine": 61.0,
     "at": "2026-12-04T08:42:03.677397+00:00"
    }
+  },
+  {
+   "season": 2026,
+   "seasonType": "regular",
+   "week": 15,
+   "gameId": 401862844,
+   "matchup": "Navy @ Army",
+   "homeTeam": "Army",
+   "awayTeam": "Navy",
+   "startDate": "2026-12-12T20:00:00.000Z",
+   "type": "moneyline",
+   "pick": "Army ML +124",
+   "side": "home",
+   "line": null,
+   "price": 124,
+   "prob": 0.494,
+   "ev": 0.1075,
+   "detail": "Model win prob 49% (raw 53%) vs implied 45%",
+   "pickedAt": "2026-12-11T07:24:22.211773+00:00",
+   "openLine": null,
+   "openPrice": 124,
+   "openAt": "2026-12-11T07:24:22.211779+00:00",
+   "result": null,
+   "clv": {
+    "probPts": 0.0,
+    "closePrice": 124,
+    "at": "2026-12-11T07:24:09.893435+00:00"
+   }
   }
  ]
 }
