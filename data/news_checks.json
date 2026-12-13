@@ -107,30 +107,30 @@
   "2026-postseason-1:401874403": {
    "weekKey": "2026-postseason-1",
    "matchup": "Kennesaw State @ Tulsa",
-   "severity": "caution",
-   "summary": "Weather is benign (mid 50s, winds under 10 mph), but no confirmed bowl availability report yet on QBs, opt-outs or portal departures.",
+   "severity": "clear",
+   "summary": "No confirmed QB outs or opt-outs found for either side, and Montgomery forecast is mild and dry with light winds near 7 to 9 mph.",
    "flags": [
-    "No official bowl availability or",
-    "Bowl game portal and opt-out ris",
-    "Weather clear: approx 56F, 7 to "
+    "Bowl game: late opt-out and tran",
+    "No injury report located for eit",
+    "Weather Dec 15 Montgomery: partl"
    ],
-   "checkedAt": "2026-12-13T04:13:01.711404+00:00",
+   "checkedAt": "2026-12-13T23:38:23.719862+00:00",
    "source": "claude"
   },
   "2026-postseason-1:401874404": {
    "weekKey": "2026-postseason-1",
    "matchup": "Buffalo @ North Texas",
    "severity": "caution",
-   "summary": "UNT QB Tayven Jackson (collarbone) is a likely but unconfirmed return; UB loses C Francavilla and RB Burch is questionable; indoor venue, no weather risk.",
+   "summary": "North Texas QB Tayven Jackson (collarbone) questionable with backup also out; venue is indoor so weather is a non-factor for Buffalo +12.",
    "flags": [
     "North Texas starting QB Tayven J",
-    "UNT backup QB Chris Jimerson Jr.",
-    "UNT RT Neto Umeozulu and WR Corr"
+    "Backup QB Chris Jimerson Jr. out",
+    "North Texas OT Netoa Umeozulu an"
    ],
-   "checkedAt": "2026-12-13T04:13:01.711404+00:00",
+   "checkedAt": "2026-12-13T23:38:23.719862+00:00",
    "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-12-13T04:13:01.711404+00:00"
+ "updatedAt": "2026-12-13T23:38:23.719862+00:00"
 }
