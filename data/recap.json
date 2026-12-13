@@ -1,22 +1,16 @@
 {
- "weekKey": "2026-regular-14",
- "factsHash": "0729f3d077833bf4",
+ "weekKey": "2026-regular-15",
+ "factsHash": "e90cfceb54ca64d6",
  "source": "claude",
  "lastError": null,
- "generatedAt": "2026-12-06T16:55:47.742422+00:00",
- "headline": "Six Tickets, Twenty One Dollars, And Still Deeply Underwater",
+ "generatedAt": "2026-12-13T04:13:01.711404+00:00",
+ "headline": "One Game, One Bet, One Perfect Week We Cannot Repeat",
  "paragraphs": [
-  "Ten games got graded, four got passed on, six got ten dollars apiece. The model went 4-2 for a profit of $21.07 and an ROI of 35.1 percent, which is the kind of number that gets printed in a bigger font than it deserves. The published top five went 3-2 and returned $11.98 at 24 percent. Nobody graded anything in hindsight. These are real, live, pre kickoff opinions, for once.",
-  "The moneyline, long the designated arsonist around here, actually paid rent. One play, Wake Forest at +138 with the model giving it only a 45 percent chance, came home 34-31 for $13.80. That single ticket outearned everything else combined. Totals went 2-2 and lost $1.82, led by Over 57.5 in Boise State 28, San Diego State 17, a game that finished a full two touchdowns and change short of the number the model called a seven point edge.",
-  "The best call was Under 49.5 in Toledo 17, Buffalo 16, a 59 percent read that was never in danger, and it is faintly embarrassing that an under and a dog carried a model that built this season on neither. Season to date: 260-325-15 across 600 plays, down $732.04, an ROI of negative 12.2 percent over eleven honest weeks. One good Saturday moves that number roughly the way a bucket moves a lake."
+  "There was exactly one game on the board, the model had an opinion about it, and the opinion was Army ML +124 with a 49.0 percent win probability against an 8.7 point edge. Army won 27-24. Ten dollars became twelve dollars and forty cents of profit, a 124 percent ROI, and a flawless 1-0 week. Frame it. It is the only clean sheet this operation has produced all season.",
+  "Note what the model actually said about itself: a 49.4 percent expected win rate for the week. It talked itself into a coin flip, took the plus money anyway, and the coin landed right. That is not genius, that is arithmetic plus luck, and the honest version of the celebration is that the one line that moved went zero percent toward the model. The market shrugged. The model got paid regardless.",
+  "Then there is the ledger, which does not care. Twelve weeks graded for real, 601 plays, a 261-325-15 record, and negative $719.64 at negative 12.0 percent ROI, against a model that kept insisting 60.0 percent of these would land and delivered 44.5 percent. There is a separate hindsight week sitting at 40-25-1 and plus $110.47, graded after the fact, which counts for roughly nothing. Twelve dollars does not fix this. It just makes the last line a win."
  ],
  "recent": [
-  {
-   "weekKey": "2026-regular-12",
-   "label": "Week 12",
-   "headline": "The Top Five Cashed And The Other Thirty Three Set Money On Fire",
-   "opening": "Thirty eight tickets went out at ten dollars each from twenty nine games, with forty one games left alone. The result was 13-25, a loss of $133.51, and an ROI o"
-  },
   {
    "weekKey": "2026-regular-13",
    "label": "Week 13",
@@ -28,6 +22,12 @@
    "label": "Week 14",
    "headline": "Six Tickets, Twenty One Dollars, And Still Deeply Underwater",
    "opening": "Ten games got graded, four got passed on, six got ten dollars apiece. The model went 4-2 for a profit of $21.07 and an ROI of 35.1 percent, which is the kind of"
+  },
+  {
+   "weekKey": "2026-regular-15",
+   "label": "Week 15",
+   "headline": "One Game, One Bet, One Perfect Week We Cannot Repeat",
+   "opening": "There was exactly one game on the board, the model had an opinion about it, and the opinion was Army ML +124 with a 49.0 percent win probability against an 8.7 "
   }
  ]
 }
