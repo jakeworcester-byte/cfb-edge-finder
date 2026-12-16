@@ -129,8 +129,34 @@
    ],
    "checkedAt": "2026-12-13T23:38:23.719862+00:00",
    "source": "claude"
+  },
+  "2026-postseason-1:401874405": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "UConn @ Florida Atlantic",
+   "severity": "caution",
+   "summary": "FAU plays under interim HC after Kittley left for UTSA, with multiple OL/defense injuries; QB Veltkamp in, mild winds 10-14 mph, shower chance.",
+   "flags": [
+    "FAU HC Zach Kittley left for UTS",
+    "FAU OL starters Aiden Jones and ",
+    "WR Easton Messer portal/opt-out "
+   ],
+   "checkedAt": "2026-12-16T07:15:05.158579+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401932016": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "South Alabama @ Fresno State",
+   "severity": "caution",
+   "summary": "Fresno State QB Mandal nursing an ankle injury, WR Freeman an opt-out candidate, plus portal losses on defense; winds east 10-18 mph with scattered showers.",
+   "flags": [
+    "Fresno State QB Jayden Mandal an",
+    "WR Josiah Freeman listed as opt-",
+    "Fresno State lost multiple defen"
+   ],
+   "checkedAt": "2026-12-16T07:15:05.158579+00:00",
+   "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-12-13T23:38:23.719862+00:00"
+ "updatedAt": "2026-12-16T07:15:05.158579+00:00"
 }

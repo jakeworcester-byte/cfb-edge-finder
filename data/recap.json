@@ -1,22 +1,16 @@
 {
- "weekKey": "2026-regular-15",
- "factsHash": "e90cfceb54ca64d6",
- "source": "claude",
- "lastError": null,
- "generatedAt": "2026-12-13T04:13:01.711404+00:00",
- "headline": "One Game, One Bet, One Perfect Week We Cannot Repeat",
+ "weekKey": "2026-postseason-1",
+ "factsHash": null,
+ "source": "builtin",
+ "lastError": "invented the number 91",
+ "generatedAt": "2026-12-16T07:15:05.158579+00:00",
+ "headline": "1-2 on 3 value plays, -$10.91",
  "paragraphs": [
-  "There was exactly one game on the board, the model had an opinion about it, and the opinion was Army ML +124 with a 49.0 percent win probability against an 8.7 point edge. Army won 27-24. Ten dollars became twelve dollars and forty cents of profit, a 124 percent ROI, and a flawless 1-0 week. Frame it. It is the only clean sheet this operation has produced all season.",
-  "Note what the model actually said about itself: a 49.4 percent expected win rate for the week. It talked itself into a coin flip, took the plus money anyway, and the coin landed right. That is not genius, that is arithmetic plus luck, and the honest version of the celebration is that the one line that moved went zero percent toward the model. The market shrugged. The model got paid regardless.",
-  "Then there is the ledger, which does not care. Twelve weeks graded for real, 601 plays, a 261-325-15 record, and negative $719.64 at negative 12.0 percent ROI, against a model that kept insisting 60.0 percent of these would land and delivered 44.5 percent. There is a separate hindsight week sitting at 40-25-1 and plus $110.47, graded after the fact, which counts for roughly nothing. Twelve dollars does not fix this. It just makes the last line a win."
+  "The model looked at 2 games in the postseason slate. It found a playable edge in every one of them, and those plays went 1-2, worth -$10.91 at $10 a play (-36.4% on the $30 at risk).",
+  "By market, spreads went 1-1 and the lone total lost. The best of them was Buffalo +12 in Buffalo at North Texas, a 2.1-point disagreement with the market that finished North Texas 44, Buffalo 35. The one that stung was Over 53.5 in Kennesaw State at Tulsa, a 3.7-point disagreement with the market that finished Tulsa 29, Kennesaw State 23.",
+  "Season to date the model has made 604 value plays and gone 262-327-15, -$730.55 on flat $10 bets (-12.1%). It expected to win 60% of those and won 44%. On line movement, 9 of the 23 published picks whose numbers moved closed worse than the site posted them, so the market came our way 39% of the time. Sample is getting real enough to argue with, though a model that beats closing lines is rarer than one that beats a few hundred results."
  ],
  "recent": [
-  {
-   "weekKey": "2026-regular-13",
-   "label": "Week 13",
-   "headline": "Seventeen Wins, Nineteen Losses, And A Moneyline Habit We Cannot Quit",
-   "opening": "The moneyline column is where this week went to die. Seven tickets, a 2-5 record, and negative $29.36 of the week's negative $33.01, which means the other twent"
-  },
   {
    "weekKey": "2026-regular-14",
    "label": "Week 14",
@@ -28,6 +22,12 @@
    "label": "Week 15",
    "headline": "One Game, One Bet, One Perfect Week We Cannot Repeat",
    "opening": "There was exactly one game on the board, the model had an opinion about it, and the opinion was Army ML +124 with a 49.0 percent win probability against an 8.7 "
+  },
+  {
+   "weekKey": "2026-postseason-1",
+   "label": "Bowls/Playoff",
+   "headline": "1-2 on 3 value plays, -$10.91",
+   "opening": "The model looked at 2 games in the postseason slate. It found a playable edge in every one of them, and those plays went 1-2, worth -$10.91 at $10 a play (-36.4"
   }
  ]
 }
