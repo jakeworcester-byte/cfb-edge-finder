@@ -134,13 +134,13 @@
    "weekKey": "2026-postseason-1",
    "matchup": "UConn @ Florida Atlantic",
    "severity": "caution",
-   "summary": "FAU plays under interim HC after Kittley left for UTSA, with multiple OL/defense injuries; QB Veltkamp in, mild winds 10-14 mph, shower chance.",
+   "summary": "No QB opt-outs; FAU plays under interim HC after Kittley left, two OL starters out, plus showers and 13-20 mph wind risk the Over.",
    "flags": [
-    "FAU HC Zach Kittley left for UTS",
-    "FAU OL starters Aiden Jones and ",
-    "WR Easton Messer portal/opt-out "
+    "FAU head coach Zach Kittley left",
+    "QB Caden Veltkamp not opted out ",
+    "FAU OL starters Jones and Fiacab"
    ],
-   "checkedAt": "2026-12-16T07:15:05.158579+00:00",
+   "checkedAt": "2026-12-17T19:28:55.054678+00:00",
    "source": "claude"
   },
   "2026-postseason-1:401932016": {
@@ -155,8 +155,21 @@
    ],
    "checkedAt": "2026-12-16T07:15:05.158579+00:00",
    "source": "claude"
+  },
+  "2026-postseason-1:401874297": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Boise State @ Texas",
+   "severity": "caution",
+   "summary": "Both QBs active (Manning no designation, Madsen healthy); Texas out 6 mostly known; dry but breezy forecast near 16-17 mph wind.",
+   "flags": [
+    "Arch Manning sling photo, no inj",
+    "Texas OUT: Goosby, Townsend, Kan",
+    "Boise State OUT: DT Mikaio Edwar"
+   ],
+   "checkedAt": "2026-12-17T19:28:55.054678+00:00",
+   "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-12-16T07:15:05.158579+00:00"
+ "updatedAt": "2026-12-17T19:28:55.054678+00:00"
 }

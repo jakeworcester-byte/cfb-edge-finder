@@ -1,14 +1,14 @@
 {
  "weekKey": "2026-postseason-1",
- "factsHash": null,
- "source": "builtin",
- "lastError": "invented the number 91",
- "generatedAt": "2026-12-16T07:15:05.158579+00:00",
- "headline": "1-2 on 3 value plays, -$10.91",
+ "factsHash": "2b056eb72cc9ea45",
+ "source": "claude",
+ "lastError": null,
+ "generatedAt": "2026-12-17T19:28:55.054678+00:00",
+ "headline": "Three Dollars And Eighty Nine Cents Of Pure Dominance",
  "paragraphs": [
-  "The model looked at 2 games in the postseason slate. It found a playable edge in every one of them, and those plays went 1-2, worth -$10.91 at $10 a play (-36.4% on the $30 at risk).",
-  "By market, spreads went 1-1 and the lone total lost. The best of them was Buffalo +12 in Buffalo at North Texas, a 2.1-point disagreement with the market that finished North Texas 44, Buffalo 35. The one that stung was Over 53.5 in Kennesaw State at Tulsa, a 3.7-point disagreement with the market that finished Tulsa 29, Kennesaw State 23.",
-  "Season to date the model has made 604 value plays and gone 262-327-15, -$730.55 on flat $10 bets (-12.1%). It expected to win 60% of those and won 44%. On line movement, 9 of the 23 published picks whose numbers moved closed worse than the site posted them, so the market came our way 39% of the time. Sample is getting real enough to argue with, though a model that beats closing lines is rarer than one that beats a few hundred results."
+  "Three games on the board, three games with a play, zero passes, five tickets at ten dollars each. The model went 3-2 and cleared $3.89 on $50 staked, a 7.8 percent ROI that would buy you most of a coffee if you did not tip. Every bet was live, nothing pushed, and the whole enterprise came down to whether a bowl game cleared 53.5.",
+  "It did not. Tulsa 29, Kennesaw State 23 landed on the wrong side of an Over the model liked by 3.7 points at 55.0 percent, and that single total went 0-1 for a tidy ROI of negative 100 percent. The rescue came from Fresno State, where the model took the Chargers minus 4 on a 4.1 point edge and watched a 38-7 result make the number look almost shy. The same game paid again on the moneyline at minus 175 for $5.71.",
+  "Spreads went 2-1 for $8.18. The one line that moved moved away from the model, which is a one game sample and also a familiar sensation. Season to date, across 13 weeks actually graded in real time, it is 264-327-15 on 606 plays for negative $715.75 and an ROI of negative 11.8 percent, with a 44.7 percent win rate against a 60.0 percent expectation. Profitable week. Still a long walk back."
  ],
  "recent": [
   {
@@ -26,8 +26,8 @@
   {
    "weekKey": "2026-postseason-1",
    "label": "Bowls/Playoff",
-   "headline": "1-2 on 3 value plays, -$10.91",
-   "opening": "The model looked at 2 games in the postseason slate. It found a playable edge in every one of them, and those plays went 1-2, worth -$10.91 at $10 a play (-36.4"
+   "headline": "Three Dollars And Eighty Nine Cents Of Pure Dominance",
+   "opening": "Three games on the board, three games with a play, zero passes, five tickets at ten dollars each. The model went 3-2 and cleared $3.89 on $50 staked, a 7.8 perc"
   }
  ]
 }
