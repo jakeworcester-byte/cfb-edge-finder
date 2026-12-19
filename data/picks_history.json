@@ -2002,62 +2002,6 @@
    "season": 2026,
    "seasonType": "postseason",
    "week": 1,
-   "gameId": 401874407,
-   "matchup": "App State @ Middle Tennessee",
-   "homeTeam": "Middle Tennessee",
-   "awayTeam": "App State",
-   "startDate": "2026-12-21T16:00:00.000Z",
-   "type": "moneyline",
-   "pick": "Middle Tennessee ML +200",
-   "side": "home",
-   "line": null,
-   "price": 200,
-   "prob": 0.388,
-   "ev": 0.1647,
-   "detail": "Model win prob 39% (raw 43%) vs implied 33%",
-   "pickedAt": "2026-12-17T19:29:14.753136+00:00",
-   "openLine": null,
-   "openPrice": 185,
-   "openAt": "2026-12-16T07:15:34.207528+00:00",
-   "result": null,
-   "clv": {
-    "probPts": -1.8,
-    "closePrice": 200,
-    "at": "2026-12-17T19:28:55.054678+00:00"
-   }
-  },
-  {
-   "season": 2026,
-   "seasonType": "postseason",
-   "week": 1,
-   "gameId": 401874413,
-   "matchup": "UTSA @ Air Force",
-   "homeTeam": "Air Force",
-   "awayTeam": "UTSA",
-   "startDate": "2026-12-23T22:30:00.000Z",
-   "type": "total",
-   "pick": "Over 53.5",
-   "side": "over",
-   "line": 53.5,
-   "price": -110,
-   "prob": 0.592,
-   "ev": 0.1301,
-   "detail": "Model total 60.9 vs market 53.5",
-   "pickedAt": "2026-12-17T19:29:14.753172+00:00",
-   "openLine": 53.5,
-   "openPrice": -110,
-   "openAt": "2026-12-13T04:13:29.549678+00:00",
-   "result": null,
-   "clv": {
-    "pts": 0.0,
-    "closeLine": 53.5,
-    "at": "2026-12-17T19:28:55.054678+00:00"
-   }
-  },
-  {
-   "season": 2026,
-   "seasonType": "postseason",
-   "week": 1,
    "gameId": 401874408,
    "matchup": "Western Michigan @ Texas State",
    "homeTeam": "Texas State",
@@ -2071,7 +2015,7 @@
    "prob": 0.59,
    "ev": 0.1255,
    "detail": "Model total 63.7 vs market 56.5",
-   "pickedAt": "2026-12-17T19:29:14.753179+00:00",
+   "pickedAt": "2026-12-19T16:52:18.123136+00:00",
    "openLine": 56.5,
    "openPrice": -110,
    "openAt": "2026-12-17T19:29:14.753182+00:00",
@@ -2079,7 +2023,7 @@
    "clv": {
     "pts": 0.0,
     "closeLine": 56.5,
-    "at": "2026-12-17T19:28:55.054678+00:00"
+    "at": "2026-12-19T16:51:59.290158+00:00"
    }
   },
   {
@@ -2099,7 +2043,7 @@
    "prob": 0.585,
    "ev": 0.1174,
    "detail": "Model line: Kentucky +3.0 vs market -3.0",
-   "pickedAt": "2026-12-17T19:29:14.753186+00:00",
+   "pickedAt": "2026-12-19T16:52:18.123162+00:00",
    "openLine": 3.0,
    "openPrice": -110,
    "openAt": "2026-12-13T04:13:29.549700+00:00",
@@ -2107,7 +2051,7 @@
    "clv": {
     "pts": 0.0,
     "closeLine": 3.0,
-    "at": "2026-12-17T19:28:55.054678+00:00"
+    "at": "2026-12-19T16:51:59.290158+00:00"
    }
   },
   {
@@ -2127,7 +2071,7 @@
    "prob": 0.465,
    "ev": 0.1156,
    "detail": "Model win prob 46% (raw 50%) vs implied 42%",
-   "pickedAt": "2026-12-17T19:29:14.753191+00:00",
+   "pickedAt": "2026-12-19T16:52:18.123169+00:00",
    "openLine": null,
    "openPrice": 140,
    "openAt": "2026-12-17T19:29:14.753193+00:00",
@@ -2135,7 +2079,63 @@
    "clv": {
     "probPts": 0.0,
     "closePrice": 140,
-    "at": "2026-12-17T19:28:55.054678+00:00"
+    "at": "2026-12-19T16:51:59.290158+00:00"
+   }
+  },
+  {
+   "season": 2026,
+   "seasonType": "postseason",
+   "week": 1,
+   "gameId": 401874413,
+   "matchup": "UTSA @ Air Force",
+   "homeTeam": "Air Force",
+   "awayTeam": "UTSA",
+   "startDate": "2026-12-23T22:30:00.000Z",
+   "type": "total",
+   "pick": "Over 54.5",
+   "side": "over",
+   "line": 54.5,
+   "price": -110,
+   "prob": 0.58,
+   "ev": 0.1067,
+   "detail": "Model total 60.9 vs market 54.5",
+   "pickedAt": "2026-12-19T16:52:18.123175+00:00",
+   "openLine": 53.5,
+   "openPrice": -110,
+   "openAt": "2026-12-13T04:13:29.549678+00:00",
+   "result": null,
+   "clv": {
+    "pts": 1.0,
+    "closeLine": 54.5,
+    "at": "2026-12-19T16:51:59.290158+00:00"
+   }
+  },
+  {
+   "season": 2026,
+   "seasonType": "postseason",
+   "week": 1,
+   "gameId": 401874419,
+   "matchup": "Illinois @ North Carolina",
+   "homeTeam": "North Carolina",
+   "awayTeam": "Illinois",
+   "startDate": "2026-12-26T20:30:00.000Z",
+   "type": "spread",
+   "pick": "Illinois +6.5",
+   "side": "away",
+   "line": 6.5,
+   "price": -110,
+   "prob": 0.578,
+   "ev": 0.1031,
+   "detail": "Model line: North Carolina -1.0 vs market -6.5",
+   "pickedAt": "2026-12-19T16:52:18.123180+00:00",
+   "openLine": 6.5,
+   "openPrice": -110,
+   "openAt": "2026-12-19T16:52:18.123182+00:00",
+   "result": null,
+   "clv": {
+    "pts": 0.0,
+    "closeLine": 6.5,
+    "at": "2026-12-13T04:13:01.711404+00:00"
    }
   }
  ]

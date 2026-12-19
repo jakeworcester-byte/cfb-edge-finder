@@ -1,70 +1,5 @@
 {
  "games": {
-  "2026-regular-14:401869542": {
-   "weekKey": "2026-regular-14",
-   "matchup": "San Diego State @ Boise State",
-   "severity": "caution",
-   "summary": "Rain showers and roughly 15-20 mph NW wind at kickoff, plus SDSU RB Javion Kinnard questionable; no QB ruled out.",
-   "flags": [
-    "Pac-12 title game at Boise, wet ",
-    "NW wind around 15-20 mph with gu",
-    "SDSU RB Javion Kinnard (813 rush"
-   ],
-   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
-   "source": "claude"
-  },
-  "2026-regular-14:401874049": {
-   "weekKey": "2026-regular-14",
-   "matchup": "North Dakota State @ New Mexico",
-   "severity": "caution",
-   "summary": "NDSU QB Nathan Hayes (oblique) is questionable with backup Preston Brown ready; UNM RB Humphrey (ankle) iffy; weather calm, light winds near 5-10 mph.",
-   "flags": [
-    "NDSU starting QB Nathan Hayes qu",
-    "Backup QB Preston Brown possible",
-    "New Mexico RB Scottre Humphrey ("
-   ],
-   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
-   "source": "claude"
-  },
-  "2026-regular-14:401869546": {
-   "weekKey": "2026-regular-14",
-   "matchup": "Louisiana Tech @ Georgia Southern",
-   "severity": "clear",
-   "summary": "Baker starting for LA Tech, only a WR and DL out; Statesboro winds 5-8 mph with shower chance, minimal impact on a spread play.",
-   "flags": [
-    "LA Tech WR and DL listed out on ",
-    "Scattered showers/storms possibl",
-    "Teams met 6 days earlier, Georgi"
-   ],
-   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
-   "source": "claude"
-  },
-  "2026-regular-14:401869536": {
-   "weekKey": "2026-regular-14",
-   "matchup": "Toledo @ Buffalo",
-   "severity": "clear",
-   "summary": "Both starting QBs (Richter, Wright) expected to play, no notable injuries or opt-outs reported, and Ford Field is a dome so weather is a non-factor.",
-   "flags": [
-    "dome venue: no weather risk for ",
-    "no reported QB or key starter in",
-    "conference title game, no bowl o"
-   ],
-   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
-   "source": "claude"
-  },
-  "2026-regular-14:401858318": {
-   "weekKey": "2026-regular-14",
-   "matchup": "Wake Forest @ Miami",
-   "severity": "caution",
-   "summary": "Wake QB Gio Lopez probable but on report; several Wake starters out, Miami gets Toney back; weather fine, near 72F, light wind.",
-   "flags": [
-    "Wake QB Gio Lopez listed probabl",
-    "Wake out: RB Ty Clark, DL Sydir ",
-    "Wake DB Rushaun Tongue doubtful"
-   ],
-   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
-   "source": "claude"
-  },
   "2026-regular-14:401869532": {
    "weekKey": "2026-regular-14",
    "matchup": "North Texas @ UTSA",
@@ -76,19 +11,6 @@
     "QB Chaston Ditta out with injury"
    ],
    "checkedAt": "2026-12-05T20:15:20.038967+00:00",
-   "source": "claude"
-  },
-  "2026-regular-14:401869533": {
-   "weekKey": "2026-regular-14",
-   "matchup": "Texas Tech @ Utah",
-   "severity": "clear",
-   "summary": "Both starting QBs (Dampier, Castellanos) healthy; indoor AT&T Stadium means no weather risk; only depth defenders out or questionable.",
-   "flags": [
-    "Utah DT Karson Kaufusi doubtful/",
-    "Texas Tech WR Jalen Jones and S ",
-    "Retractable roof dome venue: no "
-   ],
-   "checkedAt": "2026-12-04T08:42:03.677397+00:00",
    "source": "claude"
   },
   "2026-regular-15:401862844": {
@@ -159,17 +81,30 @@
   "2026-postseason-1:401874297": {
    "weekKey": "2026-postseason-1",
    "matchup": "Boise State @ Texas",
-   "severity": "caution",
-   "summary": "Both QBs active (Manning no designation, Madsen healthy); Texas out 6 mostly known; dry but breezy forecast near 16-17 mph wind.",
+   "severity": "clear",
+   "summary": "Arch Manning off injury report and set to play; both sides lose only depth pieces, and Austin forecast is sunny, mild, winds about 5 mph.",
    "flags": [
-    "Arch Manning sling photo, no inj",
     "Texas OUT: Goosby, Townsend, Kan",
-    "Boise State OUT: DT Mikaio Edwar"
+    "Boise State OUT: Edward, Rasmuss",
+    "Manning had sling scare last wee"
    ],
-   "checkedAt": "2026-12-17T19:28:55.054678+00:00",
+   "checkedAt": "2026-12-19T16:51:59.290158+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874408": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Western Michigan @ Texas State",
+   "severity": "caution",
+   "summary": "Both QBs expected to play but TXST's Jackson is a portal risk, WMU QB Lowry health unclear, WR Dawn out; wind near 13 mph.",
+   "flags": [
+    "Texas State QB Brad Jackson expe",
+    "WMU QB Broc Lowry health noted a",
+    "TXST WR Chris Dawn Jr opted out "
+   ],
+   "checkedAt": "2026-12-19T16:51:59.290158+00:00",
    "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-12-17T19:28:55.054678+00:00"
+ "updatedAt": "2026-12-19T16:51:59.290158+00:00"
 }
