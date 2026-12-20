@@ -1,18 +1,5 @@
 {
  "games": {
-  "2026-regular-14:401869532": {
-   "weekKey": "2026-regular-14",
-   "matchup": "North Texas @ UTSA",
-   "severity": "avoid",
-   "summary": "North Texas QB room decimated: Jackson (broken collarbone) game-time decision, Jimerson out for year, converted WR Tyre likely starter; dome, no weather risk.",
-   "flags": [
-    "QB1 Tayven Jackson broken collar",
-    "QB Chris Jimerson Jr. out for se",
-    "QB Chaston Ditta out with injury"
-   ],
-   "checkedAt": "2026-12-05T20:15:20.038967+00:00",
-   "source": "claude"
-  },
   "2026-regular-15:401862844": {
    "weekKey": "2026-regular-15",
    "matchup": "Navy @ Army",
@@ -95,16 +82,29 @@
    "weekKey": "2026-postseason-1",
    "matchup": "Western Michigan @ Texas State",
    "severity": "caution",
-   "summary": "Both QBs expected to play but TXST's Jackson is a portal risk, WMU QB Lowry health unclear, WR Dawn out; wind near 13 mph.",
+   "summary": "WMU HC left for Maryland and 5 defensive starters hit the portal; TXST QB Jackson expected to play but portal risk, plus winds near 14-19 mph in Boise.",
    "flags": [
-    "Texas State QB Brad Jackson expe",
-    "WMU QB Broc Lowry health noted a",
-    "TXST WR Chris Dawn Jr opted out "
+    "WMU HC Lance Taylor to Maryland,",
+    "WMU lost 5 defensive starters (F",
+    "WMU All-MAC K Dieter Kelly in po"
    ],
-   "checkedAt": "2026-12-19T16:51:59.290158+00:00",
+   "checkedAt": "2026-12-20T14:13:45.898830+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874409": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Delaware @ Miami (OH)",
+   "severity": "caution",
+   "summary": "Miami (OH) starts freshman QB Bellisari with several key starters out or questionable; Bayamon weather mild, winds 10-15 mph with scattered showers.",
+   "flags": [
+    "Miami QB David McComb out for se",
+    "Miami starters McCain (LB) and A",
+    "Miami WR Witten, LG Smith, LT Be"
+   ],
+   "checkedAt": "2026-12-20T14:13:45.898830+00:00",
    "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-12-19T16:51:59.290158+00:00"
+ "updatedAt": "2026-12-20T14:13:45.898830+00:00"
 }
