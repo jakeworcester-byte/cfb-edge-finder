@@ -1,14 +1,14 @@
 {
  "weekKey": "2026-postseason-1",
- "factsHash": "9c510608092ab6cb",
+ "factsHash": "69eaeb65a6f4d329",
  "source": "claude",
  "lastError": null,
- "generatedAt": "2026-12-20T14:13:45.898830+00:00",
- "headline": "Nine Plays, Four Winners, One Very Familiar Shrug",
+ "generatedAt": "2026-12-22T20:38:26.989660+00:00",
+ "headline": "Five Up, Five Down, And Eight Dollars Lighter",
  "paragraphs": [
-  "Five games drew a play, four got left alone, and the nine tickets that made it to the window went 4-5 for a loss of $17.02 on $90 staked. That is an ROI of negative 18.9 percent against a model that walked in expecting to hit 56.6 percent and hit 44.4. Nobody graded this one in hindsight, which means it counts, which is the bad news.",
-  "The one genuinely good read was Over 51.5 in Boise State at Texas, a 5.1 point edge that cashed by halftime in a 44-18 game and returned $9.09. The one genuinely humiliating read was Florida Atlantic +2, a 5.4 point edge with a 58 percent win probability, which lost by 25 in a 42-17 UConn win. Same model, same confidence band, opposite planets. The lone moneyline, Fresno State at -175, won and paid $5.71, so the smallest market was the only solvent one.",
-  "Spreads went 2-3 for negative $11.82, totals went 1-2 for negative $10.91, and four of the nine plays saw the line move with three of those moving toward the model. Seventy five percent agreement from the market and a losing week anyway. Thirteen real weeks in, the season sits at 265-330-15 across 610 plays, down $736.66, an ROI of negative 12.1 percent, with a 44.5 percent win rate against a model that expected 60.0. The gap is the whole story."
+  "Six games drew a play out of eleven graded, ten tickets went in at ten dollars each, and the ledger came back 5-5 for a loss of $7.93. An ROI of negative 7.9 percent is the betting equivalent of walking four miles to return a library book. The model expected to hit 56.8 percent of these. It hit exactly half, which is the number you get from a coin that has never watched football.",
+  "The one genuinely good swing was Over 56.5 in Western Michigan at Texas State, a 7.2 point edge that landed when the scoreboard read 65-17, roughly 25 points past the number before anyone needed a calculator. Nine dollars and nine cents, earned. The opposite end was Florida Atlantic +2 against UConn, a 5.4 point edge with a 58.0 percent tag that finished 42-17. Not a bad beat. A bad opinion, delivered confidently.",
+  "By market, spreads were the problem at 2-3 for negative $11.82, totals hovered at 2-2 and negative $1.82, and the lone moneyline, Fresno State -175, cashed for $5.71 and gets to feel smug about a 57.1 percent ROI on a sample of one. The published top five was also a sample of one, went 1-0, and will be framed somewhere. Season sits at 266-330-15 across 611 plays, down $727.57, ROI negative 11.9 percent, with the model still insisting it expected 60.0 percent and reality logging 44.6."
  ],
  "recent": [
   {
@@ -26,8 +26,8 @@
   {
    "weekKey": "2026-postseason-1",
    "label": "Bowls/Playoff",
-   "headline": "Nine Plays, Four Winners, One Very Familiar Shrug",
-   "opening": "Five games drew a play, four got left alone, and the nine tickets that made it to the window went 4-5 for a loss of $17.02 on $90 staked. That is an ROI of nega"
+   "headline": "Five Up, Five Down, And Eight Dollars Lighter",
+   "opening": "Six games drew a play out of eleven graded, ten tickets went in at ten dollars each, and the ledger came back 5-5 for a loss of $7.93. An ROI of negative 7.9 pe"
   }
  ]
 }

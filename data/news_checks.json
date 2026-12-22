@@ -103,8 +103,47 @@
    ],
    "checkedAt": "2026-12-20T14:13:45.898830+00:00",
    "source": "claude"
+  },
+  "2026-postseason-1:401874413": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "UTSA @ Air Force",
+   "severity": "caution",
+   "summary": "Dry but windy and cold in Fort Worth (NW 13-20 mph, gusts 35) hurts the Over; UTSA has interim HC, Air Force missing QB Szarka and FB/QB Hodges.",
+   "flags": [
+    "Wind 13-20 mph sustained with gu",
+    "Temps mid-40s falling into 30s a",
+    "Air Force QB Liam Szarka out for"
+   ],
+   "checkedAt": "2026-12-22T20:38:26.989660+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874412": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Louisiana @ Jacksonville State",
+   "severity": "avoid",
+   "summary": "Jax State starting QB Caden Creel opted out and is in the portal, with multiple OL/DB starters hurt; backup Jack Moran makes his first start.",
+   "flags": [
+    "QB_OUT: Caden Creel opted out, e",
+    "Backup QB Jack Moran (4 career p",
+    "Jax State DC Brian Williams left"
+   ],
+   "checkedAt": "2026-12-22T20:38:26.989660+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874414": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Liberty @ New Mexico",
+   "severity": "caution",
+   "summary": "Indoor venue so no weather risk, but New Mexico lost its HC and OC and RB Scottre Humphrey is ruled out; QB Moga starts.",
+   "flags": [
+    "New Mexico HC Jason Eck left for",
+    "New Mexico OC Luke Schleusner le",
+    "New Mexico RB Scottre Humphrey ("
+   ],
+   "checkedAt": "2026-12-22T20:38:26.989660+00:00",
+   "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-12-20T14:13:45.898830+00:00"
+ "updatedAt": "2026-12-22T20:38:26.989660+00:00"
 }

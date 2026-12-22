@@ -2019,11 +2019,44 @@
    "openLine": 56.5,
    "openPrice": -110,
    "openAt": "2026-12-17T19:29:14.753182+00:00",
-   "result": null,
+   "result": {
+    "homeScore": 65,
+    "awayScore": 17,
+    "outcome": "win",
+    "profit": 9.09
+   },
    "clv": {
     "pts": 0.0,
     "closeLine": 56.5,
     "at": "2026-12-19T16:51:59.290158+00:00"
+   }
+  },
+  {
+   "season": 2026,
+   "seasonType": "postseason",
+   "week": 1,
+   "gameId": 401874420,
+   "matchup": "Marshall @ Central Michigan",
+   "homeTeam": "Central Michigan",
+   "awayTeam": "Marshall",
+   "startDate": "2026-12-26T22:30:00.000Z",
+   "type": "moneyline",
+   "pick": "Central Michigan ML +145",
+   "side": "home",
+   "line": null,
+   "price": 145,
+   "prob": 0.463,
+   "ev": 0.1336,
+   "detail": "Model win prob 46% (raw 51%) vs implied 41%",
+   "pickedAt": "2026-12-22T20:38:54.924107+00:00",
+   "openLine": null,
+   "openPrice": 140,
+   "openAt": "2026-12-17T19:29:14.753193+00:00",
+   "result": null,
+   "clv": {
+    "probPts": -0.9,
+    "closePrice": 145,
+    "at": "2026-12-22T20:38:26.989660+00:00"
    }
   },
   {
@@ -2043,7 +2076,7 @@
    "prob": 0.587,
    "ev": 0.121,
    "detail": "Model line: Kentucky +3.1 vs market -3.0",
-   "pickedAt": "2026-12-20T14:14:05.030808+00:00",
+   "pickedAt": "2026-12-22T20:38:54.924127+00:00",
    "openLine": 3.0,
    "openPrice": -110,
    "openAt": "2026-12-13T04:13:29.549700+00:00",
@@ -2051,35 +2084,7 @@
    "clv": {
     "pts": 0.0,
     "closeLine": 3.0,
-    "at": "2026-12-19T16:51:59.290158+00:00"
-   }
-  },
-  {
-   "season": 2026,
-   "seasonType": "postseason",
-   "week": 1,
-   "gameId": 401874420,
-   "matchup": "Marshall @ Central Michigan",
-   "homeTeam": "Central Michigan",
-   "awayTeam": "Marshall",
-   "startDate": "2026-12-26T22:30:00.000Z",
-   "type": "moneyline",
-   "pick": "Central Michigan ML +140",
-   "side": "home",
-   "line": null,
-   "price": 140,
-   "prob": 0.467,
-   "ev": 0.1196,
-   "detail": "Model win prob 47% (raw 51%) vs implied 42%",
-   "pickedAt": "2026-12-20T14:14:05.030815+00:00",
-   "openLine": null,
-   "openPrice": 140,
-   "openAt": "2026-12-17T19:29:14.753193+00:00",
-   "result": null,
-   "clv": {
-    "probPts": 0.0,
-    "closePrice": 140,
-    "at": "2026-12-19T16:51:59.290158+00:00"
+    "at": "2026-12-22T20:38:26.989660+00:00"
    }
   },
   {
@@ -2099,7 +2104,7 @@
    "prob": 0.58,
    "ev": 0.1067,
    "detail": "Model total 60.9 vs market 54.5",
-   "pickedAt": "2026-12-20T14:14:05.030819+00:00",
+   "pickedAt": "2026-12-22T20:38:54.924136+00:00",
    "openLine": 53.5,
    "openPrice": -110,
    "openAt": "2026-12-13T04:13:29.549678+00:00",
@@ -2127,7 +2132,7 @@
    "prob": 0.577,
    "ev": 0.1021,
    "detail": "Model line: North Carolina -1.1 vs market -6.5",
-   "pickedAt": "2026-12-20T14:14:05.030823+00:00",
+   "pickedAt": "2026-12-22T20:38:54.924141+00:00",
    "openLine": 6.5,
    "openPrice": -110,
    "openAt": "2026-12-19T16:52:18.123182+00:00",
@@ -2135,7 +2140,7 @@
    "clv": {
     "pts": 0.0,
     "closeLine": 6.5,
-    "at": "2026-12-13T04:13:01.711404+00:00"
+    "at": "2026-12-22T20:38:26.989660+00:00"
    }
   }
  ]
