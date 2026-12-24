@@ -142,8 +142,73 @@
    ],
    "checkedAt": "2026-12-22T20:38:26.989660+00:00",
    "source": "claude"
+  },
+  "2026-postseason-1:401874420": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Marshall @ Central Michigan",
+   "severity": "avoid",
+   "summary": "CMU loses starting QB Glasser to the portal plus backup Flores, LT, WR and RB; third-stringer Marcus Beamon makes first start. Weather fine.",
+   "flags": [
+    "CMU starting QB Jadyn Glasser ou",
+    "Backup QB Angel Flores injured/p",
+    "Third-string QB Marcus Beamon ma"
+   ],
+   "checkedAt": "2026-12-24T20:24:36.881328+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874419": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Illinois @ North Carolina",
+   "severity": "avoid",
+   "summary": "Illinois QB1 Houser out, QB2 in portal, WR1 Dixon and two DB starters opted out; true freshman Eisenmenger starts. Weather mild.",
+   "flags": [
+    "Illinois starting QB Katin House",
+    "Backup QB Michael Clayton II ent",
+    "Freshman Dane Eisenmenger making"
+   ],
+   "checkedAt": "2026-12-24T20:24:36.881328+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874417": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Virginia @ Northwestern",
+   "severity": "avoid",
+   "summary": "Northwestern QB Aidan Chiles ruled out (upper body); backup Nicco Marchiol starts, plus OC Chip Kelly left; weather mild, near 46F, wind about 12 mph.",
+   "flags": [
+    "Starting QB Aidan Chiles ruled o",
+    "Backup Nicco Marchiol starts (1-",
+    "OC Chip Kelly departed to Oregon"
+   ],
+   "checkedAt": "2026-12-24T20:24:36.881328+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874422": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Minnesota @ UCF",
+   "severity": "avoid",
+   "summary": "Minnesota starting QB Drake Lindsey is out (portal) with backup Shikenjanski starting, plus OC change and opt-outs; weather is calm and clear.",
+   "flags": [
+    "Minnesota QB Drake Lindsey out, ",
+    "Backup Max Shikenjanski expected",
+    "Minnesota OC Greg Harbaugh fired"
+   ],
+   "checkedAt": "2026-12-24T20:24:36.881328+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874418": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "James Madison @ Pittsburgh",
+   "severity": "clear",
+   "summary": "Pitt QB Heintschel out is already priced in; JMU has some injuries but keeps its QB, and Boston forecast is cold, dry, calm.",
+   "flags": [
+    "Pitt starting QB Mason Heintsche",
+    "Pitt DC Cory Sanders left for Ar",
+    "JMU out: LT DJ Fox, TE KD Mosley"
+   ],
+   "checkedAt": "2026-12-24T20:24:36.881328+00:00",
+   "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-12-22T20:38:26.989660+00:00"
+ "updatedAt": "2026-12-24T20:24:36.881328+00:00"
 }

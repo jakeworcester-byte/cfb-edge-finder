@@ -1,14 +1,15 @@
 {
  "weekKey": "2026-postseason-1",
- "factsHash": "69eaeb65a6f4d329",
- "source": "claude",
- "lastError": null,
- "generatedAt": "2026-12-22T20:38:26.989660+00:00",
- "headline": "Five Up, Five Down, And Eight Dollars Lighter",
+ "factsHash": null,
+ "source": "builtin",
+ "lastError": "invented the number 16.5",
+ "generatedAt": "2026-12-24T20:24:36.881328+00:00",
+ "headline": "8-7 on 15 value plays, +$4.45",
  "paragraphs": [
-  "Six games drew a play out of eleven graded, ten tickets went in at ten dollars each, and the ledger came back 5-5 for a loss of $7.93. An ROI of negative 7.9 percent is the betting equivalent of walking four miles to return a library book. The model expected to hit 56.8 percent of these. It hit exactly half, which is the number you get from a coin that has never watched football.",
-  "The one genuinely good swing was Over 56.5 in Western Michigan at Texas State, a 7.2 point edge that landed when the scoreboard read 65-17, roughly 25 points past the number before anyone needed a calculator. Nine dollars and nine cents, earned. The opposite end was Florida Atlantic +2 against UConn, a 5.4 point edge with a 58.0 percent tag that finished 42-17. Not a bad beat. A bad opinion, delivered confidently.",
-  "By market, spreads were the problem at 2-3 for negative $11.82, totals hovered at 2-2 and negative $1.82, and the lone moneyline, Fresno State -175, cashed for $5.71 and gets to feel smug about a 57.1 percent ROI on a sample of one. The published top five was also a sample of one, went 1-0, and will be framed somewhere. Season sits at 266-330-15 across 611 plays, down $727.57, ROI negative 11.9 percent, with the model still insisting it expected 60.0 percent and reality logging 44.6."
+  "The model looked at 18 games in the postseason slate. It found a playable edge in 9 of them and left the other 9 alone. Those plays went 8-7, worth +$4.45 at $10 a play (3.0% on the $150 at risk).",
+  "By market, spreads went 4-3, totals went 2-4 and moneylines went 2-0. The best of them was Over 56.5 in Western Michigan at Texas State, a 7.2-point disagreement with the market that finished Texas State 65, Western Michigan 17. The one that stung was Over 54.5 in UTSA at Air Force, a 6.4-point disagreement with the market that finished Air Force 31, UTSA 7.",
+  "The five plays that actually got published went 1-1 for -$0.91, behind the full board. Ranking by expected value is supposed to concentrate the good ones at the top, and whether it does is something only a season of these will answer.",
+  "Season to date the model has made 616 value plays and gone 269-332-15, -$715.19 on flat $10 bets (-11.6%). It expected to win 60% of those and won 45%. On line movement, 10 of the 24 published picks whose numbers moved closed worse than the site posted them, so the market came our way 42% of the time. Sample is getting real enough to argue with, though a model that beats closing lines is rarer than one that beats a few hundred results."
  ],
  "recent": [
   {
@@ -26,8 +27,8 @@
   {
    "weekKey": "2026-postseason-1",
    "label": "Bowls/Playoff",
-   "headline": "Five Up, Five Down, And Eight Dollars Lighter",
-   "opening": "Six games drew a play out of eleven graded, ten tickets went in at ten dollars each, and the ledger came back 5-5 for a loss of $7.93. An ROI of negative 7.9 pe"
+   "headline": "8-7 on 15 value plays, +$4.45",
+   "opening": "The model looked at 18 games in the postseason slate. It found a playable edge in 9 of them and left the other 9 alone. Those plays went 8-7, worth +$4.45 at $1"
   }
  ]
 }

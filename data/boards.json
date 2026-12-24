@@ -110545,7 +110545,36 @@
       ],
       "checkedAt": "2026-12-20T14:13:45.898830+00:00"
      },
-     "result": null,
+     "result": {
+      "homeScore": 28,
+      "awayScore": 9,
+      "calls": [
+       {
+        "type": "spread",
+        "pick": "Miami (OH) +3",
+        "side": "home",
+        "line": 3.0,
+        "price": -110,
+        "prob": 0.575,
+        "edgePts": 5.3,
+        "ev": 0.098,
+        "outcome": "win",
+        "profit": 9.09
+       },
+       {
+        "type": "total",
+        "pick": "Over 55.5",
+        "side": "over",
+        "line": 55.5,
+        "price": -110,
+        "prob": 0.553,
+        "edgePts": 4.2,
+        "ev": 0.0548,
+        "outcome": "loss",
+        "profit": -10.0
+       }
+      ]
+     },
      "lockedAt": "2026-12-20T14:13:45.898830+00:00",
      "lineHistory": [
       {
@@ -110686,7 +110715,11 @@
        "detail": "Model win prob 29% (raw 34%) vs implied 23% (capped: >10% raw gap)"
       }
      ],
-     "result": null,
+     "result": {
+      "homeScore": 21,
+      "awayScore": 13,
+      "calls": []
+     },
      "lockedAt": "2026-12-22T20:38:26.989660+00:00",
      "lineHistory": [
       {
@@ -110841,7 +110874,11 @@
        "detail": "Model win prob 29% (raw 31%) vs implied 26%"
       }
      ],
-     "result": null,
+     "result": {
+      "homeScore": 41,
+      "awayScore": 23,
+      "calls": []
+     },
      "lockedAt": "2026-12-22T20:38:26.989660+00:00",
      "lineHistory": [
       {
@@ -111013,7 +111050,11 @@
       ],
       "checkedAt": "2026-12-22T20:38:26.989660+00:00"
      },
-     "result": null,
+     "result": {
+      "homeScore": 25,
+      "awayScore": 31,
+      "calls": []
+     },
      "lockedAt": "2026-12-22T20:38:26.989660+00:00",
      "lineHistory": [
       {
@@ -111171,7 +111212,24 @@
       ],
       "checkedAt": "2026-12-22T20:38:26.989660+00:00"
      },
-     "result": null,
+     "result": {
+      "homeScore": 31,
+      "awayScore": 7,
+      "calls": [
+       {
+        "type": "total",
+        "pick": "Over 54.5",
+        "side": "over",
+        "line": 54.5,
+        "price": -110,
+        "prob": 0.58,
+        "edgePts": 6.4,
+        "ev": 0.1067,
+        "outcome": "loss",
+        "profit": -10.0
+       }
+      ]
+     },
      "lockedAt": "2026-12-22T20:38:26.989660+00:00",
      "lineHistory": [
       {
@@ -111326,7 +111384,11 @@
        "detail": "Model win prob 35% (raw 23%) vs implied 50%"
       }
      ],
-     "result": null,
+     "result": {
+      "homeScore": 35,
+      "awayScore": 50,
+      "calls": []
+     },
      "lockedAt": "2026-12-22T20:38:26.989660+00:00",
      "lineHistory": [
       {
@@ -111491,7 +111553,36 @@
       ],
       "checkedAt": "2026-12-22T20:38:26.989660+00:00"
      },
-     "result": null,
+     "result": {
+      "homeScore": 34,
+      "awayScore": 20,
+      "calls": [
+       {
+        "type": "spread",
+        "pick": "New Mexico +3.5",
+        "side": "home",
+        "line": 3.5,
+        "price": -110,
+        "prob": 0.536,
+        "edgePts": 2.5,
+        "ev": 0.0242,
+        "outcome": "win",
+        "profit": 9.09
+       },
+       {
+        "type": "moneyline",
+        "pick": "New Mexico ML +142",
+        "side": "home",
+        "line": null,
+        "price": 142,
+        "prob": 0.448,
+        "edgePts": 6.3,
+        "ev": 0.0835,
+        "outcome": "win",
+        "profit": 14.2
+       }
+      ]
+     },
      "lockedAt": "2026-12-22T20:38:26.989660+00:00",
      "lineHistory": [
       {
@@ -111727,39 +111818,39 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -2.5,
+        "spread": -5.5,
         "overUnder": 50.5,
-        "homeMoneyline": -142,
-        "awayMoneyline": 120,
-        "formattedSpread": "UNLV -2.5"
+        "homeMoneyline": -218,
+        "awayMoneyline": 180,
+        "formattedSpread": "UNLV -5.5"
        },
        {
         "provider": "Bovada",
-        "spread": -2.5,
+        "spread": -5.5,
         "overUnder": 51,
         "homeMoneyline": -145,
         "awayMoneyline": 125,
-        "formattedSpread": "UNLV -2.5"
+        "formattedSpread": "UNLV -5.5"
        }
       ],
-      "spread": -2.5,
+      "spread": -5.5,
       "total": 51.0,
-      "mlHome": -142,
-      "mlAway": 125
+      "mlHome": -145,
+      "mlAway": 180
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "UNLV -2.5",
-       "team": "UNLV",
-       "side": "home",
-       "line": -2.5,
-       "edgePts": 1.8,
-       "prob": 0.525,
+       "pick": "San Diego State +5.5",
+       "team": "San Diego State",
+       "side": "away",
+       "line": 5.5,
+       "edgePts": 1.2,
+       "prob": 0.518,
        "price": -110,
-       "ev": 0.0025,
+       "ev": -0.0113,
        "eligible": false,
-       "detail": "Model line: UNLV -4.3 vs market -2.5"
+       "detail": "Model line: UNLV -4.3 vs market -5.5 (filtered: market moved -3.5 pts against)"
       },
       {
        "type": "total",
@@ -111776,33 +111867,33 @@
       },
       {
        "type": "moneyline",
-       "pick": "UNLV ML -142",
+       "pick": "UNLV ML -145",
        "team": "UNLV",
        "side": "home",
        "line": null,
-       "edgePts": 1.9,
-       "prob": 0.597,
-       "price": -142,
-       "ev": 0.0181,
+       "edgePts": 1.4,
+       "prob": 0.6,
+       "price": -145,
+       "ev": 0.0132,
        "eligible": false,
        "detail": "Model win prob 60% (raw 61%) vs implied 59%"
       },
       {
        "type": "moneyline",
-       "pick": "San Diego State ML +125",
+       "pick": "San Diego State ML +180",
        "team": "San Diego State",
        "side": "away",
        "line": null,
-       "edgePts": -5.1,
-       "prob": 0.417,
-       "price": 125,
-       "ev": -0.0625,
+       "edgePts": 3.7,
+       "prob": 0.377,
+       "price": 180,
+       "ev": 0.0566,
        "eligible": false,
-       "detail": "Model win prob 42% (raw 39%) vs implied 44%"
+       "detail": "Model win prob 38% (raw 39%) vs implied 36%"
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -111831,6 +111922,13 @@
        "total": 51.0,
        "mlHome": -142,
        "mlAway": 125
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": -5.5,
+       "total": 51.0,
+       "mlHome": -145,
+       "mlAway": 180
       }
      ]
     },
@@ -111877,23 +111975,23 @@
         "provider": "DraftKings",
         "spread": -2.5,
         "overUnder": 42.5,
-        "homeMoneyline": -135,
-        "awayMoneyline": 114,
+        "homeMoneyline": -142,
+        "awayMoneyline": 120,
         "formattedSpread": "Northwestern -2.5"
        },
        {
         "provider": "Bovada",
         "spread": -2.5,
-        "overUnder": 43,
+        "overUnder": 42.5,
         "homeMoneyline": -112,
         "awayMoneyline": -108,
         "formattedSpread": "Northwestern -2.5"
        }
       ],
       "spread": -2.5,
-      "total": 43.0,
+      "total": 42.5,
       "mlHome": -112,
-      "mlAway": 114
+      "mlAway": 120
      },
      "bets": [
       {
@@ -111911,16 +112009,16 @@
       },
       {
        "type": "total",
-       "pick": "Over 43",
+       "pick": "Over 42.5",
        "team": null,
        "side": "over",
-       "line": 43.0,
-       "edgePts": 5.5,
-       "prob": 0.569,
+       "line": 42.5,
+       "edgePts": 6.0,
+       "prob": 0.575,
        "price": -110,
-       "ev": 0.0856,
-       "eligible": true,
-       "detail": "Model total 48.5 vs market 43"
+       "ev": 0.0974,
+       "eligible": false,
+       "detail": "Model total 48.5 vs market 42.5 (filtered: news guardrail - Northwestern QB Aidan Chiles ruled out (upper body); backup Nicco Marchiol starts, plus OC Chip Kelly left; weather mild, near 46F, wind about 12 mph.)"
       },
       {
        "type": "moneyline",
@@ -111932,25 +112030,35 @@
        "prob": 0.572,
        "price": -112,
        "ev": 0.0819,
-       "eligible": true,
-       "detail": "Model win prob 57% (raw 61%) vs implied 53%"
+       "eligible": false,
+       "detail": "Model win prob 57% (raw 61%) vs implied 53% (filtered: news guardrail - Northwestern QB Aidan Chiles ruled out (upper body); backup Nicco Marchiol starts, plus OC Chip Kelly left; weather mild, near 46F, wind about 12 mph.)"
       },
       {
        "type": "moneyline",
-       "pick": "Virginia ML +114",
+       "pick": "Virginia ML +120",
        "team": "Virginia",
        "side": "away",
        "line": null,
-       "edgePts": -7.4,
-       "prob": 0.426,
-       "price": 114,
-       "ev": -0.0874,
+       "edgePts": -6.2,
+       "prob": 0.421,
+       "price": 120,
+       "ev": -0.0745,
        "eligible": false,
-       "detail": "Model win prob 43% (raw 39%) vs implied 47%"
+       "detail": "Model win prob 42% (raw 39%) vs implied 45%"
       }
      ],
+     "newsCheck": {
+      "severity": "avoid",
+      "summary": "Northwestern QB Aidan Chiles ruled out (upper body); backup Nicco Marchiol starts, plus OC Chip Kelly left; weather mild, near 46F, wind about 12 mph.",
+      "flags": [
+       "Starting QB Aidan Chiles ruled o",
+       "Backup Nicco Marchiol starts (1-",
+       "OC Chip Kelly departed to Oregon"
+      ],
+      "checkedAt": "2026-12-24T20:24:36.881328+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -111972,6 +112080,13 @@
        "total": 43.0,
        "mlHome": -112,
        "mlAway": 114
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": -2.5,
+       "total": 42.5,
+       "mlHome": -112,
+       "mlAway": 120
       }
      ]
     },
@@ -112016,24 +112131,24 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": 4.5,
+        "spread": 5.5,
         "overUnder": 51.5,
-        "homeMoneyline": 164,
-        "awayMoneyline": -198,
-        "formattedSpread": "James Madison -4.5"
+        "homeMoneyline": 180,
+        "awayMoneyline": -218,
+        "formattedSpread": "James Madison -5.5"
        },
        {
         "provider": "Bovada",
         "spread": 5,
-        "overUnder": 51.5,
+        "overUnder": 51,
         "homeMoneyline": 115,
         "awayMoneyline": -135,
         "formattedSpread": "James Madison -5.0"
        }
       ],
       "spread": 5.0,
-      "total": 51.5,
-      "mlHome": 164,
+      "total": 51.0,
+      "mlHome": 180,
       "mlAway": -135
      },
      "bets": [
@@ -112052,29 +112167,29 @@
       },
       {
        "type": "total",
-       "pick": "Under 51.5",
+       "pick": "Under 51",
        "team": null,
        "side": "under",
-       "line": 51.5,
-       "edgePts": 2.0,
-       "prob": 0.525,
+       "line": 51.0,
+       "edgePts": 1.5,
+       "prob": 0.519,
        "price": -110,
-       "ev": 0.0024,
+       "ev": -0.0096,
        "eligible": false,
-       "detail": "Model total 49.5 vs market 51.5"
+       "detail": "Model total 49.5 vs market 51"
       },
       {
        "type": "moneyline",
-       "pick": "Pittsburgh ML +164",
+       "pick": "Pittsburgh ML +180",
        "team": "Pittsburgh",
        "side": "home",
        "line": null,
-       "edgePts": -7.1,
-       "prob": 0.34,
-       "price": 164,
-       "ev": -0.1037,
+       "edgePts": -5.0,
+       "prob": 0.33,
+       "price": 180,
+       "ev": -0.0766,
        "eligible": false,
-       "detail": "Model win prob 34% (raw 31%) vs implied 38%"
+       "detail": "Model win prob 33% (raw 31%) vs implied 36%"
       },
       {
        "type": "moneyline",
@@ -112090,8 +112205,18 @@
        "detail": "Model win prob 64% (raw 69%) vs implied 57% (capped: >10% raw gap)"
       }
      ],
+     "newsCheck": {
+      "severity": "clear",
+      "summary": "Pitt QB Heintschel out is already priced in; JMU has some injuries but keeps its QB, and Boston forecast is cold, dry, calm.",
+      "flags": [
+       "Pitt starting QB Mason Heintsche",
+       "Pitt DC Cory Sanders left for Ar",
+       "JMU out: LT DJ Fox, TE KD Mosley"
+      ],
+      "checkedAt": "2026-12-24T20:24:36.881328+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -112126,6 +112251,13 @@
        "spread": 5.0,
        "total": 51.5,
        "mlHome": 164,
+       "mlAway": -135
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": 5.0,
+       "total": 51.0,
+       "mlHome": 180,
        "mlAway": -135
       }
      ]
@@ -112173,50 +112305,50 @@
         "provider": "DraftKings",
         "spread": -6.5,
         "overUnder": 47.5,
-        "homeMoneyline": -238,
-        "awayMoneyline": 195,
+        "homeMoneyline": -250,
+        "awayMoneyline": 205,
         "formattedSpread": "North Carolina -6.5"
        },
        {
         "provider": "Bovada",
-        "spread": -6.5,
-        "overUnder": 48,
+        "spread": -7,
+        "overUnder": 47,
         "homeMoneyline": -180,
         "awayMoneyline": 155,
-        "formattedSpread": "North Carolina -6.5"
+        "formattedSpread": "North Carolina -7.0"
        }
       ],
-      "spread": -6.5,
-      "total": 48.0,
+      "spread": -7.0,
+      "total": 47.0,
       "mlHome": -180,
-      "mlAway": 195
+      "mlAway": 205
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Illinois +6.5",
+       "pick": "Illinois +7",
        "team": "Illinois",
        "side": "away",
-       "line": 6.5,
-       "edgePts": 5.4,
-       "prob": 0.577,
+       "line": 7.0,
+       "edgePts": 5.9,
+       "prob": 0.584,
        "price": -110,
-       "ev": 0.1021,
-       "eligible": true,
-       "detail": "Model line: North Carolina -1.1 vs market -6.5"
+       "ev": 0.1155,
+       "eligible": false,
+       "detail": "Model line: North Carolina -1.1 vs market -7.0 (filtered: news guardrail - Illinois QB1 Houser out, QB2 in portal, WR1 Dixon and two DB starters opted out; true freshman Eisenmenger starts. Weather mild.)"
       },
       {
        "type": "total",
-       "pick": "Over 48",
+       "pick": "Over 47",
        "team": null,
        "side": "over",
-       "line": 48.0,
-       "edgePts": 4.3,
-       "prob": 0.554,
+       "line": 47.0,
+       "edgePts": 5.3,
+       "prob": 0.566,
        "price": -110,
-       "ev": 0.0572,
-       "eligible": true,
-       "detail": "Model total 52.3 vs market 48"
+       "ev": 0.0809,
+       "eligible": false,
+       "detail": "Model total 52.3 vs market 47 (filtered: total moved -1.0 pts against)"
       },
       {
        "type": "moneyline",
@@ -112233,20 +112365,30 @@
       },
       {
        "type": "moneyline",
-       "pick": "Illinois ML +195",
+       "pick": "Illinois ML +205",
        "team": "Illinois",
        "side": "away",
        "line": null,
-       "edgePts": 13.4,
-       "prob": 0.413,
-       "price": 195,
-       "ev": 0.2172,
+       "edgePts": 14.5,
+       "prob": 0.408,
+       "price": 205,
+       "ev": 0.2432,
        "eligible": false,
-       "detail": "Model win prob 41% (raw 47%) vs implied 34% (capped: >10% raw gap)"
+       "detail": "Model win prob 41% (raw 47%) vs implied 33% (capped: >10% raw gap)"
       }
      ],
+     "newsCheck": {
+      "severity": "avoid",
+      "summary": "Illinois QB1 Houser out, QB2 in portal, WR1 Dixon and two DB starters opted out; true freshman Eisenmenger starts. Weather mild.",
+      "flags": [
+       "Illinois starting QB Katin House",
+       "Backup QB Michael Clayton II ent",
+       "Freshman Dane Eisenmenger making"
+      ],
+      "checkedAt": "2026-12-24T20:24:36.881328+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -112261,6 +112403,13 @@
        "total": 48.0,
        "mlHome": -180,
        "mlAway": 195
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": -7.0,
+       "total": 47.0,
+       "mlHome": -180,
+       "mlAway": 205
       }
      ]
     },
@@ -112306,7 +112455,7 @@
        {
         "provider": "DraftKings",
         "spread": 3.5,
-        "overUnder": 46.5,
+        "overUnder": 45.5,
         "homeMoneyline": 145,
         "awayMoneyline": -175,
         "formattedSpread": "Marshall -3.5"
@@ -112314,14 +112463,14 @@
        {
         "provider": "Bovada",
         "spread": 3.5,
-        "overUnder": 46.5,
+        "overUnder": 46,
         "homeMoneyline": 110,
         "awayMoneyline": -130,
         "formattedSpread": "Marshall -3.5"
        }
       ],
       "spread": 3.5,
-      "total": 46.5,
+      "total": 46.0,
       "mlHome": 145,
       "mlAway": -130
      },
@@ -112336,21 +112485,21 @@
        "prob": 0.554,
        "price": -110,
        "ev": 0.0579,
-       "eligible": true,
-       "detail": "Model line: Central Michigan -0.3 vs market +3.5"
+       "eligible": false,
+       "detail": "Model line: Central Michigan -0.3 vs market +3.5 (filtered: news guardrail - CMU loses starting QB Glasser to the portal plus backup Flores, LT, WR and RB; third-stringer Marcus Beamon makes first start. Weather fine.)"
       },
       {
        "type": "total",
-       "pick": "Over 46.5",
+       "pick": "Over 46",
        "team": null,
        "side": "over",
-       "line": 46.5,
-       "edgePts": 1.1,
-       "prob": 0.514,
+       "line": 46.0,
+       "edgePts": 1.6,
+       "prob": 0.52,
        "price": -110,
-       "ev": -0.0191,
+       "ev": -0.0071,
        "eligible": false,
-       "detail": "Model total 47.6 vs market 46.5 (filtered: total moved -2.5 pts against)"
+       "detail": "Model total 47.6 vs market 46 (filtered: total moved -3.0 pts against)"
       },
       {
        "type": "moneyline",
@@ -112362,8 +112511,8 @@
        "prob": 0.463,
        "price": 145,
        "ev": 0.1336,
-       "eligible": true,
-       "detail": "Model win prob 46% (raw 51%) vs implied 41%"
+       "eligible": false,
+       "detail": "Model win prob 46% (raw 51%) vs implied 41% (filtered: news guardrail - CMU loses starting QB Glasser to the portal plus backup Flores, LT, WR and RB; third-stringer Marcus Beamon makes first start. Weather fine.)"
       },
       {
        "type": "moneyline",
@@ -112379,8 +112528,18 @@
        "detail": "Model win prob 53% (raw 49%) vs implied 57%"
       }
      ],
+     "newsCheck": {
+      "severity": "avoid",
+      "summary": "CMU loses starting QB Glasser to the portal plus backup Flores, LT, WR and RB; third-stringer Marcus Beamon makes first start. Weather fine.",
+      "flags": [
+       "CMU starting QB Jadyn Glasser ou",
+       "Backup QB Angel Flores injured/p",
+       "Third-string QB Marcus Beamon ma"
+      ],
+      "checkedAt": "2026-12-24T20:24:36.881328+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -112407,6 +112566,13 @@
        "at": "2026-12-22T20:38:26.989660+00:00",
        "spread": 3.5,
        "total": 46.5,
+       "mlHome": 145,
+       "mlAway": -130
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": 3.5,
+       "total": 46.0,
        "mlHome": 145,
        "mlAway": -130
       }
@@ -112453,22 +112619,22 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -3,
+        "spread": -3.5,
         "overUnder": 41.5,
         "homeMoneyline": -162,
         "awayMoneyline": 136,
-        "formattedSpread": "UCF -3"
+        "formattedSpread": "UCF -3.5"
        },
        {
         "provider": "Bovada",
-        "spread": -3,
+        "spread": -3.5,
         "overUnder": 41.5,
         "homeMoneyline": -178,
         "awayMoneyline": 153,
-        "formattedSpread": "UCF -3.0"
+        "formattedSpread": "UCF -3.5"
        }
       ],
-      "spread": -3.0,
+      "spread": -3.5,
       "total": 41.5,
       "mlHome": -162,
       "mlAway": 153
@@ -112476,16 +112642,16 @@
      "bets": [
       {
        "type": "spread",
-       "pick": "UCF -3",
-       "team": "UCF",
-       "side": "home",
-       "line": -3.0,
-       "edgePts": 0.2,
-       "prob": 0.502,
+       "pick": "Minnesota +3.5",
+       "team": "Minnesota",
+       "side": "away",
+       "line": 3.5,
+       "edgePts": 0.3,
+       "prob": 0.505,
        "price": -110,
-       "ev": -0.0411,
+       "ev": -0.0361,
        "eligible": false,
-       "detail": "Model line: UCF -3.2 vs market -3.0"
+       "detail": "Model line: UCF -3.2 vs market -3.5"
       },
       {
        "type": "total",
@@ -112497,8 +112663,8 @@
        "prob": 0.545,
        "price": -110,
        "ev": 0.0406,
-       "eligible": true,
-       "detail": "Model total 45.1 vs market 41.5"
+       "eligible": false,
+       "detail": "Model total 45.1 vs market 41.5 (filtered: news guardrail - Minnesota starting QB Drake Lindsey is out (portal) with backup Shikenjanski starting, plus OC change and opt-outs; weather is calm and clear.)"
       },
       {
        "type": "moneyline",
@@ -112527,8 +112693,18 @@
        "detail": "Model win prob 41% (raw 42%) vs implied 40%"
       }
      ],
+     "newsCheck": {
+      "severity": "avoid",
+      "summary": "Minnesota starting QB Drake Lindsey is out (portal) with backup Shikenjanski starting, plus OC change and opt-outs; weather is calm and clear.",
+      "flags": [
+       "Minnesota QB Drake Lindsey out, ",
+       "Backup Max Shikenjanski expected",
+       "Minnesota OC Greg Harbaugh fired"
+      ],
+      "checkedAt": "2026-12-24T20:24:36.881328+00:00"
+     },
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -112540,6 +112716,13 @@
       {
        "at": "2026-12-16T07:15:05.158579+00:00",
        "spread": -3.0,
+       "total": 41.5,
+       "mlHome": -162,
+       "mlAway": 153
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": -3.5,
        "total": 41.5,
        "mlHome": -162,
        "mlAway": 153
@@ -112587,23 +112770,23 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -2.5,
-        "overUnder": 49.5,
+        "spread": -1.5,
+        "overUnder": 48.5,
         "homeMoneyline": -130,
         "awayMoneyline": 110,
-        "formattedSpread": "Virginia Tech -2.5"
+        "formattedSpread": "Virginia Tech -1.5"
        },
        {
         "provider": "Bovada",
         "spread": -2,
-        "overUnder": 49.5,
+        "overUnder": 49,
         "homeMoneyline": -155,
         "awayMoneyline": 132,
         "formattedSpread": "Virginia Tech -2.0"
        }
       ],
       "spread": -2.0,
-      "total": 49.5,
+      "total": 49.0,
       "mlHome": -130,
       "mlAway": 132
      },
@@ -112623,16 +112806,16 @@
       },
       {
        "type": "total",
-       "pick": "Over 49.5",
+       "pick": "Over 49",
        "team": null,
        "side": "over",
-       "line": 49.5,
-       "edgePts": 10.6,
-       "prob": 0.631,
+       "line": 49.0,
+       "edgePts": 11.1,
+       "prob": 0.636,
        "price": -110,
-       "ev": 0.2037,
+       "ev": 0.215,
        "eligible": false,
-       "detail": "Model total 60.1 vs market 49.5 (capped: >7.5 pt gap)"
+       "detail": "Model total 60.1 vs market 49 (capped: >7.5 pt gap)"
       },
       {
        "type": "moneyline",
@@ -112662,7 +112845,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -112696,6 +112879,13 @@
        "at": "2026-12-22T20:38:26.989660+00:00",
        "spread": -2.0,
        "total": 49.5,
+       "mlHome": -130,
+       "mlAway": 132
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": -2.0,
+       "total": 49.0,
        "mlHome": -130,
        "mlAway": 132
       }
@@ -112744,37 +112934,37 @@
         "provider": "DraftKings",
         "spread": -5.5,
         "overUnder": 51.5,
-        "homeMoneyline": -205,
-        "awayMoneyline": 170,
+        "homeMoneyline": -218,
+        "awayMoneyline": 180,
         "formattedSpread": "Arizona -5.5"
        },
        {
         "provider": "Bovada",
-        "spread": -4.5,
+        "spread": -6,
         "overUnder": 51,
         "homeMoneyline": -225,
         "awayMoneyline": 185,
-        "formattedSpread": "Arizona -4.5"
+        "formattedSpread": "Arizona -6.0"
        }
       ],
-      "spread": -5.0,
+      "spread": -6.0,
       "total": 51.0,
-      "mlHome": -205,
+      "mlHome": -218,
       "mlAway": 185
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Arizona -5",
+       "pick": "Arizona -6",
        "team": "Arizona",
        "side": "home",
-       "line": -5.0,
-       "edgePts": 1.6,
-       "prob": 0.523,
+       "line": -6.0,
+       "edgePts": 0.6,
+       "prob": 0.508,
        "price": -110,
-       "ev": -0.0021,
+       "ev": -0.0294,
        "eligible": false,
-       "detail": "Model line: Arizona -6.6 vs market -5.0"
+       "detail": "Model line: Arizona -6.6 vs market -6.0"
       },
       {
        "type": "total",
@@ -112791,16 +112981,16 @@
       },
       {
        "type": "moneyline",
-       "pick": "Arizona ML -205",
+       "pick": "Arizona ML -218",
        "team": "Arizona",
        "side": "home",
        "line": null,
-       "edgePts": -1.1,
-       "prob": 0.666,
-       "price": -205,
-       "ev": -0.0086,
+       "edgePts": -2.4,
+       "prob": 0.672,
+       "price": -218,
+       "ev": -0.0192,
        "eligible": false,
-       "detail": "Model win prob 67% (raw 66%) vs implied 67%"
+       "detail": "Model win prob 67% (raw 66%) vs implied 69%"
       },
       {
        "type": "moneyline",
@@ -112817,7 +113007,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -112838,6 +113028,13 @@
        "spread": -5.0,
        "total": 51.0,
        "mlHome": -205,
+       "mlAway": 185
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": -6.0,
+       "total": 51.0,
+       "mlHome": -218,
        "mlAway": 185
       }
      ]
@@ -112958,7 +113155,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -113106,7 +113303,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -113166,7 +113363,7 @@
        {
         "provider": "DraftKings",
         "spread": -3,
-        "overUnder": 56.5,
+        "overUnder": 57.5,
         "homeMoneyline": -166,
         "awayMoneyline": 140,
         "formattedSpread": "Oregon -3"
@@ -113174,14 +113371,14 @@
        {
         "provider": "Bovada",
         "spread": -3,
-        "overUnder": 56.5,
+        "overUnder": 57.5,
         "homeMoneyline": -188,
         "awayMoneyline": 163,
         "formattedSpread": "Oregon -3.0"
        }
       ],
       "spread": -3.0,
-      "total": 56.5,
+      "total": 57.5,
       "mlHome": -166,
       "mlAway": 163
      },
@@ -113201,16 +113398,16 @@
       },
       {
        "type": "total",
-       "pick": "Over 56.5",
+       "pick": "Over 57.5",
        "team": null,
        "side": "over",
-       "line": 56.5,
-       "edgePts": 6.1,
-       "prob": 0.576,
+       "line": 57.5,
+       "edgePts": 5.1,
+       "prob": 0.564,
        "price": -110,
-       "ev": 0.0997,
+       "ev": 0.0761,
        "eligible": true,
-       "detail": "Model total 62.6 vs market 56.5"
+       "detail": "Model total 62.6 vs market 57.5"
       },
       {
        "type": "moneyline",
@@ -113240,7 +113437,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -113260,6 +113457,13 @@
        "at": "2026-12-19T16:51:59.290158+00:00",
        "spread": -3.0,
        "total": 56.5,
+       "mlHome": -166,
+       "mlAway": 163
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": -3.0,
+       "total": 57.5,
        "mlHome": -166,
        "mlAway": 163
       }
@@ -113381,7 +113585,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -113449,8 +113653,8 @@
         "provider": "DraftKings",
         "spread": -3,
         "overUnder": 45.5,
-        "homeMoneyline": -155,
-        "awayMoneyline": 130,
+        "homeMoneyline": -162,
+        "awayMoneyline": 136,
         "formattedSpread": "Kentucky -3"
        },
        {
@@ -113464,7 +113668,7 @@
       ],
       "spread": -3.0,
       "total": 45.0,
-      "mlHome": -155,
+      "mlHome": -162,
       "mlAway": 138
      },
      "bets": [
@@ -113496,16 +113700,16 @@
       },
       {
        "type": "moneyline",
-       "pick": "Kentucky ML -155",
+       "pick": "Kentucky ML -162",
        "team": "Kentucky",
        "side": "home",
        "line": null,
-       "edgePts": -18.6,
-       "prob": 0.505,
-       "price": -155,
-       "ev": -0.1686,
+       "edgePts": -19.7,
+       "prob": 0.51,
+       "price": -162,
+       "ev": -0.1751,
        "eligible": false,
-       "detail": "Model win prob 51% (raw 42%) vs implied 61%"
+       "detail": "Model win prob 51% (raw 42%) vs implied 62%"
       },
       {
        "type": "moneyline",
@@ -113522,7 +113726,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -113550,6 +113754,13 @@
        "spread": -3.0,
        "total": 45.0,
        "mlHome": -155,
+       "mlAway": 138
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": -3.0,
+       "total": 45.0,
+       "mlHome": -162,
        "mlAway": 138
       }
      ]
@@ -113595,39 +113806,39 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": 2.5,
-        "overUnder": 47.5,
-        "homeMoneyline": 120,
-        "awayMoneyline": -142,
-        "formattedSpread": "Florida -2.5"
+        "spread": 3,
+        "overUnder": 46.5,
+        "homeMoneyline": 124,
+        "awayMoneyline": -148,
+        "formattedSpread": "Florida -3"
        },
        {
         "provider": "Bovada",
-        "spread": 2.5,
+        "spread": 3,
         "overUnder": 47,
         "homeMoneyline": 115,
         "awayMoneyline": -135,
-        "formattedSpread": "Florida -2.5"
+        "formattedSpread": "Florida -3.0"
        }
       ],
-      "spread": 2.5,
+      "spread": 3.0,
       "total": 47.0,
-      "mlHome": 120,
+      "mlHome": 124,
       "mlAway": -135
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Nebraska +2.5",
+       "pick": "Nebraska +3",
        "team": "Nebraska",
        "side": "home",
-       "line": 2.5,
-       "edgePts": 4.0,
-       "prob": 0.558,
+       "line": 3.0,
+       "edgePts": 4.5,
+       "prob": 0.565,
        "price": -110,
-       "ev": 0.0645,
+       "ev": 0.078,
        "eligible": true,
-       "detail": "Model line: Nebraska -1.5 vs market +2.5"
+       "detail": "Model line: Nebraska -1.5 vs market +3.0"
       },
       {
        "type": "total",
@@ -113644,14 +113855,14 @@
       },
       {
        "type": "moneyline",
-       "pick": "Nebraska ML +120",
+       "pick": "Nebraska ML +124",
        "team": "Nebraska",
        "side": "home",
        "line": null,
-       "edgePts": 8.4,
-       "prob": 0.501,
-       "price": 120,
-       "ev": 0.1017,
+       "edgePts": 9.2,
+       "prob": 0.497,
+       "price": 124,
+       "ev": 0.1135,
        "eligible": true,
        "detail": "Model win prob 50% (raw 54%) vs implied 45%"
       },
@@ -113670,7 +113881,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -113684,6 +113895,13 @@
        "spread": 2.5,
        "total": 47.0,
        "mlHome": 120,
+       "mlAway": -135
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": 3.0,
+       "total": 47.0,
+       "mlHome": 124,
        "mlAway": -135
       }
      ]
@@ -113804,7 +114022,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -113864,7 +114082,7 @@
        {
         "provider": "DraftKings",
         "spread": 1.5,
-        "overUnder": 61.5,
+        "overUnder": 62.5,
         "homeMoneyline": -102,
         "awayMoneyline": -118,
         "formattedSpread": "USC -1.5"
@@ -113938,7 +114156,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -114079,7 +114297,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -114147,8 +114365,8 @@
         "provider": "DraftKings",
         "spread": 3,
         "overUnder": 37.5,
-        "homeMoneyline": 136,
-        "awayMoneyline": -162,
+        "homeMoneyline": 130,
+        "awayMoneyline": -155,
         "formattedSpread": "Oklahoma -3"
        },
        {
@@ -114163,7 +114381,7 @@
       "spread": 3.0,
       "total": 37.5,
       "mlHome": 176,
-      "mlAway": -162
+      "mlAway": -155
      },
      "bets": [
       {
@@ -114207,20 +114425,20 @@
       },
       {
        "type": "moneyline",
-       "pick": "Oklahoma ML -162",
+       "pick": "Oklahoma ML -155",
        "team": "Oklahoma",
        "side": "away",
        "line": null,
-       "edgePts": -11.5,
-       "prob": 0.555,
-       "price": -162,
-       "ev": -0.1024,
+       "edgePts": -10.5,
+       "prob": 0.55,
+       "price": -155,
+       "ev": -0.0947,
        "eligible": false,
-       "detail": "Model win prob 55% (raw 50%) vs implied 62%"
+       "detail": "Model win prob 55% (raw 50%) vs implied 61%"
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -114249,6 +114467,13 @@
        "total": 37.5,
        "mlHome": 176,
        "mlAway": -162
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": 3.0,
+       "total": 37.5,
+       "mlHome": 176,
+       "mlAway": -155
       }
      ]
     },
@@ -114293,39 +114518,39 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": 7.5,
+        "spread": 8.5,
         "overUnder": 55.5,
-        "homeMoneyline": 240,
-        "awayMoneyline": -298,
-        "formattedSpread": "Memphis -7.5"
+        "homeMoneyline": 260,
+        "awayMoneyline": -325,
+        "formattedSpread": "Memphis -8.5"
        },
        {
         "provider": "Bovada",
-        "spread": 7.5,
+        "spread": 8,
         "overUnder": 56,
         "homeMoneyline": -142,
         "awayMoneyline": 122,
-        "formattedSpread": "Memphis -7.5"
+        "formattedSpread": "Memphis -8.0"
        }
       ],
-      "spread": 7.5,
+      "spread": 8.0,
       "total": 56.0,
-      "mlHome": 240,
+      "mlHome": 260,
       "mlAway": 122
      },
      "bets": [
       {
        "type": "spread",
-       "pick": "Louisiana Tech +7.5",
+       "pick": "Louisiana Tech +8",
        "team": "Louisiana Tech",
        "side": "home",
-       "line": 7.5,
-       "edgePts": 3.2,
-       "prob": 0.546,
+       "line": 8.0,
+       "edgePts": 3.7,
+       "prob": 0.553,
        "price": -110,
-       "ev": 0.0425,
+       "ev": 0.0561,
        "eligible": false,
-       "detail": "Model line: Louisiana Tech +4.3 vs market +7.5 (filtered: market moved -4.0 pts against)"
+       "detail": "Model line: Louisiana Tech +4.3 vs market +8.0 (filtered: market moved -4.5 pts against)"
       },
       {
        "type": "total",
@@ -114342,16 +114567,16 @@
       },
       {
        "type": "moneyline",
-       "pick": "Louisiana Tech ML +240",
+       "pick": "Louisiana Tech ML +260",
        "team": "Louisiana Tech",
        "side": "home",
        "line": null,
-       "edgePts": 9.9,
-       "prob": 0.349,
-       "price": 240,
-       "ev": 0.1854,
+       "edgePts": 11.5,
+       "prob": 0.341,
+       "price": 260,
+       "ev": 0.2287,
        "eligible": false,
-       "detail": "Model win prob 35% (raw 39%) vs implied 29%"
+       "detail": "Model win prob 34% (raw 39%) vs implied 28% (capped: >10% raw gap)"
       },
       {
        "type": "moneyline",
@@ -114368,7 +114593,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -114403,6 +114628,13 @@
        "spread": 7.5,
        "total": 56.0,
        "mlHome": 240,
+       "mlAway": 122
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": 8.0,
+       "total": 56.0,
+       "mlHome": 260,
        "mlAway": 122
       }
      ]
@@ -114448,11 +114680,11 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -10.5,
+        "spread": -10,
         "overUnder": 44.5,
         "homeMoneyline": -395,
         "awayMoneyline": 310,
-        "formattedSpread": "North Dakota State -10.5"
+        "formattedSpread": "North Dakota State -10"
        },
        {
         "provider": "Bovada",
@@ -114463,7 +114695,7 @@
         "formattedSpread": "North Dakota State -10.5"
        }
       ],
-      "spread": -10.5,
+      "spread": -10.0,
       "total": 44.5,
       "mlHome": -395,
       "mlAway": 315
@@ -114471,16 +114703,16 @@
      "bets": [
       {
        "type": "spread",
-       "pick": "North Dakota State -10.5",
+       "pick": "North Dakota State -10",
        "team": "North Dakota State",
        "side": "home",
-       "line": -10.5,
-       "edgePts": 0.0,
-       "prob": 0.5,
+       "line": -10.0,
+       "edgePts": 0.5,
+       "prob": 0.507,
        "price": -110,
-       "ev": -0.0449,
+       "ev": -0.0312,
        "eligible": false,
-       "detail": "Model line: North Dakota State -10.5 vs market -10.5"
+       "detail": "Model line: North Dakota State -10.5 vs market -10.0"
       },
       {
        "type": "total",
@@ -114523,7 +114755,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -114535,6 +114767,13 @@
       {
        "at": "2026-12-17T19:28:55.054678+00:00",
        "spread": -10.5,
+       "total": 44.5,
+       "mlHome": -395,
+       "mlAway": 315
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": -10.0,
        "total": 44.5,
        "mlHome": -395,
        "mlAway": 315
@@ -114657,7 +114896,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-13T04:13:01.711404+00:00",
@@ -114812,7 +115051,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-19T16:51:59.290158+00:00",
@@ -114919,7 +115158,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-22T20:38:26.989660+00:00",
@@ -114971,22 +115210,22 @@
       "books": [
        {
         "provider": "DraftKings",
-        "spread": -9.5,
+        "spread": -10,
         "overUnder": 43.5,
         "homeMoneyline": -380,
         "awayMoneyline": 300,
-        "formattedSpread": "Notre Dame -9.5"
+        "formattedSpread": "Notre Dame -10"
        },
        {
         "provider": "Bovada",
-        "spread": -9.5,
+        "spread": -10,
         "overUnder": 43.5,
         "homeMoneyline": null,
         "awayMoneyline": null,
-        "formattedSpread": "Notre Dame -9.5"
+        "formattedSpread": "Notre Dame -10.0"
        }
       ],
-      "spread": -9.5,
+      "spread": -10.0,
       "total": 43.5,
       "mlHome": -380,
       "mlAway": 300
@@ -114994,16 +115233,16 @@
      "bets": [
       {
        "type": "spread",
-       "pick": "Iowa +9.5",
+       "pick": "Iowa +10",
        "team": "Iowa",
        "side": "away",
-       "line": 9.5,
-       "edgePts": 3.1,
-       "prob": 0.544,
+       "line": 10.0,
+       "edgePts": 3.6,
+       "prob": 0.551,
        "price": -110,
-       "ev": 0.038,
+       "ev": 0.0516,
        "eligible": true,
-       "detail": "Model line: Notre Dame -6.4 vs market -9.5"
+       "detail": "Model line: Notre Dame -6.4 vs market -10.0"
       },
       {
        "type": "total",
@@ -115046,7 +115285,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-20T14:13:45.898830+00:00",
@@ -115058,6 +115297,13 @@
       {
        "at": "2026-12-22T20:38:26.989660+00:00",
        "spread": -9.5,
+       "total": 43.5,
+       "mlHome": -380,
+       "mlAway": 300
+      },
+      {
+       "at": "2026-12-24T20:24:36.881328+00:00",
+       "spread": -10.0,
        "total": 43.5,
        "mlHome": -380,
        "mlAway": 300
@@ -115113,11 +115359,11 @@
        },
        {
         "provider": "Bovada",
-        "spread": 3.5,
+        "spread": 3,
         "overUnder": 50.5,
         "homeMoneyline": null,
         "awayMoneyline": null,
-        "formattedSpread": "Texas -3.5"
+        "formattedSpread": "Texas -3.0"
        }
       ],
       "spread": 3.0,
@@ -115180,7 +115426,7 @@
       }
      ],
      "result": null,
-     "lockedAt": "2026-12-22T20:38:26.989660+00:00",
+     "lockedAt": "2026-12-24T20:24:36.881328+00:00",
      "lineHistory": [
       {
        "at": "2026-12-22T20:38:26.989660+00:00",
