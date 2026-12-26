@@ -1,18 +1,5 @@
 {
  "games": {
-  "2026-regular-15:401862844": {
-   "weekKey": "2026-regular-15",
-   "matchup": "Navy @ Army",
-   "severity": "caution",
-   "summary": "Both starting QBs healthy and weather is mild (sunny, around 10 mph wind), but Army is missing co-captain DB Nnadozie plus two season-ending defensive losses.",
-   "flags": [
-    "Army DB co-captain Stephen Nnado",
-    "Army DL Sean Donovan and S David",
-    "Navy out: RB Landon Walker, WR J"
-   ],
-   "checkedAt": "2026-12-11T07:24:09.893435+00:00",
-   "source": "claude"
-  },
   "2026-postseason-1:401874403": {
    "weekKey": "2026-postseason-1",
    "matchup": "Kennesaw State @ Tulsa",
@@ -186,13 +173,13 @@
    "weekKey": "2026-postseason-1",
    "matchup": "Minnesota @ UCF",
    "severity": "avoid",
-   "summary": "Minnesota starting QB Drake Lindsey is out (portal) with backup Shikenjanski starting, plus OC change and opt-outs; weather is calm and clear.",
+   "summary": "Minnesota starting QB Drake Lindsey is in the portal and out, with multiple opt-outs plus an OC change; weather is calm and clear.",
    "flags": [
-    "Minnesota QB Drake Lindsey out, ",
-    "Backup Max Shikenjanski expected",
-    "Minnesota OC Greg Harbaugh fired"
+    "Minnesota QB Drake Lindsey out (",
+    "Minnesota OC Greg Harbaugh fired",
+    "Minnesota NFL Draft opt-outs: C "
    ],
-   "checkedAt": "2026-12-24T20:24:36.881328+00:00",
+   "checkedAt": "2026-12-26T17:34:58.688912+00:00",
    "source": "claude"
   },
   "2026-postseason-1:401874418": {
@@ -207,8 +194,34 @@
    ],
    "checkedAt": "2026-12-24T20:24:36.881328+00:00",
    "source": "claude"
+  },
+  "2026-postseason-1:401874423": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Army @ Virginia Tech",
+   "severity": "caution",
+   "summary": "Army roster largely intact but OL banged up and new play caller; Annapolis forecast shows AM showers with breezy 9 to 18 mph wind.",
+   "flags": [
+    "Army OG Paolo Gennarelli out, LG",
+    "Army OC Cody Worley left for Fur",
+    "Virginia Tech without 5 players "
+   ],
+   "checkedAt": "2026-12-26T17:34:58.688912+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401915453": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Duke @ Arizona",
+   "severity": "caution",
+   "summary": "No QB or major opt-out issues; Fifita playing, but late-day showers possible with NW wind near 9-19 mph, a modest risk to the Over.",
+   "flags": [
+    "Noah Fifita (ARIZ QB) confirmed ",
+    "Duke RB Nate Sheppard said he wi",
+    "Duke defensive attrition: Mergot"
+   ],
+   "checkedAt": "2026-12-26T17:34:58.688912+00:00",
+   "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-12-24T20:24:36.881328+00:00"
+ "updatedAt": "2026-12-26T17:34:58.688912+00:00"
 }
