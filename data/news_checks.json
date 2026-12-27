@@ -199,29 +199,42 @@
    "weekKey": "2026-postseason-1",
    "matchup": "Army @ Virginia Tech",
    "severity": "caution",
-   "summary": "Army roster largely intact but OL banged up and new play caller; Annapolis forecast shows AM showers with breezy 9 to 18 mph wind.",
+   "summary": "Both QBs set; Army healthy, VT missing 5 opt-outs, but High Wind Watch with 20+ mph wind and rain at kickoff in Annapolis.",
    "flags": [
-    "Army OG Paolo Gennarelli out, LG",
-    "Army OC Cody Worley left for Fur",
-    "Virginia Tech without 5 players "
+    "High Wind Watch 6am-6pm EST, sus",
+    "Heavy rain/wind favors Army opti",
+    "Army QBs Cale Hellums and Bryson"
    ],
-   "checkedAt": "2026-12-26T17:34:58.688912+00:00",
+   "checkedAt": "2026-12-27T15:13:20.621701+00:00",
    "source": "claude"
   },
   "2026-postseason-1:401915453": {
    "weekKey": "2026-postseason-1",
    "matchup": "Duke @ Arizona",
    "severity": "caution",
-   "summary": "No QB or major opt-out issues; Fifita playing, but late-day showers possible with NW wind near 9-19 mph, a modest risk to the Over.",
+   "summary": "No major opt-outs; Fifita starts for Arizona, but Duke leans on freshman QB Dan Mahan and weather is mild with light winds, rain late.",
    "flags": [
-    "Noah Fifita (ARIZ QB) confirmed ",
-    "Duke RB Nate Sheppard said he wi",
+    "Duke starting freshman QB Dan Ma",
+    "Duke RB Nate Sheppard portal/opt",
     "Duke defensive attrition: Mergot"
    ],
-   "checkedAt": "2026-12-26T17:34:58.688912+00:00",
+   "checkedAt": "2026-12-27T15:13:20.621701+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874426": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Houston @ Oregon",
+   "severity": "caution",
+   "summary": "Oregon's Dante Moore (concussion) out with Raiola starting; Houston QB Weigman questionable; indoor dome so no weather risk.",
+   "flags": [
+    "Oregon QB Dante Moore out (concu",
+    "Houston QB Conner Weigman (shoul",
+    "Oregon OL losses: Dave Iuli and "
+   ],
+   "checkedAt": "2026-12-27T15:13:20.621701+00:00",
    "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-12-26T17:34:58.688912+00:00"
+ "updatedAt": "2026-12-27T15:13:20.621701+00:00"
 }
