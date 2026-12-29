@@ -1,31 +1,5 @@
 {
  "games": {
-  "2026-postseason-1:401874403": {
-   "weekKey": "2026-postseason-1",
-   "matchup": "Kennesaw State @ Tulsa",
-   "severity": "clear",
-   "summary": "No confirmed QB outs or opt-outs found for either side, and Montgomery forecast is mild and dry with light winds near 7 to 9 mph.",
-   "flags": [
-    "Bowl game: late opt-out and tran",
-    "No injury report located for eit",
-    "Weather Dec 15 Montgomery: partl"
-   ],
-   "checkedAt": "2026-12-13T23:38:23.719862+00:00",
-   "source": "claude"
-  },
-  "2026-postseason-1:401874404": {
-   "weekKey": "2026-postseason-1",
-   "matchup": "Buffalo @ North Texas",
-   "severity": "caution",
-   "summary": "North Texas QB Tayven Jackson (collarbone) questionable with backup also out; venue is indoor so weather is a non-factor for Buffalo +12.",
-   "flags": [
-    "North Texas starting QB Tayven J",
-    "Backup QB Chris Jimerson Jr. out",
-    "North Texas OT Netoa Umeozulu an"
-   ],
-   "checkedAt": "2026-12-13T23:38:23.719862+00:00",
-   "source": "claude"
-  },
   "2026-postseason-1:401874405": {
    "weekKey": "2026-postseason-1",
    "matchup": "UConn @ Florida Atlantic",
@@ -233,8 +207,86 @@
    ],
    "checkedAt": "2026-12-27T15:13:20.621701+00:00",
    "source": "claude"
+  },
+  "2026-postseason-1:401874427": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Louisville @ Auburn",
+   "severity": "avoid",
+   "summary": "Louisville QB Kienholz, RB Isaac Brown, TE Skinner out injured plus WR Richardson and EDGE Lubin opt-outs; backup QBs hurt the Over.",
+   "flags": [
+    "Louisville starting QB Lincoln K",
+    "RB Isaac Brown out, TE Jaleel Sk",
+    "WR Tre Richardson, OG Daugherty,"
+   ],
+   "checkedAt": "2026-12-29T21:40:26.249843+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874429": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Florida @ Nebraska",
+   "severity": "caution",
+   "summary": "Both QBs expected to play; Nebraska missing both starting LBs plus a suspended DL, Florida without RB Baugh; Tampa weather mild.",
+   "flags": [
+    "Nebraska starting LBs Vincent Sh",
+    "Nebraska DL Dylan Berymon suspen",
+    "Nebraska QB Anthony Colandrea pl"
+   ],
+   "checkedAt": "2026-12-29T21:40:26.249843+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874430": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "USC @ Ole Miss",
+   "severity": "caution",
+   "summary": "Both starting QBs (Maiava, Chambliss) playing and the dome negates weather, but USC's defense is thinned by opt-outs, portal exits and CB injuries.",
+   "flags": [
+    "QB Jayden Maiava confirmed playi",
+    "QB Trinidad Chambliss confirmed ",
+    "USC opt-outs: LT Elijah Paige, C"
+   ],
+   "checkedAt": "2026-12-29T21:40:26.249843+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874299": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Miami @ Utah",
+   "severity": "caution",
+   "summary": "Both starting QBs (Mensah, Dampier) are in; weather is a non-factor in Glendale, but OL attrition (Cantwell, Obot) is noted.",
+   "flags": [
+    "Miami OT Jackson Cantwell left t",
+    "Utah RT Kelvin Obot out for seas",
+    "Miami RB CharMar Brown out; Flet"
+   ],
+   "checkedAt": "2026-12-29T21:40:26.249843+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874342": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "BYU @ Georgia",
+   "severity": "caution",
+   "summary": "Both QBs (Bachmeier, Stockton) expected to play and no opt-outs; BYU RT Bott Mulitalo questionable plus minor depth injuries; indoor venue, no weather risk.",
+   "flags": [
+    "BYU RT Bott Mulitalo questionabl",
+    "BYU depth injuries: Tautua, Scho",
+    "Georgia out: Kyron Jones CB, Lan"
+   ],
+   "checkedAt": "2026-12-29T21:40:26.249843+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874320": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Iowa @ Notre Dame",
+   "severity": "clear",
+   "summary": "Both starting QBs (Carr, Brown) are set, ND depth losses only, Iowa near full strength, and AT&T Stadium is a roofed venue.",
+   "flags": [
+    "Indoor venue: weather not a fact",
+    "Notre Dame out: LB Faraimo, TE W",
+    "Notre Dame returners available: "
+   ],
+   "checkedAt": "2026-12-29T21:40:26.249843+00:00",
+   "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-12-27T15:13:20.621701+00:00"
+ "updatedAt": "2026-12-29T21:40:26.249843+00:00"
 }
