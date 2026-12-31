@@ -483,7 +483,12 @@
    "openLine": 3.0,
    "openPrice": -110,
    "openAt": "2026-12-13T04:13:01.711404+00:00",
-   "result": null,
+   "result": {
+    "homeScore": 20,
+    "awayScore": 27,
+    "outcome": "win",
+    "profit": 9.09
+   },
    "clv": {
     "pts": -1.0,
     "closeLine": 4.0,

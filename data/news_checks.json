@@ -1,31 +1,5 @@
 {
  "games": {
-  "2026-postseason-1:401874405": {
-   "weekKey": "2026-postseason-1",
-   "matchup": "UConn @ Florida Atlantic",
-   "severity": "caution",
-   "summary": "No QB opt-outs; FAU plays under interim HC after Kittley left, two OL starters out, plus showers and 13-20 mph wind risk the Over.",
-   "flags": [
-    "FAU head coach Zach Kittley left",
-    "QB Caden Veltkamp not opted out ",
-    "FAU OL starters Jones and Fiacab"
-   ],
-   "checkedAt": "2026-12-17T19:28:55.054678+00:00",
-   "source": "claude"
-  },
-  "2026-postseason-1:401932016": {
-   "weekKey": "2026-postseason-1",
-   "matchup": "South Alabama @ Fresno State",
-   "severity": "caution",
-   "summary": "Fresno State QB Mandal nursing an ankle injury, WR Freeman an opt-out candidate, plus portal losses on defense; winds east 10-18 mph with scattered showers.",
-   "flags": [
-    "Fresno State QB Jayden Mandal an",
-    "WR Josiah Freeman listed as opt-",
-    "Fresno State lost multiple defen"
-   ],
-   "checkedAt": "2026-12-16T07:15:05.158579+00:00",
-   "source": "claude"
-  },
   "2026-postseason-1:401874297": {
    "weekKey": "2026-postseason-1",
    "matchup": "Boise State @ Texas",
@@ -264,29 +238,42 @@
    "weekKey": "2026-postseason-1",
    "matchup": "BYU @ Georgia",
    "severity": "caution",
-   "summary": "Both QBs (Bachmeier, Stockton) expected to play and no opt-outs; BYU RT Bott Mulitalo questionable plus minor depth injuries; indoor venue, no weather risk.",
+   "summary": "Indoor venue so weather is a non factor, but BYU lists five out including starting RT Mulitalo plus DE Schoonover and TE Saleapaga questionable.",
    "flags": [
-    "BYU RT Bott Mulitalo questionabl",
-    "BYU depth injuries: Tautua, Scho",
-    "Georgia out: Kyron Jones CB, Lan"
+    "BYU OT Bott Mulitalo out (starti",
+    "BYU WR Reggie Frischknecht, RB S",
+    "BYU DE Bodie Schoonover doubtful"
    ],
-   "checkedAt": "2026-12-29T21:40:26.249843+00:00",
+   "checkedAt": "2026-12-31T21:08:58.479494+00:00",
    "source": "claude"
   },
   "2026-postseason-1:401874320": {
    "weekKey": "2026-postseason-1",
    "matchup": "Iowa @ Notre Dame",
    "severity": "clear",
-   "summary": "Both starting QBs (Carr, Brown) are set, ND depth losses only, Iowa near full strength, and AT&T Stadium is a roofed venue.",
+   "summary": "Both starting QBs (Carr, Brown) available, only depth injuries, and AT&T Stadium roof removes weather risk for Iowa +10.",
    "flags": [
-    "Indoor venue: weather not a fact",
-    "Notre Dame out: LB Faraimo, TE W",
-    "Notre Dame returners available: "
+    "Iowa out: RB Moulton, DB Brown, ",
+    "Iowa questionable: OL McCaslin, ",
+    "ND out: S Talich, LB Faraimo, TE"
    ],
-   "checkedAt": "2026-12-29T21:40:26.249843+00:00",
+   "checkedAt": "2026-12-31T21:08:58.479494+00:00",
+   "source": "claude"
+  },
+  "2026-postseason-1:401874321": {
+   "weekKey": "2026-postseason-1",
+   "matchup": "Texas @ Wake Forest",
+   "severity": "avoid",
+   "summary": "Wake Forest HC Jake Dickert left for Michigan (interim Kramer) plus 4 starters out; heavy rain and gusty wind at Rose Bowl.",
+   "flags": [
+    "Wake Forest HC Jake Dickert hire",
+    "Wake Forest out: RB Ty Clark III",
+    "Both starting QBs (Gio Lopez, Ar"
+   ],
+   "checkedAt": "2026-12-31T21:08:58.479494+00:00",
    "source": "claude"
   }
  },
  "lastError": null,
- "updatedAt": "2026-12-29T21:40:26.249843+00:00"
+ "updatedAt": "2026-12-31T21:08:58.479494+00:00"
 }

@@ -2118,7 +2118,12 @@
    "openLine": null,
    "openPrice": 124,
    "openAt": "2026-12-24T20:25:19.471299+00:00",
-   "result": null,
+   "result": {
+    "homeScore": 22,
+    "awayScore": 18,
+    "outcome": "win",
+    "profit": 11.5
+   },
    "clv": {
     "probPts": 1.9,
     "closePrice": 115,

@@ -1,15 +1,14 @@
 {
  "weekKey": "2026-postseason-1",
- "factsHash": "02cccbc8be85c25c",
+ "factsHash": "3587662c54cca2a8",
  "source": "claude",
  "lastError": null,
- "generatedAt": "2026-12-29T21:40:26.249843+00:00",
- "headline": "Moneyline Carried The Totals Out On A Stretcher",
+ "generatedAt": "2026-12-31T21:08:58.479494+00:00",
+ "headline": "The Moneyline Went Perfect And The Totals Went Looking For Work",
  "paragraphs": [
-  "Twenty seven games got graded, sixteen got left alone, and eleven produced seventeen plays at ten dollars each. The ledger says 9-8 and a profit of $7.65, an ROI of 4.5 percent on $170 staked. That is not a win so much as a week that failed to take anything from you, which at this point in the season counts as hospitality. The model expected 55.3 percent and delivered 52.9.",
-  "paragraphs_placeholder",
-  "The three markets could not have disagreed more violently. Moneylines went 3-0 for $33.11 and a 110.4 percent ROI, led by New Mexico +142 and Army +132, two plays the model gave itself 45 and 47 percent odds of winning and then won anyway. Spreads chipped in 4-3 and $6.36. Totals went 2-5 for a loss of $31.82 and an ROI of negative 45.5 percent, which is the sound of a number being set on fire.",
-  "The best call was Over 56.5 in Texas State and Western Michigan, a 7.2 point edge that cleared by halftime on the way to 65-17. The worst was Over 54.5 at Air Force, a 6.4 point edge that watched a 31-7 game and quietly died. Eight plays saw line movement and five of those moved toward the model, 62.5 percent, which is the kind of stat you cite when the bottom line is thirteen weeks of 270-333-15, negative $711.99, and an ROI of negative 11.5 percent. The published top five went 2-1 for $12.29. Small comfort, correctly sized."
+  "Four moneyline bets, four winners, $44.61 in profit and an ROI of 111.5 percent. That is the whole good news section, and it is genuinely good news. New Mexico ML +142 at a 45.0 percent model probability cashed when New Mexico won 34-20. Army ML +132 at 47.0 percent cashed in a 34-18 game. Nebraska ML +115 at 51.0 percent survived 22-18. Every coin landed heads.",
+  "Then there are the totals, which went 2-6 and lost $41.82 for an ROI of negative 52.3 percent. The model liked Over 54.5 in UTSA at Air Force with a 6.4 point edge and 58.0 percent confidence, and the game finished 31-7. It also wanted Over 53.5 in Tulsa, Over 68 in the UConn game, Over 55.5 at Miami (OH), Over 51.5 in Tucson, Over 63 in Salt Lake. Six different ways to be told no.",
+  "Spreads chipped in 5-3 for $15.45, the published top five went 3-1 for $23.79, and eleven plays saw line movement with eight of those drifting toward the model, 72.7 percent, which is flattering in a way that does not pay. Best single call was Over 56.5 in Texas State and Western Michigan, a 65-17 scoreboard malfunction. Week total: 11-9, $18.24, 9.1 percent ROI. Season through thirteen graded weeks: 272-334-15, down $701.40, negative 11.3 percent. Eighteen dollars does not fix that."
  ],
  "recent": [
   {
@@ -27,8 +26,8 @@
   {
    "weekKey": "2026-postseason-1",
    "label": "Bowls/Playoff",
-   "headline": "Moneyline Carried The Totals Out On A Stretcher",
-   "opening": "Twenty seven games got graded, sixteen got left alone, and eleven produced seventeen plays at ten dollars each. The ledger says 9-8 and a profit of $7.65, an RO"
+   "headline": "The Moneyline Went Perfect And The Totals Went Looking For Work",
+   "opening": "Four moneyline bets, four winners, $44.61 in profit and an ROI of 111.5 percent. That is the whole good news section, and it is genuinely good news. New Mexico "
   }
  ]
 }
